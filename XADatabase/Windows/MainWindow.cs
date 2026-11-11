@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -759,6 +760,12 @@ public partial class MainWindow : Window, IDisposable
             return SerializeCurrentCharacterItemsResponse(false, contentId, characterName, world, new List<CurrentCharacterItemIpcRow>(), warnings);
         }
 
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(contentId))
+        {
+            warnings.Add("Character tracking is blocked.");
+            return SerializeCurrentCharacterItemsResponse(false, contentId, characterName, world, new List<CurrentCharacterItemIpcRow>(), warnings);
+        }
+
         if (!includeRetainers)
         {
             warnings.Add("No supported sources were requested. Supported source: retainers.");
@@ -937,7 +944,7 @@ public partial class MainWindow : Window, IDisposable
     private void SeedFromDatabase()
     {
         var playerState = plugin.Services.PlayerState;
-        if (!playerState.IsLoaded)
+        if (!playerState.IsLoaded || plugin.DatabaseService.IsCharacterTrackingBlocked(playerState.ContentId))
             return;
 
         try
@@ -958,6 +965,12 @@ public partial class MainWindow : Window, IDisposable
     public void RefreshData()
     {
         var playerState = plugin.Services.PlayerState;
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(playerState.ContentId))
+        {
+            if (!viewingContentId.HasValue)
+                ResetCharacterScopedCache();
+            return;
+        }
         if (!InventoryReadiness.CanCapture(plugin.Services))
             return;
 
@@ -1034,7 +1047,7 @@ public partial class MainWindow : Window, IDisposable
             var journalSection = JournalCollector.CollectSection(plugin.Services);
             lastCollectorSectionStates["Journal"] = journalSection.State;
             if (journalSection.RequiresWarning)
-                QueueCollectorWarning($"Journal was {journalSection.State.ToString().ToLowerInvariant()}; the previous value was kept ({journalSection.Detail}).");
+                QueueCollectorWarning(RememberUiMessage(UiMessage.Format("SFD6A7F1D82E0E1E6", UiMessage.Authored(journalSection.State.ToString().ToLowerInvariant()), CaptureUiMessage(journalSection.Detail))));
             liveJournalObservation = JournalCollector.CaptureState();
             JournalCollector.ApplyToCurrencies(playerState.ContentId, cachedCurrencies);
 
@@ -1192,6 +1205,8 @@ public partial class MainWindow : Window, IDisposable
 
     public SaveSnapshotResult RefreshAndSave(SnapshotTrigger trigger = SnapshotTrigger.Manual, string triggerDetail = "Manual refresh")
     {
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId))
+            return FinishCaptureSkipped(trigger, triggerDetail, RememberUiMessage(UiMessage.Key("S77C25F89EDB3A236")));
         if (!InventoryReadiness.CanCapture(plugin.Services))
             return QueueRefreshAndSave(trigger, triggerDetail);
 
@@ -1220,7 +1235,9 @@ public partial class MainWindow : Window, IDisposable
     {
         var owner = plugin.Services.ClientState.IsLoggedIn ? plugin.Services.PlayerState.ContentId : 0;
         if (owner == 0)
-            return FinishCaptureSkipped(trigger, triggerDetail, "Snapshot save not queued because no logged-in character owns the request.");
+            return FinishCaptureSkipped(trigger, triggerDetail, RememberUiMessage(UiMessage.Key("SA2121F16853860BC")));
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(owner))
+            return FinishCaptureSkipped(trigger, triggerDetail, RememberUiMessage(UiMessage.Key("S13D41EA5C48B57AC")));
 
         refreshAndSaveQueued = true;
         queuedSaveContentId = owner;
@@ -1239,12 +1256,12 @@ public partial class MainWindow : Window, IDisposable
             SavedAtLocal = SnapshotTime.FormatLocal(queuedAtUtc),
             RefreshedAtUtc = lastRefreshTime > DateTime.MinValue ? SnapshotTime.Format(lastRefreshTime) : string.Empty,
             RefreshedAtLocal = lastRefreshTime > DateTime.MinValue ? SnapshotTime.FormatLocal(lastRefreshTime) : string.Empty,
-            Summary = $"Snapshot save queued: {triggerDetail}",
+            Summary = RememberUiMessage(UiMessage.Format("SCF831580BA2855D7", CaptureTriggerDetail(triggerDetail))),
             Quality = "Saving"
         };
 
         lastSnapshotResult = queuedResult;
-        AddTaskLog($"[XA.DB TASK] Queued snapshot save via {trigger}: {triggerDetail}");
+        AddTaskLog(RememberUiMessage(UiMessage.Format("S1C460C24A8D12A85", UiMessage.Authored(trigger.ToString()), CaptureTriggerDetail(triggerDetail))));
         return queuedResult;
     }
 
@@ -1255,11 +1272,12 @@ public partial class MainWindow : Window, IDisposable
             return;
 
         if (!plugin.Services.ClientState.IsLoggedIn
-            || !InventoryCapturePolicy.IsSameOwner(queuedSaveContentId, plugin.Services.PlayerState.ContentId))
+            || !InventoryCapturePolicy.IsSameOwner(queuedSaveContentId, plugin.Services.PlayerState.ContentId)
+            || plugin.DatabaseService.IsCharacterTrackingBlocked(queuedSaveContentId))
         {
             refreshAndSaveQueued = false;
             FinishCaptureSkipped(queuedRefreshAndSaveTrigger, queuedRefreshAndSaveDetail,
-                "Queued snapshot discarded because the character session changed.");
+                RememberUiMessage(UiMessage.Key("S1B4E5599FCA6BAD6")));
             return;
         }
         if (!InventoryReadiness.CanCapture(plugin.Services))
@@ -1278,6 +1296,8 @@ public partial class MainWindow : Window, IDisposable
     /// </summary>
     public void OnAddonOpenTrigger(AddonTriggerEvent trigger)
     {
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId))
+            return;
         CaptureLiveInventory();
         QueueInventoryCapture(storageOpened: trigger.Category is "Armoire" or "Glamour Dresser");
         if (!plugin.Services.PlayerState.IsLoaded || viewingContentId.HasValue)
@@ -1286,7 +1306,7 @@ public partial class MainWindow : Window, IDisposable
         lastAddonTrigger = trigger;
         if (trigger.Category == "Estate")
             HousingCollector.ObserveEstateAddonDetail(trigger.AddonName, trigger.AddonDetail);
-        AddTaskLog($"[XA.DB TASK] Addon opened: {trigger.Category} / {trigger.AddonName}");
+        AddTaskLog(RememberUiMessage(UiMessage.Format("S5E5F27DEE7512C5E", UiMessage.Authored(trigger.Category), trigger.AddonName)));
 
         if (trigger.Category != "Workshop")
             return;
@@ -1302,7 +1322,7 @@ public partial class MainWindow : Window, IDisposable
         catch (Exception ex)
         {
             plugin.Services.Log.Error($"[XA] Workshop open collect error: {ex}");
-            QueueCollectorWarning("Addon watcher failed to collect workshop voyage data while the workshop window was open.");
+            QueueCollectorWarning(RememberUiMessage(UiMessage.Key("S47113583760F1AD1")));
         }
     }
 
@@ -1314,6 +1334,8 @@ public partial class MainWindow : Window, IDisposable
     /// </summary>
     public void OnAddonSaveTrigger(AddonTriggerEvent trigger)
     {
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId))
+            return;
         // Capture while the addon/container is still readable, even with autosave disabled.
         CaptureLiveInventory(saddlebagClosing: trigger.Category == "Saddlebag",
             glamourDresserClosing: trigger.AddonName is "MiragePrismBox" or "MiragePrismPrismBox");
@@ -1325,7 +1347,7 @@ public partial class MainWindow : Window, IDisposable
         if (viewingContentId.HasValue)
         {
             if (plugin.Configuration.AddonWatcherEnabled)
-                QueueRefreshAndSave(SnapshotTrigger.AddonWatcher, trigger.TriggerDetail);
+                QueueRefreshAndSave(SnapshotTrigger.AddonWatcher, RememberAddonTriggerDetail(trigger));
             return;
         }
 
@@ -1359,7 +1381,7 @@ public partial class MainWindow : Window, IDisposable
         catch (Exception ex)
         {
             plugin.Services.Log.Error($"[XA] Addon close collect error ({trigger.Category}/{trigger.AddonName}): {ex}");
-            closeCollectorFailure = $"Addon watcher failed to collect data while closing {trigger.AddonName}.";
+            closeCollectorFailure = RememberUiMessage(UiMessage.Format("SBA45470FE0E22ABC", trigger.AddonName));
         }
 
         if (!plugin.Configuration.AddonWatcherEnabled)
@@ -1368,9 +1390,9 @@ public partial class MainWindow : Window, IDisposable
         if (!string.IsNullOrWhiteSpace(closeCollectorFailure))
             QueueCollectorWarning(closeCollectorFailure);
 
-        AddTaskLog($"[XA.DB TASK] Addon close trigger: {trigger.Category} / {trigger.AddonName}");
+        AddTaskLog(RememberUiMessage(UiMessage.Format("SB39E4A4790298D90", UiMessage.Authored(trigger.Category), trigger.AddonName)));
         plugin.Services.Log.Information($"[XA] Addon trigger ({trigger.Category}) — queueing refresh and save.");
-        QueueRefreshAndSave(SnapshotTrigger.AddonWatcher, trigger.TriggerDetail);
+        QueueRefreshAndSave(SnapshotTrigger.AddonWatcher, RememberAddonTriggerDetail(trigger));
     }
 
     public SaveSnapshotResult SaveToDatabase(SnapshotTrigger trigger = SnapshotTrigger.Manual, string triggerDetail = "Manual save")
@@ -1384,7 +1406,7 @@ public partial class MainWindow : Window, IDisposable
             TriggerDetail = triggerDetail,
             SavedAtUtc = SnapshotTime.Format(saveStartedUtc),
             SavedAtLocal = SnapshotTime.FormatLocal(saveStartedUtc),
-            Summary = "Snapshot save skipped."
+            Summary = RememberUiMessage(UiMessage.Key("S4169F30DF13B9BC3"))
         };
 
         SaveSnapshotResult FinishSkipped(string summary, string? warning = null)
@@ -1405,20 +1427,22 @@ public partial class MainWindow : Window, IDisposable
             && !string.IsNullOrWhiteSpace(cacheOwnerCharacterName);
 
         if ((!hasLiveIdentity && !canUseCachedLogoutIdentity) || !DataCollected)
-            return FinishSkipped("Snapshot save skipped because live or cached character data is not ready.");
+            return FinishSkipped(RememberUiMessage(UiMessage.Key("SDC524BD73DB451F0")));
 
         if (hasLiveIdentity && !InventoryCapturePolicy.IsSameOwner(cacheOwnerContentId, playerState.ContentId))
-            return FinishSkipped("Snapshot save skipped because the cached inventory belongs to another character.");
+            return FinishSkipped(RememberUiMessage(UiMessage.Key("S32470734FF20AB91")));
 
         if (viewingContentId.HasValue)
             return FinishSkipped(
-                "Snapshot save skipped because a stored character view is active.",
-                "Switch back to Current Character (Live) before saving.");
+                RememberUiMessage(UiMessage.Key("S93601368FCC03824")),
+                RememberUiMessage(UiMessage.Key("S27BBA7ADED27CBD4")));
 
         try
         {
             var usedCachedLogoutIdentity = !hasLiveIdentity;
             var contentId = hasLiveIdentity ? playerState.ContentId : cacheOwnerContentId;
+            if (plugin.DatabaseService.IsCharacterTrackingBlocked(contentId))
+                return FinishSkipped(RememberUiMessage(UiMessage.Key("S997922DD3C5AA112")));
             var name = hasLiveIdentity ? playerState.CharacterName.ToString() : cacheOwnerCharacterName;
             var savedAtUtc = SnapshotTime.Format(saveStartedUtc);
             var snapshotUpdatedAtUtc = SnapshotFreshnessPolicy.ResolveSnapshotUpdatedUtc(
@@ -1426,7 +1450,7 @@ public partial class MainWindow : Window, IDisposable
                 lastRefreshTime,
                 saveStartedUtc);
             if (snapshotUpdatedAtUtc == DateTime.MinValue)
-                return FinishSkipped("Snapshot save skipped because cached logout data has no trustworthy live refresh time.");
+                return FinishSkipped(RememberUiMessage(UiMessage.Key("SA862C65B8647E545")));
             var snapshotUpdatedUtc = SnapshotTime.Format(snapshotUpdatedAtUtc);
             var refreshedAtUtc = lastRefreshTime > DateTime.MinValue ? SnapshotTime.Format(lastRefreshTime) : string.Empty;
             var localPlayer = plugin.Services.ObjectTable.LocalPlayer;
@@ -1461,7 +1485,7 @@ public partial class MainWindow : Window, IDisposable
             if (usedCachedLogoutIdentity)
             {
                 validation.Warnings.Add(
-                    "Logout save used the last collected cache because the live character was already unloaded; snapshot freshness was not renewed.");
+                    RememberUiMessage(UiMessage.Key("S6FEE88179FD7274A")));
             }
             AppendWarnings(validation.Warnings, ConsumePendingCollectorWarnings());
             var validationJson = JsonSerializer.Serialize(validation);
@@ -1536,8 +1560,8 @@ public partial class MainWindow : Window, IDisposable
                     fallbackResult.RetainedExistingSnapshot = true;
                     fallbackResult.Warnings.AddRange(validation.Warnings);
                     return FinishSkipped(
-                        "Snapshot save skipped because the candidate was older or lower quality than the persisted snapshot.",
-                        "The existing snapshot was retained unchanged.");
+                        RememberUiMessage(UiMessage.Key("S091F53012D432DF3")),
+                        RememberUiMessage(UiMessage.Key("S197C6DC814E75B70")));
                 }
             }
 
@@ -1604,7 +1628,7 @@ public partial class MainWindow : Window, IDisposable
                 RetainerCount = cachedRetainers.Count,
                 SavedFreeCompany = cachedFc != null,
                 SavedVoyages = cachedVoyages != null,
-                Summary = $"Saved snapshot for {name} @ {world}",
+                Summary = RememberUiMessage(UiMessage.Format("S6E7E3FC8E8CA98FE", name, world)),
                 Warnings = validation.Warnings,
                 Quality = string.Empty
             };
@@ -1612,7 +1636,7 @@ public partial class MainWindow : Window, IDisposable
             lastSnapshotResult = result;
 
             plugin.Services.Log.Information($"[XA] Saved snapshot for {name} @ {world} to database.");
-            AddTaskLog($"[XA.DB TASK] Saved snapshot for {name} @ {world} via {trigger} ({result.Quality}).");
+            AddTaskLog(RememberUiMessage(UiMessage.Format("SD330614BD85EA7A2", name, world, UiMessage.Authored(trigger.ToString()), UiMessage.Authored(result.Quality))));
             AddSaveHistoryEntry(result);
 
             // Echo notification in chat if enabled
@@ -1623,7 +1647,7 @@ public partial class MainWindow : Window, IDisposable
                     plugin.Services.ChatGui.Print(new XivChatEntry
                     {
                         Type = XivChatType.Echo,
-                        Message = new SeString(new TextPayload("[XA] Database has been saved.")),
+                        Message = new SeString(new TextPayload(UiLocale.Get("SDE303D9350FD81D1"))),
                     });
                 }
                 catch { /* silently ignore if chat fails */ }
@@ -1642,13 +1666,13 @@ public partial class MainWindow : Window, IDisposable
                 TriggerDetail = triggerDetail,
                 SavedAtUtc = SnapshotTime.Format(failedAtUtc),
                 SavedAtLocal = SnapshotTime.FormatLocal(failedAtUtc),
-                Summary = $"Snapshot save failed: {ex.Message}",
-                Warnings = new List<string> { ex.Message },
+                Summary = RememberUiMessage(UiMessage.Format("S8D12B702F0536B92", UiMessage.FromException(ex))),
+                Warnings = new List<string> { RememberUiMessage(UiMessage.FromException(ex)) },
                 Quality = string.Empty
             };
             result.Quality = GetSnapshotQualityLabel(result);
             lastSnapshotResult = result;
-            AddTaskLog($"[XA.DB TASK] Save failed: {ex.Message}");
+            AddTaskLog(RememberUiMessage(UiMessage.Format("SD55645A6E1EA8A64", UiMessage.FromException(ex))));
             AddSaveHistoryEntry(result);
             return result;
         }
@@ -1704,7 +1728,16 @@ public partial class MainWindow : Window, IDisposable
             apply(decision.Value);
 
         foreach (var warning in decision.Warnings)
+        {
+            var message = result.CanReplacePersisted
+                ? UiMessage.Format("SAEB5A6A9785A3CC1", UiMessage.Authored(name), CaptureUiMessage(result.Detail))
+                : UiMessage.Format("SDEB3B90A8780B039", UiMessage.Authored(name), UiMessage.Authored(result.State.ToString().ToLowerInvariant()),
+                    string.IsNullOrWhiteSpace(result.Detail) ? UiMessage.Raw(string.Empty)
+                        : UiMessage.Concat(UiMessage.Raw(" ("), CaptureUiMessage(result.Detail), UiMessage.Raw(")")));
+            if (string.Equals(warning, message.Original, StringComparison.Ordinal))
+                DisplayMessages.AddOrUpdate(warning, message);
             QueueCollectorWarning(warning);
+        }
     }
 
     public SaveSnapshotResult SaveForLogout(string triggerDetail = "Client logout")
@@ -1832,7 +1865,7 @@ public partial class MainWindow : Window, IDisposable
         if (!taskLogEnabled)
             return;
 
-        taskLogEntries.Insert(0, $"{DateTime.Now:yyyy-MM-dd HH:mm:ss} {message}");
+        taskLogEntries.Insert(0, RememberUiMessage(UiMessage.Concat(UiMessage.Raw($"{DateTime.Now:yyyy-MM-dd HH:mm:ss} "), CaptureUiMessage(message))));
         if (taskLogEntries.Count > MaxTaskLogEntries)
             taskLogEntries.RemoveRange(MaxTaskLogEntries, taskLogEntries.Count - MaxTaskLogEntries);
     }
@@ -1857,15 +1890,15 @@ public partial class MainWindow : Window, IDisposable
             var characters = plugin.CharacterRepo.GetAllLegacy();
             if (characters.Count == 0)
             {
-                SetMigrationStatus("No legacy character rows were found to import.");
+                SetMigrationStatus(RememberUiMessage(UiMessage.Key("S7A33CB497CA4B0CD")));
                 return;
             }
 
             var backupPath = plugin.DatabaseService.BackupDatabaseFile("pre-legacy-import");
             if (backupPath == null)
             {
-                SetMigrationStatus("Legacy import refused: the pre-import database backup failed.");
-                AddTaskLog("[XA.DB TASK] Legacy import refused because the pre-import backup failed.");
+                SetMigrationStatus(RememberUiMessage(UiMessage.Key("S3BD72F47EFD04A92")));
+                AddTaskLog(RememberUiMessage(UiMessage.Key("S1CFD321B2044FF88")));
                 return;
             }
 
@@ -1877,6 +1910,8 @@ public partial class MainWindow : Window, IDisposable
             {
                 foreach (var character in characters)
                 {
+                    if (plugin.DatabaseService.IsCharacterTrackingBlocked(character.ContentId))
+                        continue;
                     var exportedUtc = SnapshotTime.NormalizeOrFallback(character.LastSeenUtc, DateTime.UtcNow);
                     if (existingSnapshots.TryGetValue(character.ContentId, out var existingSnapshot))
                     {
@@ -1925,7 +1960,7 @@ public partial class MainWindow : Window, IDisposable
                         QuestsCollected = quests.Count > 0 || msq.Count > 0,
                     };
                     if (fc == null)
-                        validation.Warnings.Add("Free Company data unavailable in legacy tables.");
+                        validation.Warnings.Add(RememberUiMessage(UiMessage.Key("S49B82D6448C20053")));
 
                     var validationJson = JsonSerializer.Serialize(validation);
                     var resolvedDatacenter = XaCharacterSnapshotRepository.ResolveDatacenter(character.World, character.Datacenter);
@@ -2008,14 +2043,14 @@ public partial class MainWindow : Window, IDisposable
             RefreshItemTooltipCache();
             charListQueried = true;
             RefreshMigrationState();
-            SetMigrationStatus($"Imported {importedCount} legacy characters, retained {retainedCount} safer existing snapshots, and removed legacy tables.");
-            AddTaskLog($"[XA.DB TASK] Imported {importedCount} legacy characters and retained {retainedCount} safer existing snapshots before removing legacy tables.");
+            SetMigrationStatus(RememberUiMessage(UiMessage.Format("SBBE5A18AE4D74103", importedCount, retainedCount)));
+            AddTaskLog(RememberUiMessage(UiMessage.Format("S84B52E6E0DC000ED", importedCount, retainedCount)));
         }
         catch (Exception ex)
         {
             plugin.Services.Log.Error($"[XA] Legacy import failed: {ex}");
-            SetMigrationStatus($"Legacy import failed: {ex.Message}");
-            AddTaskLog($"[XA.DB TASK] Legacy import failed: {ex.Message}");
+            SetMigrationStatus(RememberUiMessage(UiMessage.Format("SC7B8066B8698C156", UiMessage.FromException(ex))));
+            AddTaskLog(RememberUiMessage(UiMessage.Format("SA1868771C2BB703D", UiMessage.FromException(ex))));
         }
     }
 
@@ -2064,30 +2099,30 @@ public partial class MainWindow : Window, IDisposable
             lastAddonTrigger = null;
             HousingCollector.ResetPersonalHousingState();
             RefreshMigrationState();
-            SetMigrationStatus("All XA Database tables were cleared. Start fresh by using Refresh + Save.");
-            AddTaskLog("[XA.DB TASK] Cleared all XA Database tables.");
+            SetMigrationStatus(RememberUiMessage(UiMessage.Key("SE685A07AD757F3C4")));
+            AddTaskLog(RememberUiMessage(UiMessage.Key("S26667B9A51BE83FC")));
         }
         catch (Exception ex)
         {
             plugin.Services.Log.Error($"[XA] Clear-all failed: {ex}");
-            SetMigrationStatus($"Clear-all failed: {ex.Message}");
-            AddTaskLog($"[XA.DB TASK] Clear-all failed: {ex.Message}");
+            SetMigrationStatus(RememberUiMessage(UiMessage.Format("SB80380DD3DDB3EC1", UiMessage.FromException(ex))));
+            AddTaskLog(RememberUiMessage(UiMessage.Format("SAE5F833FA701EC8D", UiMessage.FromException(ex))));
         }
     }
 
     private void DrawLegacyMigrationWarning()
     {
         ImGui.Spacing();
-        ImGui.TextColored(new Vector4(1.0f, 0.8f, 0.3f, 1.0f), "You are using an old database.");
-        ImGui.TextWrapped("Click 'import legacy tables' to rebuild xa_characters and remove the old table layout, or click 'clear all tables and start fresh'. Each action requires a 3-second hold.");
-        ImGui.TextDisabled($"Legacy characters: {legacyCharacterCount} | xa_characters: {xaCharacterSnapshotCount}");
-        DrawHoldToConfirmButton("import legacy tables##XaImport", ref importLegacyHoldStartedAtUtc, ref importLegacyHoldTriggered, ImportLegacyTablesToXaCharacters);
+        ImGui.TextColored(new Vector4(1.0f, 0.8f, 0.3f, 1.0f), UiLocale.Get("S7E2026FB03F67459"));
+        ImGui.TextWrapped(UiLocale.Get("S418A747504BD0569"));
+        ImGui.TextDisabled(UiLocale.FormatKey("S30F815D2D6D15DB9", legacyCharacterCount, xaCharacterSnapshotCount));
+        DrawHoldToConfirmButton(UiLocale.Native("SF01F1FD8B6E14373"), ref importLegacyHoldStartedAtUtc, ref importLegacyHoldTriggered, ImportLegacyTablesToXaCharacters);
         ImGui.SameLine();
-        DrawHoldToConfirmButton("clear all tables and start fresh##XaClear", ref clearAllHoldStartedAtUtc, ref clearAllHoldTriggered, ClearAllTablesAndStartFresh);
+        DrawHoldToConfirmButton(UiLocale.Native("S58DB5696A387A60F"), ref clearAllHoldStartedAtUtc, ref clearAllHoldTriggered, ClearAllTablesAndStartFresh);
 
         if (!string.IsNullOrEmpty(migrationStatusMessage) && DateTime.UtcNow < migrationStatusExpiry)
         {
-            ImGui.TextColored(new Vector4(0.4f, 1.0f, 0.4f, 1.0f), migrationStatusMessage);
+            ImGui.TextColored(new Vector4(0.4f, 1.0f, 0.4f, 1.0f), DisplayUiMessage(migrationStatusMessage));
         }
 
         ImGui.Spacing();
@@ -2096,7 +2131,7 @@ public partial class MainWindow : Window, IDisposable
     private void DrawHoldToConfirmButton(string label, ref DateTime? holdStartedAtUtc, ref bool holdTriggered, System.Action onConfirmed)
     {
         var now = DateTime.UtcNow;
-        ImGui.Button(label);
+        UiNative.Button(label);
         var active = ImGui.IsItemActive();
         var progress = 0.0;
 
@@ -2120,7 +2155,7 @@ public partial class MainWindow : Window, IDisposable
         if (progress > 0)
         {
             ImGui.SameLine();
-            ImGui.TextDisabled($"{progress * 100:F0}%");
+            ImGui.TextDisabled(UiLocale.FormatKey("S7F36639E6C55C0E4", progress * 100));
         }
     }
 
@@ -2158,7 +2193,7 @@ public partial class MainWindow : Window, IDisposable
         {
             contentId = viewingContentId.Value;
             characterLabel = string.IsNullOrWhiteSpace(viewingCharName) ? contentId.ToString() : viewingCharName;
-            return true;
+            return !plugin.DatabaseService.IsCharacterTrackingBlocked(contentId);
         }
 
         if (plugin.Services.PlayerState.IsLoaded)
@@ -2170,7 +2205,7 @@ public partial class MainWindow : Window, IDisposable
             characterLabel = string.IsNullOrWhiteSpace(worldName) ? characterName : $"{characterName} @ {worldName}";
             if (string.IsNullOrWhiteSpace(characterLabel))
                 characterLabel = contentId.ToString();
-            return contentId != 0;
+            return contentId != 0 && !plugin.DatabaseService.IsCharacterTrackingBlocked(contentId);
         }
 
         contentId = 0;
@@ -2179,46 +2214,7 @@ public partial class MainWindow : Window, IDisposable
     }
 
     private bool DeleteCharacterSnapshot(ulong contentId, string characterLabel, out string errorMessage)
-    {
-        errorMessage = string.Empty;
-
-        try
-        {
-            plugin.CharacterRepo.Delete(contentId);
-            if (plugin.Services.PlayerState.ContentId == contentId)
-                liveStorageObservations.Clear();
-
-            if (viewingContentId.HasValue && viewingContentId.Value == contentId)
-            {
-                viewingContentId = null;
-                selectedCharacterIndex = -1;
-                viewingCharName = string.Empty;
-                charSelectorSearch = string.Empty;
-
-                if (plugin.Services.PlayerState.IsLoaded)
-                    RefreshData();
-                else
-                    ResetCharacterScopedCache();
-            }
-
-            knownCharacters = GetVisibleCharacters();
-            selectedCharacterIndex = viewingContentId.HasValue
-                ? knownCharacters.FindIndex(c => c.ContentId == viewingContentId.Value)
-                : -1;
-            InvalidateDashboardSnapshotCache();
-            RefreshItemTooltipCache();
-            RefreshMigrationState();
-
-            plugin.Services.Log.Information($"[XA] Deleted character snapshot for {characterLabel} (cid={contentId}).");
-            return true;
-        }
-        catch (Exception ex)
-        {
-            errorMessage = ex.Message;
-            plugin.Services.Log.Error($"[XA] Failed to delete character snapshot for {characterLabel} (cid={contentId}): {ex}");
-            return false;
-        }
-    }
+        => DeleteCharacterSnapshots(new[] { contentId }, out errorMessage);
 
     private void SetSettingsStatus(string message)
     {
@@ -2228,6 +2224,8 @@ public partial class MainWindow : Window, IDisposable
 
     private void LoadCharacterFromDb(ulong contentId)
     {
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(contentId))
+            return;
         try
         {
             var snapshot = plugin.Snapshots.Get(contentId);
@@ -2265,6 +2263,8 @@ public partial class MainWindow : Window, IDisposable
         charSelectorSearch = string.Empty;
         SeedFromDatabase();
         knownCharacters = GetVisibleCharacters();
+        if (plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId))
+            return true; // A deliberately blocked owner needs no initial capture retries.
         var result = RefreshAndSave(SnapshotTrigger.Login, "Initial load");
         return PluginLifecycleSchedule.IsInitialSeedComplete(
             result.Success,
@@ -2274,6 +2274,7 @@ public partial class MainWindow : Window, IDisposable
     public override void Draw()
     {
         var isLoggedIn = plugin.Services.PlayerState.IsLoaded;
+        var trackingBlocked = isLoggedIn && plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId);
         var showLegacyWarning = legacyMigrationPending;
 
         // Load character list from DB once (for selector, works logged in or out)
@@ -2287,8 +2288,12 @@ public partial class MainWindow : Window, IDisposable
         // Refresh button (only when logged in)
         if (isLoggedIn)
         {
-            if (ImGui.Button("Refresh + Save"))
+            ImGui.BeginDisabled(trackingBlocked);
+            if (UiNative.Button(UiLocale.Native("S445D87360CB85067")))
                 QueueRefreshAndSave();
+            ImGui.EndDisabled();
+            if (trackingBlocked)
+                ImGui.TextDisabled(UiLocale.Get("S852ED02F998DD412"));
             if (knownCharacters.Count > 0 && !showLegacyWarning)
                 ImGui.SameLine();
         }
@@ -2299,24 +2304,24 @@ public partial class MainWindow : Window, IDisposable
         // Character selector combo (always shown if we have characters in DB)
         if (knownCharacters.Count > 0)
         {
-            if (!isLoggedIn) ImGui.TextDisabled("View character:");
+            if (!isLoggedIn) ImGui.TextDisabled(UiLocale.Get("SAA3F5DEBF5EB6E68"));
             if (!isLoggedIn) ImGui.SameLine();
             var charSelectorWidth = MathF.Max(Scale(125f), MathF.Min(Scale(210f), ImGui.GetContentRegionAvail().X));
             ImGui.SetNextItemWidth(charSelectorWidth);
             ImGui.SetNextWindowSizeConstraints(new Vector2(charSelectorWidth, 0), new Vector2(charSelectorWidth, Scale(420f)));
             var previewLabel = viewingContentId.HasValue ? viewingCharName
-                : isLoggedIn ? "Current Character (Live)" : "Select a character...";
+                : isLoggedIn ? UiLocale.Get("S38C294AF3A56473B") : UiLocale.Get("SDCD82030EF28EC51");
             if (ImGui.BeginCombo("##CharSelector", previewLabel, ImGuiComboFlags.HeightLarge))
             {
                 // Search filter
                 ImGui.SetNextItemWidth(-1);
-                ImGui.InputTextWithHint("##CharSearch", "Search name or world...", ref charSelectorSearch, 128);
+                ImGui.InputTextWithHint("##CharSearch", UiLocale.Get("SF62AB4CE4380C1B9"), ref charSelectorSearch, 128);
                 ImGui.Spacing();
 
                 // Live data option (only when logged in)
                 if (isLoggedIn)
                 {
-                    if (ImGui.Selectable("Current Character (Live)", !viewingContentId.HasValue))
+                    if (UiNative.Selectable(UiLocale.Native("S38C294AF3A56473B"), !viewingContentId.HasValue))
                     {
                         viewingContentId = null;
                         selectedCharacterIndex = -1;
@@ -2352,7 +2357,7 @@ public partial class MainWindow : Window, IDisposable
             if (viewingContentId.HasValue)
             {
                 ImGui.SameLine();
-                if (ImGui.SmallButton("X##clearChar"))
+                if (UiNative.SmallButton(UiLocale.Native("SD962A15D61493343")))
                 {
                     viewingContentId = null;
                     selectedCharacterIndex = -1;
@@ -2361,7 +2366,7 @@ public partial class MainWindow : Window, IDisposable
                         RefreshData();
                 }
                 if (ImGui.IsItemHovered())
-                    ImGui.SetTooltip("Clear selection");
+                    ImGui.SetTooltip(UiLocale.Get("SCEA4D2E010B8FD52"));
             }
         }
 
@@ -2403,11 +2408,11 @@ public partial class MainWindow : Window, IDisposable
 
     private void DrawStatusBar()
     {
-        ImGui.TextDisabled($"XA Database v{PluginVersion}");
+        ImGui.TextDisabled(UiLocale.FormatKey("S826EE60777A292CF", PluginVersion));
         ImGui.SameLine();
         ImGui.TextDisabled("|");
         ImGui.SameLine();
-        ImGui.TextDisabled("/xadb to toggle");
+        ImGui.TextDisabled(UiLocale.Get("SF24884EE8565D312"));
 
         // Show last-updated timestamp
         if (lastRefreshTime > DateTime.MinValue)
@@ -2415,16 +2420,16 @@ public partial class MainWindow : Window, IDisposable
             var elapsed = DateTime.UtcNow - lastRefreshTime;
             string agoText;
             if (elapsed.TotalSeconds < 60)
-                agoText = "just now";
+                agoText = UiLocale.Get("S7DDB44D8A533A753");
             else if (elapsed.TotalMinutes < 60)
-                agoText = $"{(int)elapsed.TotalMinutes}m ago";
+                agoText = UiLocale.FormatKey("S80E8BFB2C2E94921", (int)elapsed.TotalMinutes);
             else
-                agoText = $"{(int)elapsed.TotalHours}h {elapsed.Minutes}m ago";
+                agoText = UiLocale.FormatKey("SC25F85967D4C3D73", (int)elapsed.TotalHours, elapsed.Minutes);
 
             ImGui.SameLine();
             ImGui.TextDisabled("|");
             ImGui.SameLine();
-            ImGui.TextDisabled($"Updated {agoText}");
+            ImGui.TextDisabled(UiLocale.FormatKey("S38A186BB32684C56", agoText));
         }
 
         if (viewingContentId.HasValue)
@@ -2435,7 +2440,7 @@ public partial class MainWindow : Window, IDisposable
                 ImGui.SameLine();
                 ImGui.TextDisabled("|");
                 ImGui.SameLine();
-                ImGui.TextDisabled($"DB snapshot: {charRow.LastSeenUtc}");
+                ImGui.TextDisabled(UiLocale.FormatKey("S8E720885AEEB6B2D", charRow.LastSeenUtc));
             }
         }
 
@@ -2444,17 +2449,17 @@ public partial class MainWindow : Window, IDisposable
             ImGui.SameLine();
             ImGui.TextDisabled("|");
             ImGui.SameLine();
-            ImGui.TextDisabled(lastSnapshotResult.Pending ? "Save queued" : lastSnapshotResult.Success ? lastSnapshotResult.Trigger.ToString() : "Save failed");
+            ImGui.TextDisabled(lastSnapshotResult.Pending ? UiLocale.Get("S180888143EFE0354") : lastSnapshotResult.Success ? UiLocale.T(lastSnapshotResult.Trigger.ToString()) : UiLocale.Get("S53AD6F999B1F062F"));
             ImGui.SameLine();
             ImGui.TextDisabled("|");
             ImGui.SameLine();
-            ImGui.TextColored(GetSnapshotQualityColor(lastSnapshotResult), GetSnapshotQualityLabel(lastSnapshotResult));
+            ImGui.TextColored(GetSnapshotQualityColor(lastSnapshotResult), UiLocale.T(GetSnapshotQualityLabel(lastSnapshotResult)));
             if (lastSnapshotResult.Warnings.Count > 0)
             {
                 ImGui.SameLine();
                 ImGui.TextDisabled("|");
                 ImGui.SameLine();
-                ImGui.TextDisabled($"Warnings: {lastSnapshotResult.Warnings.Count}");
+                ImGui.TextDisabled(UiLocale.FormatKey("S971BC2700A186A8C", lastSnapshotResult.Warnings.Count));
             }
         }
 
@@ -2463,7 +2468,7 @@ public partial class MainWindow : Window, IDisposable
             ImGui.SameLine();
             ImGui.TextDisabled("|");
             ImGui.SameLine();
-            ImGui.TextColored(new Vector4(0.4f, 1.0f, 0.4f, 1.0f), settingsHousingStatus);
+            ImGui.TextColored(new Vector4(0.4f, 1.0f, 0.4f, 1.0f), DisplayUiMessage(settingsHousingStatus));
         }
     }
 }

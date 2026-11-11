@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using FFXIVClientStructs.FFXIV.Client.Game.UI;
@@ -16,7 +17,7 @@ public static class CollectionCollector
         try
         {
             if (PlayerStateStruct.Instance() == null || UIState.Instance() == null)
-                return SectionResult<List<CollectionSummary>>.Unavailable([], "player collection managers are not ready");
+                return SectionResult<List<CollectionSummary>>.Unavailable([], UiMessage.Retain(UiMessage.Key("SA5F35A892DF946EC")));
 
             var value = Collect(services);
             return value.Count == 0
@@ -26,7 +27,7 @@ public static class CollectionCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Collection collection failed.");
-            return SectionResult<List<CollectionSummary>>.Failed([], ex.Message);
+            return SectionResult<List<CollectionSummary>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

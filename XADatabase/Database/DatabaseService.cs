@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -49,6 +50,7 @@ public sealed class DatabaseService : IDisposable
     private readonly string connectionString;
     private readonly object connectionGate = new();
     private SqliteConnection? connection;
+    private HashSet<ulong>? blockedCharacterIds;
     public DatabaseHealthCheckResult LastHealthCheck { get; private set; } = new();
     public string SchemaInitializationError { get; private set; } = string.Empty;
 
@@ -101,7 +103,7 @@ public sealed class DatabaseService : IDisposable
 
         if (ActiveTransaction != null)
         {
-            result.Summary = "Database health check skipped because a transaction is currently active.";
+            result.SetSummary(UiMessage.Key("S0CE1CBF9464231D9"));
             LastHealthCheck = result;
             Plugin.Log.Information($"[XA] {result.Summary}");
             return result;
@@ -129,9 +131,9 @@ public sealed class DatabaseService : IDisposable
                 result.IntegrityOk = integrityLines.Count == 1
                     && string.Equals(integrityLines[0], "ok", StringComparison.OrdinalIgnoreCase);
                 if (!result.IntegrityOk)
-                    result.Error = integrityLines.Count == 0
-                        ? "quick_check returned no rows."
-                        : string.Join("; ", integrityLines);
+                    result.SetError(integrityLines.Count == 0
+                        ? UiMessage.Key("S5DED1555FAF8F9E5")
+                        : UiMessage.Raw(string.Join("; ", integrityLines)));
             }
 
             using (var probe = conn.BeginTransaction(deferred: false))
@@ -141,15 +143,15 @@ public sealed class DatabaseService : IDisposable
 
             result.WriteOk = true;
             result.Success = result.ReadOk && result.WriteOk && result.IntegrityOk;
-            result.Summary = result.Success
-                ? "Database read/write health check passed."
-                : $"Database integrity check returned: {result.Error}";
+            result.SetSummary(result.Success
+                ? UiMessage.Key("S806A92F7904E36C4")
+                : UiMessage.Format("S51810D062D449400", result.ErrorMessage ?? UiMessage.Raw(result.Error)));
         }
         catch (Exception ex)
         {
-            result.Error = ex.Message;
+            result.SetError(UiMessage.FromException(ex));
             result.Success = false;
-            result.Summary = $"Database health check failed: {ex.Message}";
+            result.SetSummary(UiMessage.Format("S8AF956F9FD6030F7", UiMessage.FromException(ex)));
         }
 
         LastHealthCheck = result;
@@ -189,17 +191,18 @@ public sealed class DatabaseService : IDisposable
         var needsRegionUpgrade = TableExists("xa_characters") && !ColumnExists("xa_characters", "region");
         var needsSharedEstatesUpgrade = TableExists("xa_characters") && !ColumnExists("xa_characters", "shared_estates");
         var needsAetherytesUpgrade = TableExists("xa_characters") && !ColumnExists("xa_characters", "aetherytes_json");
+        var needsTrackingBlocks = !TableExists("character_tracking_blocks");
         var needsRetainerGilRepair = TableExists("xa_characters") && HasNegativeRetainerGilRows();
         var needsFreeCompanyIdRecovery = currentVersion < 21 && TableExists("xa_characters");
 
-        if (currentVersion >= Schema.CurrentVersion && !needsXaUpgrade && !needsRegionUpgrade && !needsSharedEstatesUpgrade && !needsAetherytesUpgrade && !needsRetainerGilRepair)
+        if (currentVersion >= Schema.CurrentVersion && !needsXaUpgrade && !needsRegionUpgrade && !needsSharedEstatesUpgrade && !needsAetherytesUpgrade && !needsTrackingBlocks && !needsRetainerGilRepair)
         {
             Plugin.Log.Information($"[XA] Database schema is up to date (v{currentVersion}).");
             return;
         }
 
         if (HasBackupWorthySchema(conn) && BackupDatabaseFile("pre-schema-migration") == null)
-            throw new InvalidOperationException("Schema migration was refused because a database backup could not be created.");
+            throw UiMessage.CreateException(UiMessage.Key("SFBB2A6DF2066E08D"), text => new InvalidOperationException(text));
 
         using var transaction = conn.BeginTransaction();
         try
@@ -278,10 +281,14 @@ public sealed class DatabaseService : IDisposable
             if (currentVersion < 22 || needsAetherytesUpgrade)
                 Plugin.Log.Information("[XA] Applied schema migration to v22 (per-character teleport destinations)");
 
+            if (currentVersion < 23 || needsTrackingBlocks)
+                Plugin.Log.Information("[XA] Applied schema migration to v23 (character tracking block list)");
+
             EnsureIndexes(conn, transaction);
             UpsertSchemaVersion(conn, transaction);
 
             transaction.Commit();
+            blockedCharacterIds = null;
             Plugin.Log.Information($"[XA] Database schema initialized to v{Schema.CurrentVersion} at {dbPath}");
         }
         catch
@@ -323,6 +330,7 @@ public sealed class DatabaseService : IDisposable
         try
         {
             transaction.Commit();
+            blockedCharacterIds = null;
         }
         finally
         {
@@ -432,10 +440,14 @@ public sealed class DatabaseService : IDisposable
         SqliteTransaction? transaction = null)
     {
         var conn = GetConnection();
+        var writeTransaction = transaction ?? ActiveTransaction;
+        if (IsCharacterTrackingBlocked(conn, writeTransaction, contentId))
+            throw UiMessage.CreateException(UiMessage.Key("SA8AAFEAEFEBEBFEB"), text => new InvalidOperationException(text));
+
         var normalizedFcEstate = HousingPlotSizeData.ApplySizeSuffix(fcEstate);
         var normalizedHousing = XaCharacterSnapshotRepository.NormalizeHousingPayload(personalEstate, sharedEstates, apartment);
         using var cmd = conn.CreateCommand();
-        cmd.Transaction = transaction ?? ActiveTransaction;
+        cmd.Transaction = writeTransaction;
         cmd.CommandText = @"
             INSERT INTO xa_characters (
                 content_id,
@@ -486,7 +498,7 @@ public sealed class DatabaseService : IDisposable
                 imported_from_legacy,
                 updated_utc
             )
-            VALUES (
+            SELECT
                 @cid,
                 @character_name,
                 @world,
@@ -534,7 +546,7 @@ public sealed class DatabaseService : IDisposable
                 @trigger_detail,
                 @imported_from_legacy,
                 @updated_utc
-            )
+            WHERE NOT EXISTS (SELECT 1 FROM character_tracking_blocks WHERE content_id = @cid)
             ON CONFLICT(content_id) DO UPDATE SET
                 character_name = excluded.character_name,
                 world = excluded.world,
@@ -629,7 +641,8 @@ public sealed class DatabaseService : IDisposable
         AddText(cmd, "@trigger_detail", triggerDetail);
         AddInt(cmd, "@imported_from_legacy", importedFromLegacy ? 1 : 0);
         AddText(cmd, "@updated_utc", updatedUtc);
-        cmd.ExecuteNonQuery();
+        if (cmd.ExecuteNonQuery() == 0)
+            throw UiMessage.CreateException(UiMessage.Key("SF0A2142C1820F81D"), text => new InvalidOperationException(text));
     }
 
     public bool TryDropLegacyTablesAfterImport(string backupPath, out string reason)
@@ -671,6 +684,7 @@ public sealed class DatabaseService : IDisposable
         }
 
         var legacyIds = GetContentIds(conn, ActiveTransaction, "characters");
+        legacyIds.ExceptWith(GetContentIds(conn, ActiveTransaction, "character_tracking_blocks"));
         var migratedIds = GetContentIds(conn, ActiveTransaction, "xa_characters");
         if (!LegacyDropProof.CanDrop(legacyIds, migratedIds, true, true, out var missing))
         {
@@ -684,23 +698,47 @@ public sealed class DatabaseService : IDisposable
     }
 
     public void DeleteCharacter(ulong contentId)
+        => DeleteCharacters(new[] { contentId });
+
+    public string DeleteCharacters(IEnumerable<ulong> contentIds)
     {
-        var backupPath = BackupDatabaseFile("pre-delete-character");
-        if (backupPath == null)
-            throw new InvalidOperationException("Character deletion was refused because a database backup could not be created.");
+        ArgumentNullException.ThrowIfNull(contentIds);
+        var selectedIds = contentIds.Distinct().ToArray();
+        if (selectedIds.Length == 0 || selectedIds.Contains(0UL))
+            throw UiMessage.CreateException(UiMessage.Key("SC7D6D84ECF8CAA8E"), text => new ArgumentException(text, nameof(contentIds)));
+        if (ActiveTransaction != null)
+            throw UiMessage.CreateException(UiMessage.Key("SE45EED6A3DFD03A0"), text => new InvalidOperationException(text));
 
         var conn = GetConnection();
-        if (ActiveTransaction != null)
-        {
-            DeleteCharacterInternal(conn, ActiveTransaction, (long)contentId);
-            return;
-        }
+        var backupPath = BackupDatabaseFile("pre-delete-character");
+        if (backupPath == null)
+            throw UiMessage.CreateException(UiMessage.Key("S853F339DF46F0A58"), text => new InvalidOperationException(text));
 
         using var transaction = conn.BeginTransaction();
         try
         {
-            DeleteCharacterInternal(conn, transaction, (long)contentId);
+            var blockedUtc = SnapshotTime.Format(DateTime.UtcNow);
+            foreach (var contentId in selectedIds)
+            {
+                var character = ReadCharacterForBlocking(conn, transaction, contentId);
+                using var blockCmd = conn.CreateCommand();
+                blockCmd.Transaction = transaction;
+                blockCmd.CommandText = @"
+                    INSERT INTO character_tracking_blocks(content_id, character_name, world, blocked_utc)
+                    VALUES (@cid, @name, @world, @blocked)
+                    ON CONFLICT(content_id) DO NOTHING";
+                AddId(blockCmd, "@cid", contentId);
+                AddText(blockCmd, "@name", character.Name);
+                AddText(blockCmd, "@world", character.World);
+                AddText(blockCmd, "@blocked", blockedUtc);
+                blockCmd.ExecuteNonQuery();
+            }
+
+            foreach (var contentId in selectedIds)
+                DeleteCharacterInternal(conn, transaction, SqliteIdentity.Encode(contentId));
             transaction.Commit();
+            blockedCharacterIds = null;
+            return backupPath;
         }
         catch
         {
@@ -709,11 +747,103 @@ public sealed class DatabaseService : IDisposable
         }
     }
 
+    public bool IsCharacterTrackingBlocked(ulong contentId)
+    {
+        if (contentId == 0)
+            return false;
+        if (ActiveTransaction != null)
+            return IsCharacterTrackingBlocked(GetConnection(), ActiveTransaction, contentId);
+        if (blockedCharacterIds == null)
+        {
+            var refreshed = new HashSet<ulong>();
+            using var cmd = GetConnection().CreateCommand();
+            cmd.CommandText = "SELECT content_id FROM character_tracking_blocks";
+            using var reader = cmd.ExecuteReader();
+            while (reader.Read())
+                refreshed.Add(SqliteIdentity.Decode(reader.GetInt64(0)));
+            blockedCharacterIds = refreshed;
+        }
+        return blockedCharacterIds.Contains(contentId);
+    }
+
+    private static bool IsCharacterTrackingBlocked(SqliteConnection conn, SqliteTransaction? transaction, ulong contentId)
+    {
+        using var cmd = conn.CreateCommand();
+        cmd.Transaction = transaction;
+        cmd.CommandText = "SELECT 1 FROM character_tracking_blocks WHERE content_id = @cid LIMIT 1";
+        AddId(cmd, "@cid", contentId);
+        return cmd.ExecuteScalar() != null;
+    }
+
+    public List<BlockedCharacterEntry> GetBlockedCharacters()
+    {
+        var results = new List<BlockedCharacterEntry>();
+        using var cmd = GetConnection().CreateCommand();
+        cmd.Transaction = ActiveTransaction;
+        cmd.CommandText = @"
+            SELECT content_id, character_name, world, blocked_utc
+            FROM character_tracking_blocks
+            ORDER BY character_name COLLATE NOCASE, world COLLATE NOCASE, content_id";
+        using var reader = cmd.ExecuteReader();
+        while (reader.Read())
+        {
+            results.Add(new BlockedCharacterEntry
+            {
+                ContentId = SqliteIdentity.Decode(reader.GetInt64(0)),
+                Name = reader.GetString(1),
+                World = reader.GetString(2),
+                BlockedUtc = reader.GetString(3),
+            });
+        }
+        return results;
+    }
+
+    public bool UnblockCharacter(ulong contentId)
+    {
+        if (contentId == 0)
+            return false;
+        using var cmd = GetConnection().CreateCommand();
+        cmd.Transaction = ActiveTransaction;
+        cmd.CommandText = "DELETE FROM character_tracking_blocks WHERE content_id = @cid";
+        AddId(cmd, "@cid", contentId);
+        var removed = cmd.ExecuteNonQuery() > 0;
+        if (removed && ActiveTransaction == null)
+            blockedCharacterIds = null;
+        return removed;
+    }
+
+    private static BlockedCharacterEntry ReadCharacterForBlocking(SqliteConnection conn, SqliteTransaction transaction, ulong contentId)
+    {
+        foreach (var table in new[] { "xa_characters", "characters", "character_tracking_blocks" })
+        {
+            if (!TableExists(conn, transaction, table))
+                continue;
+            var nameColumn = table == "characters" ? "name" : "character_name";
+            var nameSql = ColumnExists(conn, transaction, table, nameColumn) ? Ident(nameColumn) : "''";
+            var worldSql = ColumnExists(conn, transaction, table, "world") ? "world" : "''";
+            using var cmd = conn.CreateCommand();
+            cmd.Transaction = transaction;
+            cmd.CommandText = $"SELECT {nameSql}, {worldSql} FROM {Ident(table)} WHERE content_id = @cid LIMIT 1";
+            AddId(cmd, "@cid", contentId);
+            using var reader = cmd.ExecuteReader();
+            if (reader.Read())
+            {
+                return new BlockedCharacterEntry
+                {
+                    ContentId = contentId,
+                    Name = reader.IsDBNull(0) ? string.Empty : reader.GetString(0),
+                    World = reader.IsDBNull(1) ? string.Empty : reader.GetString(1),
+                };
+            }
+        }
+        throw UiMessage.CreateException(UiMessage.Key("SDDD1F007BB41D9A7"), text => new InvalidOperationException(text));
+    }
+
     public void ClearAllCharacterData()
     {
         var backupPath = BackupDatabaseFile("pre-clear-all");
         if (backupPath == null)
-            throw new InvalidOperationException("Clear-all was refused because a database backup could not be created.");
+            throw UiMessage.CreateException(UiMessage.Key("SFAA84857F907DE9E"), text => new InvalidOperationException(text));
 
         var conn = GetConnection();
         if (ActiveTransaction != null)
@@ -1353,6 +1483,8 @@ public sealed class DatabaseService : IDisposable
                 legacyRow = ReadLegacyMigrationRow(rowReader);
             }
             lastSignedContentId = unchecked((long)legacyRow.ContentId);
+            if (IsCharacterTrackingBlocked(conn, transaction, legacyRow.ContentId))
+                continue;
 
             var datacenter = XaCharacterSnapshotRepository.ResolveDatacenter(legacyRow.World, legacyRow.Datacenter);
             var region = XaCharacterSnapshotRepository.ResolveRegion(legacyRow.World);

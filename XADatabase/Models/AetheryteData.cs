@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -32,27 +33,31 @@ public static class AetheryteData
 {
     public const int MaximumDestinations = 4096;
 
-    public static string FormatLocation(AetheryteEntry entry)
+    public static string FormatLocation(AetheryteEntry entry) => LocationMessage(entry).Original;
+
+    public static string FormatLocationDisplay(AetheryteEntry entry) => LocationMessage(entry).Display;
+
+    private static UiMessage LocationMessage(AetheryteEntry entry)
     {
         if (entry.IsSharedHouse)
-            return $"Shared Estate - Ward {entry.Ward}, Plot {entry.Plot}";
+            return UiMessage.Format("SC8E0A64665C94C76", entry.Ward, entry.Plot);
         if (entry.IsApartment)
-            return "Apartment";
+            return UiMessage.Key("S3FC028FFBB163293");
 
         // EstateType is not a housing flag: even zero denotes an FC estate.
         // Interpret it only in the residential districts used by HousingCollector.
         if (entry.TerritoryId is not (339 or 340 or 341 or 641 or 979))
-            return "-";
+            return UiMessage.Raw("-");
 
         return entry.EstateType switch
         {
-            0 => "FC Estate",
-            1 => "Private Chambers",
-            2 => "Private Estate",
-            4 => "Shared Estate",
-            5 => "Apartment Building",
-            6 => "Apartment",
-            _ => "Housing",
+            0 => UiMessage.Key("SCEFAADD2A645EFF3"),
+            1 => UiMessage.Key("SFC7DF7A9A99E7B6D"),
+            2 => UiMessage.Key("SF1878A5BD2C9D20B"),
+            4 => UiMessage.Key("SDD658E234182F543"),
+            5 => UiMessage.Key("S64DC43DBD268266C"),
+            6 => UiMessage.Key("S3FC028FFBB163293"),
+            _ => UiMessage.Key("S76F5AD6722C4FC79"),
         };
     }
 

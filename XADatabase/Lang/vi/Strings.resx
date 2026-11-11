@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- XA Database UI text. Keep resource keys, numbered placeholders and protocol tokens stable. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="S0238F78295F749C2" xml:space="preserve">
+    <value>Không thể mở thư mục: {0}</value>
+  </data>
+  <data name="S032AE6EFD99CE8CC" xml:space="preserve">
+    <value>Tủ đồ</value>
+  </data>
+  <data name="S03BD054B237A0FA2" xml:space="preserve">
+    <value>Lệnh gọi IPC khả dụng</value>
+  </data>
+  <data name="S03C9B82737C0DF5D" xml:space="preserve">
+    <value>Làm mới dữ liệu trực tiếp và lưu bản chụp vào cơ sở dữ liệu</value>
+  </data>
+  <data name="S04143C88F08C8755" xml:space="preserve">
+    <value>Đăng nhập nhân vật và làm mới ngoài màn hình tải để ghi nhận các điểm nhân vật có thể đến.</value>
+  </data>
+  <data name="S0447FE78FFB9F4B1" xml:space="preserve">
+    <value>Bản mở rộng</value>
+  </data>
+  <data name="S06A1AD637E7F4FBA" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="S07A4EA593AC57300" xml:space="preserve">
+    <value>Người hầu ({0})</value>
+  </data>
+  <data name="S07D88BC00368A01D" xml:space="preserve">
+    <value>Mở plugin khi tải</value>
+  </data>
+  <data name="S083BEEC45F76779E" xml:space="preserve">
+    <value>Phiên bản plugin (ví dụ "{0}")</value>
+  </data>
+  <data name="S091F53012D432DF3" xml:space="preserve">
+    <value>Bỏ qua lưu vì bản chụp mới cũ hơn hoặc có chất lượng thấp hơn bản đã lưu.</value>
+  </data>
+  <data name="S0965D75E592D495F" xml:space="preserve">
+    <value>Nhận ulong contentId và uint aetheryteId (contentId 0 = hiện tại); true nếu ID có trong danh sách đã biết mới nhất</value>
+  </data>
+  <data name="S096B73624B092BDC" xml:space="preserve">
+    <value>Đang lưu</value>
+  </data>
+  <data name="S09B7BF035BBDCCC6" xml:space="preserve">
+    <value>Nhà ở cá nhân</value>
+  </data>
+  <data name="S0A00CA8D368C83D2" xml:space="preserve">
+    <value>Không thể thu thập dữ liệu người hầu hiện tại khi túi đồ thay đổi.</value>
+  </data>
+  <data name="S0A5DCFE0C0A63629" xml:space="preserve">
+    <value>Tìm vị trí vật phẩm</value>
+  </data>
+  <data name="S0A879412C6448035" xml:space="preserve">
+    <value>Giới hạn nhân vật trong chú giải</value>
+  </data>
+  <data name="S0ACC30AEC7D696BD" xml:space="preserve">
+    <value>Nhiệm vụ đang làm ({0})</value>
+  </data>
+  <data name="S0B38EAC7037C64FE" xml:space="preserve">
+    <value>Đã xác nhận trống</value>
+  </data>
+  <data name="S0C0EF40217B87CF5" xml:space="preserve">
+    <value>Tinh thể của người hầu</value>
+  </data>
+  <data name="S0C7823E8C759AF7D" xml:space="preserve">
+    <value>Kho chứa</value>
+  </data>
+  <data name="S0CE1CBF9464231D9" xml:space="preserve">
+    <value>Bỏ qua kiểm tra cơ sở dữ liệu vì đang có giao dịch.</value>
+  </data>
+  <data name="S0CE2743388FBD34E" xml:space="preserve">
+    <value>Dữ liệu JSON có cấu trúc mô tả kết quả lần lưu gần nhất</value>
+  </data>
+  <data name="S0D1A96DC3ED9A35C" xml:space="preserve">
+    <value>Gil trong rương hội</value>
+  </data>
+  <data name="S0D21BD52022CA7F7" xml:space="preserve">
+    <value>Trực tuyến</value>
+  </data>
+  <data name="S0D575EB6C04BD07B" xml:space="preserve">
+    <value>Tốc độ</value>
+  </data>
+  <data name="S0D83E35074B3D840" xml:space="preserve">
+    <value>  Chưa ghi nhận. Mở kho này trong trò chơi rồi lưu.</value>
+  </data>
+  <data name="S0DF9565AAC93AF7A" xml:space="preserve">
+    <value>Thú cưỡi</value>
+  </data>
+  <data name="S0E66373F45DCF3DD" xml:space="preserve">
+    <value>Nhãn</value>
+  </data>
+  <data name="S0EF264FA9E6F08BB" xml:space="preserve">
+    <value> [Nhiệm vụ hoàn tất]</value>
+  </data>
+  <data name="S1044A4C056D0D685" xml:space="preserve">
+    <value>Thành viên</value>
+  </data>
+  <data name="S10B089FB5D57BE1E" xml:space="preserve">
+    <value>Hiện mục chưa thu thập</value>
+  </data>
+  <data name="S10E656210459117A" xml:space="preserve">
+    <value>Không có dữ liệu tiểu đội.</value>
+  </data>
+  <data name="S112B3DAF205126AC" xml:space="preserve">
+    <value>dữ liệu tiểu đội chưa được tải</value>
+  </data>
+  <data name="S11A6767D5674C7E4" xml:space="preserve">
+    <value>Xong</value>
+  </data>
+  <data name="S1257AC04471DB97B" xml:space="preserve">
+    <value>Giới hạn</value>
+  </data>
+  <data name="S12EED28D13D514EF" xml:space="preserve">
+    <value>Đã ghi nhận {0}/{1} aetheryte trong danh mục; quan sát {2} điểm đến, gồm nhà ở.</value>
+  </data>
+  <data name="S135F5F742AD0DE08" xml:space="preserve">
+    <value>Lọc theo ID, điểm đến hoặc khu vực</value>
+  </data>
+  <data name="S13D41EA5C48B57AC" xml:space="preserve">
+    <value>Không xếp hàng lưu bản chụp vì theo dõi nhân vật bị chặn.</value>
+  </data>
+  <data name="S1405A63E8A78B85C" xml:space="preserve">
+    <value>Nhân vật</value>
+  </data>
+  <data name="S143B270A32602D41" xml:space="preserve">
+    <value>Hoàn tất</value>
+  </data>
+  <data name="S1445831ADEAE3599" xml:space="preserve">
+    <value>Thu thập khi đóng nhật ký thất bại; giữ nguyên lượt nhận nhiệm vụ trước đó.</value>
+  </data>
+  <data name="S14574D3F46BA2C9A" xml:space="preserve">
+    <value>Cơ sở dữ liệu đang được lưu. Hãy thử lại khi hoàn tất.</value>
+  </data>
+  <data name="S14F6248D714CA9C7" xml:space="preserve">
+    <value>Đơn giá</value>
+  </data>
+  <data name="S1503916A2AB2B0FD" xml:space="preserve">
+    <value>Thẻ</value>
+  </data>
+  <data name="S1533D367E933E4C2" xml:space="preserve">
+    <value>Đã thu thập</value>
+  </data>
+  <data name="S15B61974B2707A7B" xml:space="preserve">
+    <value>Vị trí</value>
+  </data>
+  <data name="S15FC384ACE23D4D9" xml:space="preserve">
+    <value>Mặc định tắt. XA Database chỉ giữ 50 kết quả lưu gần nhất trong bộ nhớ của phiên plugin này.</value>
+  </data>
+  <data name="S16DCAA923F16B449" xml:space="preserve">
+    <value>Trả về</value>
+  </data>
+  <data name="S1709305C9FA966D1" xml:space="preserve">
+    <value>Cấp</value>
+  </data>
+  <data name="S1746B763AC4CF9AE" xml:space="preserve">
+    <value>Túi đồ người hầu</value>
+  </data>
+  <data name="S17A9D4874CD22875" xml:space="preserve">
+    <value>Thành viên hội ({0} trực tuyến / tổng {1})</value>
+  </data>
+  <data name="S17ECC6C15565FAF4" xml:space="preserve">
+    <value>Túi đồ 3</value>
+  </data>
+  <data name="S180888143EFE0354" xml:space="preserve">
+    <value>Đã xếp hàng lưu</value>
+  </data>
+  <data name="S183888021889E822" xml:space="preserve">
+    <value>Tầm xa</value>
+  </data>
+  <data name="S1946586C33C10399" xml:space="preserve">
+    <value>Xóa nhiều</value>
+  </data>
+  <data name="S197C6DC814E75B70" xml:space="preserve">
+    <value>Giữ nguyên bản chụp hiện có.</value>
+  </data>
+  <data name="S19CC8D6CD6407CBC" xml:space="preserve">
+    <value>trình quản lý túi đồ chưa sẵn sàng</value>
+  </data>
+  <data name="S1A1C75E2DECC063E" xml:space="preserve">
+    <value>Dữ liệu hội chỉ có trên thế giới gốc của bạn.</value>
+  </data>
+  <data name="S1B0337AFAE9C42F4" xml:space="preserve">
+    <value>Chưa ghi nhận mức sử dụng của cả bốn túi chính.</value>
+  </data>
+  <data name="S1B18EBBC3F490C84" xml:space="preserve">
+    <value>Chiến đấu</value>
+  </data>
+  <data name="S1B367B9AE12589A0" xml:space="preserve">
+    <value>Kho trang bị - Vòng tay</value>
+  </data>
+  <data name="S1B4E5599FCA6BAD6" xml:space="preserve">
+    <value>Đã bỏ bản chụp trong hàng đợi vì phiên nhân vật thay đổi hoặc theo dõi bị chặn.</value>
+  </data>
+  <data name="S1C41C2A178AA300D" xml:space="preserve">
+    <value>Gil</value>
+  </data>
+  <data name="S1C460C24A8D12A85" xml:space="preserve">
+    <value>[XA.DB TASK] Đã xếp hàng lưu bản chụp qua {0}: {1}</value>
+  </data>
+  <data name="S1C4C09864D40CE96" xml:space="preserve">
+    <value>{0}
+Không tìm thấy tinh thể linh hồn {1} trong túi đồ, ngăn tinh thể trang bị hoặc đồ đang mặc của nhân vật.</value>
+  </data>
+  <data name="S1CA35476452FA3E7" xml:space="preserve">
+    <value>Chưa đăng nhập — chọn nhân vật ở trên để xem dữ liệu.</value>
+  </data>
+  <data name="S1CFD321B2044FF88" xml:space="preserve">
+    <value>[XA.DB TASK] Từ chối nhập dữ liệu cũ vì sao lưu trước khi nhập thất bại.</value>
+  </data>
+  <data name="S1D661D937F8F3E63" xml:space="preserve">
+    <value>Xuất CSV mọi nhân vật</value>
+  </data>
+  <data name="S1DC73B9111CCDC2F" xml:space="preserve">
+    <value>Hạng {0}</value>
+  </data>
+  <data name="S1E199471B45D7087" xml:space="preserve">
+    <value>Túi chính: đã dùng {0}, trống {1}, tổng {2} ô. Bản chụp đã lưu.</value>
+  </data>
+  <data name="S1F1B978E67A807DE" xml:space="preserve">
+    <value>Chuyến thám hiểm</value>
+  </data>
+  <data name="S209974C6B8500116" xml:space="preserve">
+    <value>Chưa thu thập dữ liệu nghề. Nhấp Làm mới.</value>
+  </data>
+  <data name="S21DC5B0E7959DE56" xml:space="preserve">
+    <value>Luôn tải ({0}): {1}</value>
+  </data>
+  <data name="S2238EE2471F1F695" xml:space="preserve">
+    <value>Cần nhân vật đã lưu với thông tin hội đã xác định.</value>
+  </data>
+  <data name="S22BE006BC3C8BD90" xml:space="preserve">
+    <value>Xóa nhật ký tác vụ</value>
+  </data>
+  <data name="S2324AD42E677AE15" xml:space="preserve">
+    <value>Người hầu {0}</value>
+  </data>
+  <data name="S233259128DB1F0C0" xml:space="preserve">
+    <value>Nhiệm vụ</value>
+  </data>
+  <data name="S234E89CCC59A9EEF" xml:space="preserve">
+    <value>Giám sát cửa sổ</value>
+  </data>
+  <data name="S236E146971493EEB" xml:space="preserve">
+    <value>Kích hoạt giao diện: {0} / {1}</value>
+  </data>
+  <data name="S23965A5DDD25912D" xml:space="preserve">
+    <value>  Túi đồ ({0} loại vật phẩm, tổng {1})</value>
+  </data>
+  <data name="S23C1CB78A3B43747" xml:space="preserve">
+    <value>ID nội dung</value>
+  </data>
+  <data name="S23E2B385F87CB62C" xml:space="preserve">
+    <value>Ngôn ngữ này không khả dụng vì tài nguyên dịch chưa đầy đủ.</value>
+  </data>
+  <data name="S23FB9F94432922B6" xml:space="preserve">
+    <value>không thể đọc lượt nhận leve từ nhật ký đã tải</value>
+  </data>
+  <data name="S24FF89F3339695A5" xml:space="preserve">
+    <value>Danh sách JSON có cấu trúc hợp nhất bản chụp mọi nhân vật đã lưu và các bản ghi cũ</value>
+  </data>
+  <data name="S25A954C7EFFB5B84" xml:space="preserve">
+    <value>Kho trang bị - Phụ kiện</value>
+  </data>
+  <data name="S264A44A9F4606627" xml:space="preserve">
+    <value>cửa sổ nhật ký chưa được tải</value>
+  </data>
+  <data name="S26667B9A51BE83FC" xml:space="preserve">
+    <value>[XA.DB TASK] Đã xóa sạch mọi bảng XA Database.</value>
+  </data>
+  <data name="S2676BF381EE13782" xml:space="preserve">
+    <value>Chỉ chuỗi thông tin căn hộ</value>
+  </data>
+  <data name="S26FA09C5108A37FF" xml:space="preserve">
+    <value>Sao chép nhật ký tác vụ</value>
+  </data>
+  <data name="S27BBA7ADED27CBD4" xml:space="preserve">
+    <value>Chuyển về Nhân vật hiện tại (trực tiếp) trước khi lưu.</value>
+  </data>
+  <data name="S280E3D53BE822605" xml:space="preserve">
+    <value>Tinh thông</value>
+  </data>
+  <data name="S28F67D29F2E71463" xml:space="preserve">
+    <value>Kho trang bị - Thân</value>
+  </data>
+  <data name="S292C06F0045A45D0" xml:space="preserve">
+    <value>Danh mục</value>
+  </data>
+  <data name="S292F1C2B0A0BC634" xml:space="preserve">
+    <value>Kho trang bị - Chân</value>
+  </data>
+  <data name="S293D404A500F5F9A" xml:space="preserve">
+    <value>Điểm đến</value>
+  </data>
+  <data name="S29FF9B45C696DA94" xml:space="preserve">
+    <value>Giao diện đang mở ({0}):</value>
+  </data>
+  <data name="S2A4DA715AE8664CC" xml:space="preserve">
+    <value>Hiện "[XA] Database has been saved." trong chat mỗi khi lưu dữ liệu.</value>
+  </data>
+  <data name="S2ACA7648EC1E46C1" xml:space="preserve">
+    <value>Túi đồ (luôn tải)</value>
+  </data>
+  <data name="S2B8F7592D572F3B1" xml:space="preserve">
+    <value>Tiểu đội</value>
+  </data>
+  <data name="S2BA69E0B0AC87D99" xml:space="preserve">
+    <value>Cảnh báo ({0}):</value>
+  </data>
+  <data name="S2BD7A28650E52CD8" xml:space="preserve">
+    <value>chưa xác nhận được danh tính hội trong ngữ cảnh nhân vật hiện tại</value>
+  </data>
+  <data name="S2CD16D2BC96F4097" xml:space="preserve">
+    <value>Xóa {0} và chặn theo dõi tiếp cho đến khi bỏ chặn bên dưới.</value>
+  </data>
+  <data name="S2D5A77C1DFF5F639" xml:space="preserve">
+    <value>Lịch sử lưu</value>
+  </data>
+  <data name="S2D9C014A222DB12A" xml:space="preserve">
+    <value>TỐI ĐA</value>
+  </data>
+  <data name="S2DEB1D151652B7C4" xml:space="preserve">
+    <value>Hội / Nhà ở</value>
+  </data>
+  <data name="S2E5FFE2CA6851003" xml:space="preserve">
+    <value>ID vật phẩm</value>
+  </data>
+  <data name="S2E758749DACA0A50" xml:space="preserve">
+    <value>{0} - Cấp {1}</value>
+  </data>
+  <data name="S2E8FBF12FC672358" xml:space="preserve">
+    <value>giới hạn danh sách dịch chuyển không hợp lệ</value>
+  </data>
+  <data name="S2ED9321D0C105731" xml:space="preserve">
+    <value>Gil người hầu</value>
+  </data>
+  <data name="S2F17A0F8D518E491" xml:space="preserve">
+    <value>Nghề</value>
+  </data>
+  <data name="S304A3AC2354ED715" xml:space="preserve">
+    <value>Bỏ chặn thất bại: {0}</value>
+  </data>
+  <data name="S309955E00850B8AF" xml:space="preserve">
+    <value>Chung</value>
+  </data>
+  <data name="S30F815D2D6D15DB9" xml:space="preserve">
+    <value>Nhân vật cũ: {0} | xa_characters: {1}</value>
+  </data>
+  <data name="S31E2BD9B8155F0BB" xml:space="preserve">
+    <value>Không có phần túi đồ phù hợp cho nhân vật này.</value>
+  </data>
+  <data name="S3229D16CA643CB86" xml:space="preserve">
+    <value>Chưa xác nhận</value>
+  </data>
+  <data name="S32470734FF20AB91" xml:space="preserve">
+    <value>Bỏ qua lưu bản chụp vì túi đồ trong bộ nhớ đệm thuộc nhân vật khác.</value>
+  </data>
+  <data name="S33071635FE9E72F7" xml:space="preserve">
+    <value>Kết quả gần nhất: {0} • {1} • {2}</value>
+  </data>
+  <data name="S3461785631C7B0C7" xml:space="preserve">
+    <value>chủ nhật ký thay đổi trong lúc thu thập</value>
+  </data>
+  <data name="S346FF810352DD2CB" xml:space="preserve">
+    <value>(Bản chụp cơ sở dữ liệu)</value>
+  </data>
+  <data name="S34C59B4CADD6ADD7" xml:space="preserve">
+    <value>Free Company</value>
+  </data>
+  <data name="S3506578D2291738A" xml:space="preserve">
+    <value>Chọn nhân vật, giữ Ctrl rồi nhấp Xóa. Các nhân vật bị xóa sẽ ngừng được theo dõi.</value>
+  </data>
+  <data name="S356FF930B82A167B" xml:space="preserve">
+    <value>Kho trang bị - Khuyên tai</value>
+  </data>
+  <data name="S358FD9EED262500E" xml:space="preserve">
+    <value>Tàu ngầm</value>
+  </data>
+  <data name="S3610231FDCABED6D" xml:space="preserve">
+    <value>Đã trở về</value>
+  </data>
+  <data name="S3664895579F0A7E6" xml:space="preserve">
+    <value>Xuất</value>
+  </data>
+  <data name="S36B6CA1886195C93" xml:space="preserve">
+    <value>Theo dõi</value>
+  </data>
+  <data name="S375FFF2A00EE036D" xml:space="preserve">
+    <value>Tóm tắt JSON có cấu trúc của bản chụp nhân vật hiện tại</value>
+  </data>
+  <data name="S376F5847F2D588D5" xml:space="preserve">
+    <value>Giữ Ctrl+Shift để bật chức năng xóa.</value>
+  </data>
+  <data name="S37A314894DBC05AA" xml:space="preserve">
+    <value>Nhập bảng cũ</value>
+  </data>
+  <data name="S37E79233BBF51010" xml:space="preserve">
+    <value>Nhận JSON gồm contentId (0=hiện tại), itemIds và sources/isHq tùy chọn; trả về các phần armoire và glamourDresser riêng</value>
+  </data>
+  <data name="S37E9D404C73CC84F" xml:space="preserve">
+    <value>Không có danh mục điểm đến đầy đủ. Các điểm đã quan sát trước đó vẫn được hiển thị.</value>
+  </data>
+  <data name="S3843971DCFDEE508" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="S38A186BB32684C56" xml:space="preserve">
+    <value>Đã cập nhật {0}</value>
+  </data>
+  <data name="S38C294AF3A56473B" xml:space="preserve">
+    <value>Nhân vật hiện tại (trực tiếp)</value>
+  </data>
+  <data name="S3908E53269831440" xml:space="preserve">
+    <value>Gil Free Company</value>
+  </data>
+  <data name="S390F25134BA04A8E" xml:space="preserve">
+    <value>Thành phố</value>
+  </data>
+  <data name="S396DFC1BDC5A725F" xml:space="preserve">
+    <value>{0}  (Chưa ghi nhận)</value>
+  </data>
+  <data name="S3973FEE211193180" xml:space="preserve">
+    <value>Trang người hầu {0}</value>
+  </data>
+  <data name="S39A23112317B3E7E" xml:space="preserve">
+    <value>Khả dụng — chú giải vật phẩm trong trò chơi có thể hiển thị tóm tắt sở hữu XA.</value>
+  </data>
+  <data name="S39B3F230AB71BEF4" xml:space="preserve">
+    <value>Không thể đọc danh sách chặn: {0}</value>
+  </data>
+  <data name="S3A16CAFE081E6899" xml:space="preserve">
+    <value>Thêm số phiên bản hiện tại vào thanh tiêu đề cửa sổ chính XA Database.</value>
+  </data>
+  <data name="S3A1F6A1F95EC7BB9" xml:space="preserve">
+    <value>Lưu IPC sau khi đăng xuất</value>
+  </data>
+  <data name="S3A30B2D3A311DF69" xml:space="preserve">
+    <value>Kho trang bị</value>
+  </data>
+  <data name="S3A62725216BF064A" xml:space="preserve">
+    <value>Xu nhiệm vụ</value>
+  </data>
+  <data name="S3AC1A9EC4FA7A9FA" xml:space="preserve">
+    <value>Loại tiền</value>
+  </data>
+  <data name="S3ACDD8B3420DB663" xml:space="preserve">
+    <value>    {0} (đã tải)</value>
+  </data>
+  <data name="S3B1FE138209B296C" xml:space="preserve">
+    <value>Túi đồ chính</value>
+  </data>
+  <data name="S3B3743EC6C83E553" xml:space="preserve">
+    <value>Túi đồ 2</value>
+  </data>
+  <data name="S3B8A17895496EECD" xml:space="preserve">
+    <value>{0} kết quả</value>
+  </data>
+  <data name="S3B8D3AEEFFD977D0" xml:space="preserve">
+    <value>Đã giải phóng</value>
+  </data>
+  <data name="S3BD72F47EFD04A92" xml:space="preserve">
+    <value>Từ chối nhập dữ liệu cũ: sao lưu cơ sở dữ liệu trước khi nhập thất bại.</value>
+  </data>
+  <data name="S3BD7B0C830B9C17A" xml:space="preserve">
+    <value>Đặt lại gil rương FC thất bại. Không có thay đổi nào được áp dụng; hãy kiểm tra nhật ký và thử lại.</value>
+  </data>
+  <data name="S3E285014A42B0382" xml:space="preserve">
+    <value>Đang hiển thị nhiệm vụ được lưu gần nhất của nhân vật này.</value>
+  </data>
+  <data name="S3E54DB194EC53E8F" xml:space="preserve">
+    <value>Xuất bản chụp JSON</value>
+  </data>
+  <data name="S3F91391122918036" xml:space="preserve">
+    <value>Người hầu</value>
+  </data>
+  <data name="S3FC028FFBB163293" xml:space="preserve">
+    <value>Căn hộ</value>
+  </data>
+  <data name="S405A683A7FD2F2C1" xml:space="preserve">
+    <value>Người hầu: {0}</value>
+  </data>
+  <data name="S40C9E59C5E152B0A" xml:space="preserve">
+    <value>Lỗi thời</value>
+  </data>
+  <data name="S40DE32B4B252D6EC" xml:space="preserve">
+    <value>Trạng thái bản chụp: {0}</value>
+  </data>
+  <data name="S4135FDA45CA8361C" xml:space="preserve">
+    <value>nhân vật trực tiếp chưa sẵn sàng hoặc đang chuyển vùng</value>
+  </data>
+  <data name="S41498B44BAAD02FF" xml:space="preserve">
+    <value>Gọi từng người hầu tại chuông triệu hồi để quét túi đồ của họ.</value>
+  </data>
+  <data name="S4169F30DF13B9BC3" xml:space="preserve">
+    <value>Đã bỏ qua lưu bản chụp.</value>
+  </data>
+  <data name="S418A747504BD0569" xml:space="preserve">
+    <value>Nhấn 'nhập bảng cũ' để tạo lại xa_characters và xóa bố cục bảng cũ, hoặc nhấn 'xóa tất cả bảng và bắt đầu lại'. Mỗi thao tác yêu cầu giữ trong 3 giây.</value>
+  </data>
+  <data name="S422D450805E4CCBB" xml:space="preserve">
+    <value>Khớp khóa vật phẩm chính xác (nhận khóa itemId:isHq phân cách bằng dấu phẩy/xuống dòng, trả về các dòng Character@World)</value>
+  </data>
+  <data name="S434D23BB463022E3" xml:space="preserve">
+    <value>Aetheryte đã mở khóa</value>
+  </data>
+  <data name="S435A25C28C64A044" xml:space="preserve">
+    <value>dữ liệu phương tiện xưởng chưa được tải</value>
+  </data>
+  <data name="S43B7C75D56F02A88" xml:space="preserve">
+    <value>Nhật ký</value>
+  </data>
+  <data name="S43E22D414D10FF31" xml:space="preserve">
+    <value>Bộ hẹn giờ lưu tự động</value>
+  </data>
+  <data name="S445D87360CB85067" xml:space="preserve">
+    <value>Làm mới + Lưu</value>
+  </data>
+  <data name="S447D874CC591CFF2" xml:space="preserve">
+    <value>Tiến độ MSQ</value>
+  </data>
+  <data name="S448BF3E5DF1F6CF5" xml:space="preserve">
+    <value>Đang ghé thăm {0} — hiển thị dữ liệu FC đã lưu từ {1}.</value>
+  </data>
+  <data name="S44BC32C787166B66" xml:space="preserve">
+    <value>Chưa thu thập dữ liệu tiền tệ. Nhấn Làm mới.</value>
+  </data>
+  <data name="S45940AC335FC57E7" xml:space="preserve">
+    <value>Tên nhân vật hiện tại</value>
+  </data>
+  <data name="S4664827F8E890192" xml:space="preserve">
+    <value>Tiến độ</value>
+  </data>
+  <data name="S4703FD70DFD54415" xml:space="preserve">
+    <value>ETA</value>
+  </data>
+  <data name="S47113583760F1AD1" xml:space="preserve">
+    <value>Trình theo dõi cửa sổ không thể thu thập dữ liệu chuyến thám hiểm khi cửa sổ xưởng đang mở.</value>
+  </data>
+  <data name="S47A1FF3DF354DFEC" xml:space="preserve">
+    <value>  Mặt hàng rao bán ({0}) — Tổng giá trị: {1:N0} gil</value>
+  </data>
+  <data name="S48562ECDA3E4EFD0" xml:space="preserve">
+    <value>Thẻ Free Company hiện tại</value>
+  </data>
+  <data name="S4871794EF5B3AFB7" xml:space="preserve">
+    <value>Tìm vật phẩm JSON giới hạn trong nhân vật hiện tại cho công cụ tự động hóa</value>
+  </data>
+  <data name="S48E9FC2874B297FF" xml:space="preserve">
+    <value>Nhà cá nhân</value>
+  </data>
+  <data name="S49B82D6448C20053" xml:space="preserve">
+    <value>Dữ liệu Free Company không có trong các bảng cũ.</value>
+  </data>
+  <data name="S49C266BAAAA70981" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="S49E96D7CDF58069C" xml:space="preserve">
+    <value>Số lượng</value>
+  </data>
+  <data name="S4A00629C1DFC0C81" xml:space="preserve">
+    <value>Không có dữ liệu thành viên FC.</value>
+  </data>
+  <data name="S4A01B8185EA4577F" xml:space="preserve">
+    <value>Cửa sổ được theo dõi</value>
+  </data>
+  <data name="S4A165D637D80B8B6" xml:space="preserve">
+    <value>Xóa nhân vật hiện tại</value>
+  </data>
+  <data name="S4A46E0B800579CFE" xml:space="preserve">
+    <value>Lưu qua IPC</value>
+  </data>
+  <data name="S4A9B23D374CE9E81" xml:space="preserve">
+    <value>Plugin khác có thể gọi các kênh IPC này để tương tác với XA Database.</value>
+  </data>
+  <data name="S4AF86BA8F580244E" xml:space="preserve">
+    <value>Khinh khí cầu</value>
+  </data>
+  <data name="S4B242C61777D1764" xml:space="preserve">
+    <value>Kho trang bị - Đầu</value>
+  </data>
+  <data name="S4B68AB3847FEDA7D" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="S4B9176AD7E36C8B6" xml:space="preserve">
+    <value>trình quản lý nhiệm vụ chưa sẵn sàng</value>
+  </data>
+  <data name="S4BAD2B4E3A4E9DAC" xml:space="preserve">
+    <value>Lỗi xuất: {0}</value>
+  </data>
+  <data name="S4C8A829502398E99" xml:space="preserve">
+    <value>Làm mới dữ liệu trực tiếp vào bộ nhớ (không ghi cơ sở dữ liệu)</value>
+  </data>
+  <data name="S4D4BEB05CB06CB8A" xml:space="preserve">
+    <value>Người hầu</value>
+  </data>
+  <data name="S4DA2492FA9719447" xml:space="preserve">
+    <value>Gil của nhân vật hiện tại</value>
+  </data>
+  <data name="S4DABE7A9FB24BE68" xml:space="preserve">
+    <value>Chưa thu thập</value>
+  </data>
+  <data name="S4ECF199A726B8C02" xml:space="preserve">
+    <value>{0}
+Quyền sở hữu tinh thể linh hồn chưa được xác nhận bằng lần thu thập túi đồ đầy đủ. Hãy làm mới khi đăng nhập nhân vật này.</value>
+  </data>
+  <data name="S5009238DBA6B31D6" xml:space="preserve">
+    <value>Mặt hàng rao bán</value>
+  </data>
+  <data name="S507AB8B48C587489" xml:space="preserve">
+    <value>Truy vấn kho đọc nội dung đã ghi nhận mà không mở cửa sổ hay lưu. Lọc theo itemIds để tránh phản hồi lớn. Mỗi phần armoire/glamourDresser có cờ requested và recorded: danh sách items trống chỉ chứng minh không có vật phẩm khi cả hai cờ đều true và success là true. Dữ liệu thu thập trong phiên hiện tại có sẵn trước khi lưu; các nhân vật khác dùng nội dung đã lưu.</value>
+  </data>
+  <data name="S51810D062D449400" xml:space="preserve">
+    <value>Kiểm tra tính toàn vẹn cơ sở dữ liệu trả về: {0}</value>
+  </data>
+  <data name="S51CC35F461DF8E5D" xml:space="preserve">
+    <value>Chế tác</value>
+  </data>
+  <data name="S5238D9BD03D543E6" xml:space="preserve">
+    <value>Chợ</value>
+  </data>
+  <data name="S526E0087CC3F254D" xml:space="preserve">
+    <value>Mô tả</value>
+  </data>
+  <data name="S530273ED78BF860C" xml:space="preserve">
+    <value>Bản dịch chưa khả dụng</value>
+  </data>
+  <data name="S531C7B28ABF27600" xml:space="preserve">
+    <value>Đã mở khóa</value>
+  </data>
+  <data name="S53AADE77CD69A77B" xml:space="preserve">
+    <value>Cột</value>
+  </data>
+  <data name="S53AD6F999B1F062F" xml:space="preserve">
+    <value>Lưu thất bại</value>
+  </data>
+  <data name="S54E8726E32A86885" xml:space="preserve">
+    <value>Đã xóa {0} và chặn theo dõi. Bỏ chặn trong Cài đặt để theo dõi lại.</value>
+  </data>
+  <data name="S5524E59B92D9ADCD" xml:space="preserve">
+    <value>Chọn ngôn ngữ của XA Database. Dữ liệu trò chơi và nhân vật giữ nguyên tên gốc.</value>
+  </data>
+  <data name="S55988E28A4E8720A" xml:space="preserve">
+    <value>Thu gọn tất cả</value>
+  </data>
+  <data name="S5755F23F674BD5DA" xml:space="preserve">
+    <value>Chủ FC</value>
+  </data>
+  <data name="S5891F2684B4BF803" xml:space="preserve">
+    <value>Thêm thao tác XA Tìm vật phẩm vào các menu túi đồ được hỗ trợ và chuyển đúng vật phẩm đó vào tìm kiếm của XA Database.</value>
+  </data>
+  <data name="S58E7D7F6E1662598" xml:space="preserve">
+    <value>Trang bị - Tay phụ</value>
+  </data>
+  <data name="S58EB9032E3BB83F0" xml:space="preserve">
+    <value>Bên trái</value>
+  </data>
+  <data name="S5A33F8409E586D79" xml:space="preserve">
+    <value>Lưu khi đóng cửa sổ được hỗ trợ. Thay đổi túi đồ luôn cập nhật bộ nhớ; cài đặt này điều khiển việc lưu xuống đĩa khi đóng cửa sổ.</value>
+  </data>
+  <data name="S5B4C12FBF94BF1C1" xml:space="preserve">
+    <value>ID Free Company</value>
+  </data>
+  <data name="S5B74691D55D47B39" xml:space="preserve">
+    <value>EXP của cấp hiện tại không có trong bản chụp này. Hãy làm mới và lưu khi đăng nhập nhân vật này.</value>
+  </data>
+  <data name="S5C2018499FDF1500" xml:space="preserve">
+    <value>Đã xóa và chặn {0}.</value>
+  </data>
+  <data name="S5D28A90F4498A814" xml:space="preserve">
+    <value>thất bại</value>
+  </data>
+  <data name="S5D8CF52C1C4EC7CA" xml:space="preserve">
+    <value>Ví dụ sử dụng (C#)</value>
+  </data>
+  <data name="S5DED1555FAF8F9E5" xml:space="preserve">
+    <value>quick_check không trả về dòng nào.</value>
+  </data>
+  <data name="S5E43BDA04CBE18C9" xml:space="preserve">
+    <value>Thông báo Echo</value>
+  </data>
+  <data name="S5E5F27DEE7512C5E" xml:space="preserve">
+    <value>[XA.DB TASK] Đã mở cửa sổ: {0} / {1}</value>
+  </data>
+  <data name="S5EB0FC10F3E55510" xml:space="preserve">
+    <value>Túi chocobo 1</value>
+  </data>
+  <data name="S5F4A69C07975E1AA" xml:space="preserve">
+    <value>{0:F1}%</value>
+  </data>
+  <data name="S5FDA232AA9376960" xml:space="preserve">
+    <value>Túi chocobo bổ sung 1</value>
+  </data>
+  <data name="S605C668DF84BCCAE" xml:space="preserve">
+    <value>Danh sách thành viên FC thuộc Free Company khác hoặc không rõ</value>
+  </data>
+  <data name="S62212484A010D609" xml:space="preserve">
+    <value>làm mới danh sách dịch chuyển chưa sẵn sàng</value>
+  </data>
+  <data name="S62DA74D0E1AC5A15" xml:space="preserve">
+    <value>Kiểm tra thất bại</value>
+  </data>
+  <data name="S63309DFF733861CB" xml:space="preserve">
+    <value>Mặc định tắt. XA Database chỉ giữ 50 dòng tác vụ gần nhất trong bộ nhớ của phiên plugin này.</value>
+  </data>
+  <data name="S643B875F91589E9B" xml:space="preserve">
+    <value>Bật lịch sử lưu trong phiên này</value>
+  </data>
+  <data name="S648120E50128CE4B" xml:space="preserve">
+    <value>Danh tính FC đã lưu đã thay đổi hoặc không đầy đủ. Hãy làm mới Bảng tổng quan và thử lại.</value>
+  </data>
+  <data name="S6483AFB893DF7A10" xml:space="preserve">
+    <value>Tất cả các kênh dùng tiền tố "XA.Database.".</value>
+  </data>
+  <data name="S64DC43DBD268266C" xml:space="preserve">
+    <value>Tòa căn hộ</value>
+  </data>
+  <data name="S64F9F54E398A68A7" xml:space="preserve">
+    <value>Chưa có dữ liệu bộ sưu tập. Nhấn Làm mới + Lưu để quét.</value>
+  </data>
+  <data name="S652BCC3A47842889" xml:space="preserve">
+    <value>Vật phẩm</value>
+  </data>
+  <data name="S65A44DF709DACDDA" xml:space="preserve">
+    <value>{0}  ({1}/{2} — {3:F0}%)</value>
+  </data>
+  <data name="S65FBA0E4E7988077" xml:space="preserve">
+    <value>Lưu thủ công</value>
+  </data>
+  <data name="S66165E484B3957E6" xml:space="preserve">
+    <value>Tự động lưu đang hoạt động.</value>
+  </data>
+  <data name="S668BE2B6F9F431AC" xml:space="preserve">
+    <value>Không khả dụng trên bản trò chơi/Dalamud này - tóm tắt khi rê chuột trong tab Tìm kiếm vẫn dùng được.</value>
+  </data>
+  <data name="S671F419BF85C14C4" xml:space="preserve">
+    <value>Hợp đồng IPC v{0} — dữ liệu JSON có cấu trúc chứa trường phiên bản riêng.</value>
+  </data>
+  <data name="S672772570FB3B9BD" xml:space="preserve">
+    <value>Xóa lịch sử lưu</value>
+  </data>
+  <data name="S67B696468610B879" xml:space="preserve">
+    <value>Bảng tổng quan</value>
+  </data>
+  <data name="S67BCB5484E24045A" xml:space="preserve">
+    <value>Thưởng</value>
+  </data>
+  <data name="S682FF08C1DD91C29" xml:space="preserve">
+    <value>Túi chocobo bổ sung 2</value>
+  </data>
+  <data name="S686CE436123F0622" xml:space="preserve">
+    <value>Khoảng thời gian {0} phút</value>
+  </data>
+  <data name="S68A4FB04C92888AA" xml:space="preserve">
+    <value>Sao chép lịch sử lưu</value>
+  </data>
+  <data name="S68B3F4BFF6DE90AE" xml:space="preserve">
+    <value>Mở thư mục</value>
+  </data>
+  <data name="S68FA606EF31A34A9" xml:space="preserve">
+    <value>{0}
+Đã thấy tinh thể linh hồn trong túi đồ hoặc trang bị của nhân vật này.</value>
+  </data>
+  <data name="S6B632DECB6D981B6" xml:space="preserve">
+    <value>CID</value>
+  </data>
+  <data name="S6BE1E8701C26E2E1" xml:space="preserve">
+    <value>Đã tắt - tất cả nhân vật XA Database đều hiển thị.</value>
+  </data>
+  <data name="S6CAC174B20EED633" xml:space="preserve">
+    <value>Tiến độ EXP hiển thị cho các lớp và nghề khả dụng.</value>
+  </data>
+  <data name="S6D4037A75F32C071" xml:space="preserve">
+    <value>Truy vấn aetheryte đọc lần quan sát cuối; không làm mới hay dịch chuyển. False cũng có nghĩa là không rõ, chưa thu thập, bị ẩn hoặc không có chủ sở hữu đang hoạt động. Kiểm tra known/capturedUtc trong JSON để phân biệt dữ liệu không khả dụng với danh sách đã biết không có điểm đến. Quyền truy cập đã lưu có thể lỗi thời; ID aetheryte nhà dùng chung khớp với mọi điểm đến có ID đó.</value>
+  </data>
+  <data name="S6E0CA8814D4969C9" xml:space="preserve">
+    <value>Không tìm thấy dữ liệu Free Company cho nhân vật này.</value>
+  </data>
+  <data name="S6E2BE98D70C994BC" xml:space="preserve">
+    <value>Chợ người hầu</value>
+  </data>
+  <data name="S6E7E3FC8E8CA98FE" xml:space="preserve">
+    <value>Đã lưu bản chụp cho {0} @ {1}</value>
+  </data>
+  <data name="S6EDC6879BEB0F393" xml:space="preserve">
+    <value>Áp dụng loại trừ của AutoRetainer</value>
+  </data>
+  <data name="S6EFCB202E938457F" xml:space="preserve">
+    <value>Nhân vật đã lưu hoặc FC được chọn đã thay đổi. Hãy làm mới Bảng tổng quan và thử lại.</value>
+  </data>
+  <data name="S6FEE88179FD7274A" xml:space="preserve">
+    <value>Lưu khi đăng xuất đã dùng bộ đệm thu thập gần nhất vì nhân vật trực tiếp đã được gỡ khỏi bộ nhớ; thời điểm mới của bản chụp không được cập nhật.</value>
+  </data>
+  <data name="S702A2F55C4A6B92A" xml:space="preserve">
+    <value>Đã dùng / Tổng</value>
+  </data>
+  <data name="S70627669605E0A26" xml:space="preserve">
+    <value>Tìm vật phẩm</value>
+  </data>
+  <data name="S70D5B5EA9CA0A258" xml:space="preserve">
+    <value>Thu thập</value>
+  </data>
+  <data name="S712DA63171E0C9DE" xml:space="preserve">
+    <value>Bỏ chặn</value>
+  </data>
+  <data name="S7143F82330DF04E4" xml:space="preserve">
+    <value>Điểm FC</value>
+  </data>
+  <data name="S71AE0714161A9498" xml:space="preserve">
+    <value>trình quản lý cửa sổ nhật ký chưa sẵn sàng</value>
+  </data>
+  <data name="S71B1C74C486A5DCF" xml:space="preserve">
+    <value>Túi chocobo</value>
+  </data>
+  <data name="S71EEEA390FA8E110" xml:space="preserve">
+    <value>Túi</value>
+  </data>
+  <data name="S72FA4473E6BE82AC" xml:space="preserve">
+    <value>Túi chocobo bổ sung</value>
+  </data>
+  <data name="S739E9786026D87D7" xml:space="preserve">
+    <value>Danh sách chặn theo dõi nhân vật</value>
+  </data>
+  <data name="S74A883A037BC227F" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="S74E5736F593F1F7C" xml:space="preserve">
+    <value>bộ chứa tiền tệ chưa được tải</value>
+  </data>
+  <data name="S75081B593D15CF6E" xml:space="preserve">
+    <value>Đã tắt</value>
+  </data>
+  <data name="S758F487FE8E9FCC5" xml:space="preserve">
+    <value>Túi đồ</value>
+  </data>
+  <data name="S76757A198361CD6F" xml:space="preserve">
+    <value>Kiểm tra lần cuối: {0} UTC</value>
+  </data>
+  <data name="S76988DD53306012C" xml:space="preserve">
+    <value>Nhiệm vụ hiện tại</value>
+  </data>
+  <data name="S76F5AD6722C4FC79" xml:space="preserve">
+    <value>Nhà ở</value>
+  </data>
+  <data name="S77C25F89EDB3A236" xml:space="preserve">
+    <value>Theo dõi nhân vật này đang bị chặn. Xóa khỏi danh sách chặn trong Cài đặt để tiếp tục.</value>
+  </data>
+  <data name="S785FF7072D776EF4" xml:space="preserve">
+    <value>Không có dữ liệu người hầu.</value>
+  </data>
+  <data name="S78AE647DC5544D22" xml:space="preserve">
+    <value>Thế giới</value>
+  </data>
+  <data name="S78B72E20746EB54D" xml:space="preserve">
+    <value>Nhật ký tác vụ XA DB</value>
+  </data>
+  <data name="S78DFD091DE30566A" xml:space="preserve">
+    <value>Leve A</value>
+  </data>
+  <data name="S7936FC49B928F73E" xml:space="preserve">
+    <value>(Tổng quan)</value>
+  </data>
+  <data name="S7949B58313E57F0C" xml:space="preserve">
+    <value>Tất cả kết quả phù hợp</value>
+  </data>
+  <data name="S795415C55BAF7FF2" xml:space="preserve">
+    <value>XA Database v{0} — đã đăng ký {1} kênh IPC</value>
+  </data>
+  <data name="S79689782061DEC13" xml:space="preserve">
+    <value>Ô</value>
+  </data>
+  <data name="S797CEA614A74E8AE" xml:space="preserve">
+    <value>x{0:N0}</value>
+  </data>
+  <data name="S7A33CB497CA4B0CD" xml:space="preserve">
+    <value>Không tìm thấy dòng nhân vật cũ để nhập.</value>
+  </data>
+  <data name="S7A9ED8ABF1F3B65C" xml:space="preserve">
+    <value>Tự động lưu</value>
+  </data>
+  <data name="S7AFBCC671BB57FC7" xml:space="preserve">
+    <value>Thể lực {0}  Trí lực {1}  Chiến thuật {2}</value>
+  </data>
+  <data name="S7C6DD5071A2AB51B" xml:space="preserve">
+    <value>DPS phép tầm xa</value>
+  </data>
+  <data name="S7DDB44D8A533A753" xml:space="preserve">
+    <value>vừa xong</value>
+  </data>
+  <data name="S7E172801E508DA80" xml:space="preserve">
+    <value>Đường dẫn tuyệt đối đến xa.db</value>
+  </data>
+  <data name="S7E2026FB03F67459" xml:space="preserve">
+    <value>Bạn đang dùng cơ sở dữ liệu cũ.</value>
+  </data>
+  <data name="S7E78D0A004E26AC9" xml:space="preserve">
+    <value>Mở XA Database khi plugin tải và khi nhân vật đăng nhập.</value>
+  </data>
+  <data name="S7E7E49EADBB41ADC" xml:space="preserve">
+    <value>Xóa ({0})</value>
+  </data>
+  <data name="S7ECDBFEE6D1CE285" xml:space="preserve">
+    <value>Không tìm thấy kết quả.</value>
+  </data>
+  <data name="S7F149C0A3434A1BC" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S7F1E323B6272C620" xml:space="preserve">
+    <value>Bình thường</value>
+  </data>
+  <data name="S7F36639E6C55C0E4" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S803B341E8F8F1C12" xml:space="preserve">
+    <value>I:{0} O:{1} D:{2} B:{3}</value>
+  </data>
+  <data name="S80642E10D85E4D7C" xml:space="preserve">
+    <value>Tên Free Company hiện tại</value>
+  </data>
+  <data name="S806A92F7904E36C4" xml:space="preserve">
+    <value>Kiểm tra đọc/ghi cơ sở dữ liệu thành công.</value>
+  </data>
+  <data name="S80D2E18C7DA9F0BE" xml:space="preserve">
+    <value>Truy vấn</value>
+  </data>
+  <data name="S80E8BFB2C2E94921" xml:space="preserve">
+    <value>{0} phút trước</value>
+  </data>
+  <data name="S820A3236DFFB92C2" xml:space="preserve">
+    <value>Hiện phiên bản trong tiêu đề cửa sổ</value>
+  </data>
+  <data name="S826EE60777A292CF" xml:space="preserve">
+    <value>XA Database v{0}</value>
+  </data>
+  <data name="S836571F23070C0C3" xml:space="preserve">
+    <value>Free Company</value>
+  </data>
+  <data name="S83663FDFBBED7D6A" xml:space="preserve">
+    <value>Dữ liệu FC đã lưu có danh tính mâu thuẫn. Đã hủy đặt lại.</value>
+  </data>
+  <data name="S83C59C259ABE3D4D" xml:space="preserve">
+    <value>Giữ Ctrl+Shift và nhấp để xóa {0} @ {1} và chặn theo dõi.
+CID: {2}
+Bỏ chặn trong Cài đặt để theo dõi lại.</value>
+  </data>
+  <data name="S83F0E02D70F1FEF0" xml:space="preserve">
+    <value>Mở rồi đóng chuông triệu hồi để tải dữ liệu người hầu.</value>
+  </data>
+  <data name="S84B52E6E0DC000ED" xml:space="preserve">
+    <value>[XA.DB TASK] Đã nhập {0} nhân vật cũ và giữ {1} bản chụp hiện có an toàn hơn trước khi xóa các bảng cũ.</value>
+  </data>
+  <data name="S852DB814C30CACC0" xml:space="preserve">
+    <value>Đã xóa {0} nhân vật và chặn theo dõi. Bỏ chặn trong Cài đặt để theo dõi lại.</value>
+  </data>
+  <data name="S852ED02F998DD412" xml:space="preserve">
+    <value>Theo dõi nhân vật này đang bị chặn. Xóa khỏi danh sách chặn trong Cài đặt để tiếp tục.</value>
+  </data>
+  <data name="S853F339DF46F0A58" xml:space="preserve">
+    <value>Từ chối xóa nhân vật vì không thể tạo bản sao lưu cơ sở dữ liệu.</value>
+  </data>
+  <data name="S855A3FA6112332ED" xml:space="preserve">
+    <value>Đã đặt gil rương FC về 0 cho {0} nhân vật đã lưu. Hãy mở rương FC để thu thập lại.</value>
+  </data>
+  <data name="S85E27073CA94E136" xml:space="preserve">
+    <value>Nhận uint aetheryteId; kiểm tra danh sách đã biết mới nhất của chủ sở hữu trực tiếp hiện tại, không phụ thuộc nhân vật được chọn trong giao diện</value>
+  </data>
+  <data name="S85EC36BE2B0206C2" xml:space="preserve">
+    <value>Tiến độ MSQ ({0}/{1})</value>
+  </data>
+  <data name="S86DB9BC63F5AFA74" xml:space="preserve">
+    <value>Không có dữ liệu khinh khí cầu hoặc tàu ngầm.</value>
+  </data>
+  <data name="S883361D5D682A157" xml:space="preserve">
+    <value>Bên phải</value>
+  </data>
+  <data name="S88FACAB79F71E893" xml:space="preserve">
+    <value>Khinh khí cầu / Tàu ngầm</value>
+  </data>
+  <data name="S8945C2A3FCA746A8" xml:space="preserve">
+    <value>Thu thập</value>
+  </data>
+  <data name="S8A3C304DD1C2381A" xml:space="preserve">
+    <value>Các nhân vật khác:</value>
+  </data>
+  <data name="S8AF956F9FD6030F7" xml:space="preserve">
+    <value>Kiểm tra tình trạng cơ sở dữ liệu thất bại: {0}</value>
+  </data>
+  <data name="S8B37596097474CAB" xml:space="preserve">
+    <value>Tìm vật phẩm trên tất cả nhân vật...</value>
+  </data>
+  <data name="S8C390FC9B9A05E4D" xml:space="preserve">
+    <value>Đại quân đoàn</value>
+  </data>
+  <data name="S8C957B615C000EC7" xml:space="preserve">
+    <value>Quan sát lần cuối {0} UTC. Quyền vào nhà có thể thay đổi.</value>
+  </data>
+  <data name="S8CA602145D13993B" xml:space="preserve">
+    <value>Vị trí:</value>
+  </data>
+  <data name="S8CD8E0AEC1823106" xml:space="preserve">
+    <value>Bật nhật ký tác vụ trong phiên này</value>
+  </data>
+  <data name="S8D12B702F0536B92" xml:space="preserve">
+    <value>Lưu bản chụp thất bại: {0}</value>
+  </data>
+  <data name="S8DACF2E422965C3D" xml:space="preserve">
+    <value>Đang ghé thăm {0} (thế giới gốc: {1}).</value>
+  </data>
+  <data name="S8E37953D23DACA5F" xml:space="preserve">
+    <value>Giá trị</value>
+  </data>
+  <data name="S8E6A6CCA7AAE1D1E" xml:space="preserve">
+    <value>Bước</value>
+  </data>
+  <data name="S8E720885AEEB6B2D" xml:space="preserve">
+    <value>Bản chụp cơ sở dữ liệu: {0}</value>
+  </data>
+  <data name="S8E80C529A5DB2577" xml:space="preserve">
+    <value>Dữ liệu tương thích FC cũ Name|Tag|Points|Rank</value>
+  </data>
+  <data name="S8F49852F940E97B4" xml:space="preserve">
+    <value>Trả về JSON aetheryte mới nhất cho mọi nhân vật đã lưu đang hiển thị và chủ sở hữu trực tiếp hiện tại</value>
+  </data>
+  <data name="S8F5DE833433F41F2" xml:space="preserve">
+    <value>Orchestrion</value>
+  </data>
+  <data name="S8F7B9CFDBEE1E0A3" xml:space="preserve">
+    <value>Tìm vật phẩm</value>
+  </data>
+  <data name="S8F8D97D96A8ED13B" xml:space="preserve">
+    <value>Đã xuất CSV tổng hợp cho {0} nhân vật</value>
+  </data>
+  <data name="S9118F978E38C3A8A" xml:space="preserve">
+    <value>DPS phép tầm xa</value>
+  </data>
+  <data name="S916D58222506FD4C" xml:space="preserve">
+    <value>Tủ ngoại hình</value>
+  </data>
+  <data name="S91DA9626894C82DD" xml:space="preserve">
+    <value>Đã lưu</value>
+  </data>
+  <data name="S920E413C7D411B61" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="S92340695899BD2D8" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="S93601368FCC03824" xml:space="preserve">
+    <value>Bỏ qua lưu bản chụp vì đang xem nhân vật đã lưu.</value>
+  </data>
+  <data name="S9364D6EDC9C8CDB1" xml:space="preserve">
+    <value>Không có nhân vật nào bị chặn.</value>
+  </data>
+  <data name="S9450D833FA7707C7" xml:space="preserve">
+    <value>Tiện ích</value>
+  </data>
+  <data name="S9489390AF58BFDD4" xml:space="preserve">
+    <value>May mắn</value>
+  </data>
+  <data name="S9498B8226C134D15" xml:space="preserve">
+    <value>Danh sách thành viên FC chưa được tải</value>
+  </data>
+  <data name="S9509D8DE0EED2389" xml:space="preserve">
+    <value>trình quản lý người hầu chưa sẵn sàng</value>
+  </data>
+  <data name="S955BF878F88C8B2F" xml:space="preserve">
+    <value>Làm mới thủ công</value>
+  </data>
+  <data name="S96276AF7B2E4B197" xml:space="preserve">
+    <value>Không khả dụng - hiển thị mọi nhân vật cho đến khi IPC của AutoRetainer sẵn sàng.</value>
+  </data>
+  <data name="S96C413A437B0EF16" xml:space="preserve">
+    <value>Tổng quan nhiều nhân vật</value>
+  </data>
+  <data name="S96E38E17EB18192D" xml:space="preserve">
+    <value>Nhập ít nhất 2 ký tự để tìm kiếm.</value>
+  </data>
+  <data name="S9713A19874F0AEDA" xml:space="preserve">
+    <value>Thẻ Free Company</value>
+  </data>
+  <data name="S971BC2700A186A8C" xml:space="preserve">
+    <value>Cảnh báo: {0}</value>
+  </data>
+  <data name="S97217056314E4E3D" xml:space="preserve">
+    <value>Tổng gil của tất cả người hầu</value>
+  </data>
+  <data name="S97948DFAFA91968A" xml:space="preserve">
+    <value>Bạn đồng hành</value>
+  </data>
+  <data name="S97E55078F6B87EFC" xml:space="preserve">
+    <value>Túi đồ 4</value>
+  </data>
+  <data name="S97F1848D17CB68CE" xml:space="preserve">
+    <value>Đã xuất CSV cho {0}</value>
+  </data>
+  <data name="S9834A14AB9BCAA0F" xml:space="preserve">
+    <value>một phần</value>
+  </data>
+  <data name="S987A1C5A0E17C80D" xml:space="preserve">
+    <value>ngữ cảnh người chơi của danh sách dịch chuyển chưa sẵn sàng</value>
+  </data>
+  <data name="S98F7D5C0A10E1ED4" xml:space="preserve">
+    <value>Xóa tìm kiếm chính xác</value>
+  </data>
+  <data name="S997922DD3C5AA112" xml:space="preserve">
+    <value>Bỏ qua lưu bản chụp vì theo dõi nhân vật bị chặn.</value>
+  </data>
+  <data name="S99AF6606FF9D6CD5" xml:space="preserve">
+    <value>Trình đơn</value>
+  </data>
+  <data name="S99C577EE1073B92F" xml:space="preserve">
+    <value>Mở cửa sổ XA Database (bí danh)</value>
+  </data>
+  <data name="S9A1392EA28AA061D" xml:space="preserve">
+    <value>Túi chocobo 2</value>
+  </data>
+  <data name="S9A1AE78E1DAE970C" xml:space="preserve">
+    <value>dữ liệu nghề của người chơi chưa được tải</value>
+  </data>
+  <data name="S9A6E12C4DEC2A93D" xml:space="preserve">
+    <value>Thu thập</value>
+  </data>
+  <data name="S9BB0DFCBD9579255" xml:space="preserve">
+    <value>Đã mở {0}</value>
+  </data>
+  <data name="S9D58D099BBDD310C" xml:space="preserve">
+    <value>x{0}</value>
+  </data>
+  <data name="S9D6322C1F4D9D3F3" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="S9D76144A3E2642B6" xml:space="preserve">
+    <value>(trực tuyến / tổng số)</value>
+  </data>
+  <data name="S9E6B716D97B704E2" xml:space="preserve">
+    <value>Ẩn các nhân vật không có hoặc bị loại trừ trong AutoRetainer khỏi chế độ xem nhiều nhân vật, tổng số, tìm kiếm, IPC và xuất toàn bộ nhân vật. Dữ liệu XA đã lưu không bị xóa.</value>
+  </data>
+  <data name="S9E86248CF2351E38" xml:space="preserve">
+    <value>Cột mốc</value>
+  </data>
+  <data name="S9EC602358BBD02A3" xml:space="preserve">
+    <value>Chưa ghi nhận kiểm tra tình trạng cơ sở dữ liệu.</value>
+  </data>
+  <data name="S9F51D4A665936F28" xml:space="preserve">
+    <value>Kho trang bị - Dây chuyền</value>
+  </data>
+  <data name="S9F5B023A413A7D07" xml:space="preserve">
+    <value>Mở rộng tất cả</value>
+  </data>
+  <data name="S9F9FEADE761D22F3" xml:space="preserve">
+    <value>Bộ sưu tập</value>
+  </data>
+  <data name="SA0F7892F5D452CA2" xml:space="preserve">
+    <value>Lần thấy cuối</value>
+  </data>
+  <data name="SA1794783AAB72D20" xml:space="preserve">
+    <value>Ngoại tuyến</value>
+  </data>
+  <data name="SA1868771C2BB703D" xml:space="preserve">
+    <value>[XA.DB TASK] Nhập dữ liệu cũ thất bại: {0}</value>
+  </data>
+  <data name="SA2121F16853860BC" xml:space="preserve">
+    <value>Không xếp hàng lưu bản chụp vì không có nhân vật đang đăng nhập sở hữu yêu cầu.</value>
+  </data>
+  <data name="SA28C0B434AC17106" xml:space="preserve">
+    <value>Chọn {0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SA2BB34780AF80CF9" xml:space="preserve">
+    <value>Chủ</value>
+  </data>
+  <data name="SA2F0DB545036B94D" xml:space="preserve">
+    <value>XASlave</value>
+  </data>
+  <data name="SA3E5F172F82C2317" xml:space="preserve">
+    <value>Quy định số nhân vật hiển thị trong tóm tắt chú giải. Các bản chụp `xa.db` mới nhất hiển thị trước.</value>
+  </data>
+  <data name="SA3F34A20146A0680" xml:space="preserve">
+    <value>Mức sử dụng túi đồ</value>
+  </data>
+  <data name="SA4130D7D2C3A137F" xml:space="preserve">
+    <value>Hạng</value>
+  </data>
+  <data name="SA424E33D90931D1E" xml:space="preserve">
+    <value>Chưa mở khóa</value>
+  </data>
+  <data name="SA491A33C72CD4D18" xml:space="preserve">
+    <value>Hồi phục</value>
+  </data>
+  <data name="SA4D50FB854036548" xml:space="preserve">
+    <value>Một phần</value>
+  </data>
+  <data name="SA4FE65264EF7DBB3" xml:space="preserve">
+    <value>Ngôn ngữ</value>
+  </data>
+  <data name="SA574AACE826263DE" xml:space="preserve">
+    <value>Cột mốc MSQ</value>
+  </data>
+  <data name="SA5B0296939B206E1" xml:space="preserve">
+    <value>Hiện tổng vật phẩm XA ghi nhận sở hữu và vị trí nhân vật gần đây trong chú giải vật phẩm trực tiếp, đồng thời dùng lại tóm tắt đó khi rê chuột ở tab Tìm kiếm.</value>
+  </data>
+  <data name="SA5F35A892DF946EC" xml:space="preserve">
+    <value>các trình quản lý bộ sưu tập người chơi chưa sẵn sàng</value>
+  </data>
+  <data name="SA61A3CABF1C81876" xml:space="preserve">
+    <value>Kho trang bị - Bàn chân</value>
+  </data>
+  <data name="SA6694466BC38DF28" xml:space="preserve">
+    <value>Không có danh tính FC đã lưu.</value>
+  </data>
+  <data name="SA688D83AE8586526" xml:space="preserve">
+    <value>HQ</value>
+  </data>
+  <data name="SA8494C12F2243903" xml:space="preserve">
+    <value>Suy giảm</value>
+  </data>
+  <data name="SA862C65B8647E545" xml:space="preserve">
+    <value>Bỏ qua lưu bản chụp vì dữ liệu đăng xuất trong bộ đệm không có thời điểm làm mới trực tiếp đáng tin cậy.</value>
+  </data>
+  <data name="SA8A06E4A5695553C" xml:space="preserve">
+    <value>Vùng</value>
+  </data>
+  <data name="SA8AAFEAEFEBEBFEB" xml:space="preserve">
+    <value>Theo dõi nhân vật bị chặn. Xóa nhân vật khỏi danh sách chặn theo dõi để lưu lại.</value>
+  </data>
+  <data name="SA8E05CD7F798AF14" xml:space="preserve">
+    <value>Vào xưởng FC trong trò chơi, rồi nhấn Làm mới + Lưu.</value>
+  </data>
+  <data name="SA959E6F6ECA81D04" xml:space="preserve">
+    <value>Kho trang bị - Tay</value>
+  </data>
+  <data name="SA988B37F49A349A0" xml:space="preserve">
+    <value>Kho trang bị - Nhẫn</value>
+  </data>
+  <data name="SA9BE9C3E9AB66E18" xml:space="preserve">
+    <value>SL</value>
+  </data>
+  <data name="SA9D5371006FE45F8" xml:space="preserve">
+    <value>Chưa ghi nhận mục lịch sử lưu.</value>
+  </data>
+  <data name="SA9F1E35C9FE5517A" xml:space="preserve">
+    <value>Thêm tùy chọn tìm vật phẩm vào menu chuột phải của túi đồ</value>
+  </data>
+  <data name="SAA3F5DEBF5EB6E68" xml:space="preserve">
+    <value>Xem nhân vật:</value>
+  </data>
+  <data name="SAB0171CA0494D441" xml:space="preserve">
+    <value>Rảnh</value>
+  </data>
+  <data name="SAB2882C86465B1DA" xml:space="preserve">
+    <value>TỔNG</value>
+  </data>
+  <data name="SAB3AF211E9EEBBEC" xml:space="preserve">
+    <value>Thành viên FC</value>
+  </data>
+  <data name="SAB6378F0885BFB60" xml:space="preserve">
+    <value>Lv</value>
+  </data>
+  <data name="SABB200F25D1FB014" xml:space="preserve">
+    <value>Tóm tắt túi đồ</value>
+  </data>
+  <data name="SABB2E54884775F3C" xml:space="preserve">
+    <value>Chi tiết: {0}</value>
+  </data>
+  <data name="SAC7A6A60D24F99F6" xml:space="preserve">
+    <value>  Không có mặt hàng rao bán.</value>
+  </data>
+  <data name="SACA1325D67104EA6" xml:space="preserve">
+    <value>Bật chú giải vị trí vật phẩm</value>
+  </data>
+  <data name="SAD617A0FDD57E3F4" xml:space="preserve">
+    <value>Nghề</value>
+  </data>
+  <data name="SAD8B5B29358AFA5A" xml:space="preserve">
+    <value>Nhiệm vụ người hầu</value>
+  </data>
+  <data name="SADDD098B139F1CFF" xml:space="preserve">
+    <value>Tải lần đầu</value>
+  </data>
+  <data name="SADEDC646019442F1" xml:space="preserve">
+    <value>Chế tác</value>
+  </data>
+  <data name="SAE5F833FA701EC8D" xml:space="preserve">
+    <value>[XA.DB TASK] Xóa tất cả thất bại: {0}</value>
+  </data>
+  <data name="SAEB5A6A9785A3CC1" xml:space="preserve">
+    <value>{0} đã được thu thập kèm cảnh báo: {1}.</value>
+  </data>
+  <data name="SAEF7DE28D52977F1" xml:space="preserve">
+    <value>Máy chủ</value>
+  </data>
+  <data name="SAF888094231C6561" xml:space="preserve">
+    <value>Giữ Ctrl+Shift để cho phép xóa {0}.</value>
+  </data>
+  <data name="SB0B9FE24FFA96291" xml:space="preserve">
+    <value>Thủ công</value>
+  </data>
+  <data name="SB0F730C3E78A1EB2" xml:space="preserve">
+    <value>Các aetheryte</value>
+  </data>
+  <data name="SB12E2712E9E99A3B" xml:space="preserve">
+    <value>Vị trí nhà FC</value>
+  </data>
+  <data name="SB1F76909EFB5D36B" xml:space="preserve">
+    <value>Hiện không có cửa sổ được theo dõi nào đang mở.</value>
+  </data>
+  <data name="SB2800D263D727654" xml:space="preserve">
+    <value>  Mức sử dụng tính theo ô thực tế; các phần của bộ trang phục đã lưu hiển thị thành vật phẩm riêng.</value>
+  </data>
+  <data name="SB2BFEB1B9ADA2E3D" xml:space="preserve">
+    <value>Xóa thất bại: {0}</value>
+  </data>
+  <data name="SB318E37E09357EB7" xml:space="preserve">
+    <value>Nhiệm vụ đang làm</value>
+  </data>
+  <data name="SB34D7B18C0DBEE86" xml:space="preserve">
+    <value>Hủy xóa nhiều</value>
+  </data>
+  <data name="SB39E4A4790298D90" xml:space="preserve">
+    <value>[XA.DB TASK] Kích hoạt khi đóng giao diện: {0} / {1}</value>
+  </data>
+  <data name="SB3C01D8CCBED5270" xml:space="preserve">
+    <value>không đọc được bộ chứa túi đồ nhất quán nào</value>
+  </data>
+  <data name="SB3F76A175A725BD3" xml:space="preserve">
+    <value>{0} aetheryte trong danh mục; không rõ trạng thái thu thập.</value>
+  </data>
+  <data name="SB4777CCC172FB07E" xml:space="preserve">
+    <value>FC</value>
+  </data>
+  <data name="SB502B407719D0563" xml:space="preserve">
+    <value>Tinh thể</value>
+  </data>
+  <data name="SB552B02D742811C9" xml:space="preserve">
+    <value>Xóa sạch mọi bảng và bắt đầu lại</value>
+  </data>
+  <data name="SB59019D8F40E7908" xml:space="preserve">
+    <value>DPS vật lý tầm xa</value>
+  </data>
+  <data name="SB613C01692CF23F5" xml:space="preserve">
+    <value>Bộ tộc</value>
+  </data>
+  <data name="SB764CDC0EAB71374" xml:space="preserve">
+    <value>Không rõ</value>
+  </data>
+  <data name="SB78B07226640BD2E" xml:space="preserve">
+    <value>Mở danh sách bán của người hầu để quét các mặt hàng rao bán.</value>
+  </data>
+  <data name="SB80380DD3DDB3EC1" xml:space="preserve">
+    <value>Xóa tất cả thất bại: {0}</value>
+  </data>
+  <data name="SB867DAB544C4E5F7" xml:space="preserve">
+    <value>  Đã ghi nhận là trống.</value>
+  </data>
+  <data name="SB8DE8E60AD9E726A" xml:space="preserve">
+    <value>Khoảng thời gian (phút)</value>
+  </data>
+  <data name="SB9D80D581212AD1A" xml:space="preserve">
+    <value>Mở cửa sổ XA Database</value>
+  </data>
+  <data name="SBA45470FE0E22ABC" xml:space="preserve">
+    <value>Trình theo dõi cửa sổ không thể thu thập dữ liệu khi đóng {0}.</value>
+  </data>
+  <data name="SBA691BA042BCEDD9" xml:space="preserve">
+    <value>không khả dụng</value>
+  </data>
+  <data name="SBAADDF70FB5D432B" xml:space="preserve">
+    <value>Loại</value>
+  </data>
+  <data name="SBAE22B4F08D82B59" xml:space="preserve">
+    <value>Tìm vật phẩm chính xác: {0}</value>
+  </data>
+  <data name="SBB18B95A3B1F6A33" xml:space="preserve">
+    <value>Tìm trong túi đồ, người hầu, túi yên, tủ đồ và tủ ngoại hình của mọi nhân vật đã lưu.</value>
+  </data>
+  <data name="SBB5153D6568D6F9E" xml:space="preserve">
+    <value>Chưa có dữ liệu MSQ. Nhấn Làm mới + Lưu để quét.</value>
+  </data>
+  <data name="SBBE5A18AE4D74103" xml:space="preserve">
+    <value>Đã nhập {0} nhân vật cũ, giữ {1} bản chụp hiện có an toàn hơn và xóa các bảng cũ.</value>
+  </data>
+  <data name="SBC8C83215FD632BB" xml:space="preserve">
+    <value>DPS vật lý tầm xa</value>
+  </data>
+  <data name="SBD07E6A93FEEC1A8" xml:space="preserve">
+    <value>Nhà ở</value>
+  </data>
+  <data name="SBDD254B65BAAC169" xml:space="preserve">
+    <value>Cấu hình</value>
+  </data>
+  <data name="SBE302FBE8D2665C1" xml:space="preserve">
+    <value>{0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SBEE96D7D9CC73E10" xml:space="preserve">
+    <value>Thành viên FC</value>
+  </data>
+  <data name="SC0086F23DCDDCDDA" xml:space="preserve">
+    <value>Xưởng</value>
+  </data>
+  <data name="SC00A0EC37FE95916" xml:space="preserve">
+    <value>Kho trang bị</value>
+  </data>
+  <data name="SC03A80AD728B58F9" xml:space="preserve">
+    <value>Vật phẩm người hầu ({0} loại, tổng {1})</value>
+  </data>
+  <data name="SC0B21FB164DEEFC9" xml:space="preserve">
+    <value>Đỡ đòn</value>
+  </data>
+  <data name="SC107EB2D7191EEAC" xml:space="preserve">
+    <value>trình quản lý dịch chuyển chưa sẵn sàng</value>
+  </data>
+  <data name="SC208ED8EADE47B2E" xml:space="preserve">
+    <value>{0}
+Lớp chưa được mở khóa.</value>
+  </data>
+  <data name="SC25F85967D4C3D73" xml:space="preserve">
+    <value>{0} giờ {1} phút trước</value>
+  </data>
+  <data name="SC2E11723919F5E0E" xml:space="preserve">
+    <value>Cấp {0}: {1:N0} / {2:N0} EXP
+Thu thập: {3}</value>
+  </data>
+  <data name="SC4DC8A3877A429EB" xml:space="preserve">
+    <value>Đang trang bị</value>
+  </data>
+  <data name="SC52FF5EA803D5775" xml:space="preserve">
+    <value>Bỏ chọn</value>
+  </data>
+  <data name="SC65D265A9C88ECAC" xml:space="preserve">
+    <value>Kiểm tra cơ sở dữ liệu</value>
+  </data>
+  <data name="SC6E26D849FA4605D" xml:space="preserve">
+    <value>{0}
+Không tìm thấy tinh thể linh hồn. Nghề chưa được mở khóa.</value>
+  </data>
+  <data name="SC73044BDFF3114B3" xml:space="preserve">
+    <value>Chưa ghi nhận mục nhật ký tác vụ.</value>
+  </data>
+  <data name="SC73223506E8427EB" xml:space="preserve">
+    <value>  Chưa có dữ liệu túi đồ — hãy gọi người hầu này tại chuông triệu hồi.</value>
+  </data>
+  <data name="SC7B8066B8698C156" xml:space="preserve">
+    <value>Nhập dữ liệu cũ thất bại: {0}</value>
+  </data>
+  <data name="SC7D6D84ECF8CAA8E" xml:space="preserve">
+    <value>Chọn ít nhất một nhân vật hợp lệ để xóa.</value>
+  </data>
+  <data name="SC86898B4947C86AC" xml:space="preserve">
+    <value>Đã bỏ chặn nhân vật. Đăng nhập lại hoặc dùng Làm mới + Lưu để tiếp tục theo dõi.</value>
+  </data>
+  <data name="SC89A0B1587027C5F" xml:space="preserve">
+    <value>Khảo sát</value>
+  </data>
+  <data name="SC8E0A64665C94C76" xml:space="preserve">
+    <value>Nhà dùng chung - Khu {0}, Lô {1}</value>
+  </data>
+  <data name="SC9B3C38247F744E1" xml:space="preserve">
+    <value>Tổng</value>
+  </data>
+  <data name="SCA24FB4A2E279918" xml:space="preserve">
+    <value>{0}: x{1:N0}</value>
+  </data>
+  <data name="SCB1AB2421A96749A" xml:space="preserve">
+    <value>Hiện không có nhân vật nào để xóa.</value>
+  </data>
+  <data name="SCC905D20E65F493B" xml:space="preserve">
+    <value>Đã lưu bền vững</value>
+  </data>
+  <data name="SCE415759F2178383" xml:space="preserve">
+    <value>Thẻ Triple Triad</value>
+  </data>
+  <data name="SCE4683E7013A18CD" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="SCEA4D2E010B8FD52" xml:space="preserve">
+    <value>Bỏ chọn</value>
+  </data>
+  <data name="SCEE6B4FDFF8FDABD" xml:space="preserve">
+    <value>Đăng xuất trò chơi</value>
+  </data>
+  <data name="SCEFAADD2A645EFF3" xml:space="preserve">
+    <value>Nhà FC</value>
+  </data>
+  <data name="SCF16C931E55C065E" xml:space="preserve">
+    <value>Xuất CSV hiện tại</value>
+  </data>
+  <data name="SCF831580BA2855D7" xml:space="preserve">
+    <value>Đã xếp hàng lưu bản chụp: {0}</value>
+  </data>
+  <data name="SCFCF56BCF7B01E33" xml:space="preserve">
+    <value>{0} nhân vật khác.</value>
+  </data>
+  <data name="SD011043D0E341B67" xml:space="preserve">
+    <value>Khu vực / Máy chủ / Thế giới</value>
+  </data>
+  <data name="SD0527E4B3D658351" xml:space="preserve">
+    <value>Đăng xuất</value>
+  </data>
+  <data name="SD079EE92C1CB3559" xml:space="preserve">
+    <value>Tiền tệ</value>
+  </data>
+  <data name="SD12264858FCA986B" xml:space="preserve">
+    <value>{0} Cấp {1}</value>
+  </data>
+  <data name="SD1EC69E64B9609D0" xml:space="preserve">
+    <value>Chọn tất cả</value>
+  </data>
+  <data name="SD2F0D818AF8ED861" xml:space="preserve">
+    <value>Mở danh sách thành viên FC trong trò chơi, rồi nhấn Làm mới + Lưu.</value>
+  </data>
+  <data name="SD307EB2C321B2036" xml:space="preserve">
+    <value>Đã bật - menu túi đồ có thể chuyển vật phẩm chính xác vào tìm kiếm XA Database.</value>
+  </data>
+  <data name="SD320934FCE8B9E7E" xml:space="preserve">
+    <value>Tín dụng / điểm Free Company hiện tại</value>
+  </data>
+  <data name="SD330614BD85EA7A2" xml:space="preserve">
+    <value>[XA.DB TASK] Đã lưu bản chụp cho {0} @ {1} qua {2} ({3}).</value>
+  </data>
+  <data name="SD3A008EF1335692D" xml:space="preserve">
+    <value>Khu vực</value>
+  </data>
+  <data name="SD426CE3B64412927" xml:space="preserve">
+    <value>{0}h {1}m</value>
+  </data>
+  <data name="SD4B1EA5708DD5329" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="SD55645A6E1EA8A64" xml:space="preserve">
+    <value>[XA.DB TASK] Lưu thất bại: {0}</value>
+  </data>
+  <data name="SD8D42034D6422720" xml:space="preserve">
+    <value>Đã xuất JSON cho {0}</value>
+  </data>
+  <data name="SD9D4CE98764A7DBA" xml:space="preserve">
+    <value>Không phát hiện nhiệm vụ đang làm. Nhấn Làm mới + Lưu để quét.</value>
+  </data>
+  <data name="SDAA770F1592059A7" xml:space="preserve">
+    <value>Không khả dụng - chưa xác định được hook chú giải vật phẩm.</value>
+  </data>
+  <data name="SDB3532CBED9597AF" xml:space="preserve">
+    <value>Lưu tự động</value>
+  </data>
+  <data name="SDB3BB14865C18617" xml:space="preserve">
+    <value>{0:N0}</value>
+  </data>
+  <data name="SDB9FBD6554DCB8D4" xml:space="preserve">
+    <value>Rương FC</value>
+  </data>
+  <data name="SDBA11490683A59BB" xml:space="preserve">
+    <value>Giữ Ctrl và nhấp để xóa các nhân vật đang hiển thị đã chọn và chặn theo dõi tiếp. Bỏ chặn trong Cài đặt.</value>
+  </data>
+  <data name="SDC524BD73DB451F0" xml:space="preserve">
+    <value>Bỏ qua lưu bản chụp vì dữ liệu nhân vật trực tiếp hoặc trong bộ đệm chưa sẵn sàng.</value>
+  </data>
+  <data name="SDC547787116B1A2A" xml:space="preserve">
+    <value>Chỉ hiện kết quả</value>
+  </data>
+  <data name="SDC937B59892604F5" xml:space="preserve">
+    <value>Không có</value>
+  </data>
+  <data name="SDCD1D5223F73B3A9" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="SDCD82030EF28EC51" xml:space="preserve">
+    <value>Chọn nhân vật...</value>
+  </data>
+  <data name="SDD2CCFB954BF5236" xml:space="preserve">
+    <value>Hiện tất cả người hầu (Túi đồ + Chợ)</value>
+  </data>
+  <data name="SDD658E234182F543" xml:space="preserve">
+    <value>Nhà dùng chung</value>
+  </data>
+  <data name="SDDD1F007BB41D9A7" xml:space="preserve">
+    <value>Một nhân vật đã chọn không còn tồn tại. Hãy làm mới danh sách nhân vật trước khi xóa.</value>
+  </data>
+  <data name="SDDD9818ABACFDE7A" xml:space="preserve">
+    <value>khả dụng</value>
+  </data>
+  <data name="SDDF63F9862028E8F" xml:space="preserve">
+    <value>danh tính nhà ở không có thẩm quyền trong ngữ cảnh nhân vật hiện tại</value>
+  </data>
+  <data name="SDE303D9350FD81D1" xml:space="preserve">
+    <value>[XA] Đã lưu cơ sở dữ liệu.</value>
+  </data>
+  <data name="SDEA3CB92C7E4A0C5" xml:space="preserve">
+    <value>Kho trang bị - Tay chính</value>
+  </data>
+  <data name="SDEB3B90A8780B039" xml:space="preserve">
+    <value>{0} ở trạng thái {1}; giá trị trước đó được giữ lại{2}.</value>
+  </data>
+  <data name="SDF27398427D31589" xml:space="preserve">
+    <value>Túi đồ 1</value>
+  </data>
+  <data name="SDF6D1C33CD03C59D" xml:space="preserve">
+    <value>Nhập bảng cũ</value>
+  </data>
+  <data name="SE04C2DDD2A5361F4" xml:space="preserve">
+    <value>Tìm vật phẩm trên nhiều nhân vật (nhận chuỗi truy vấn, trả kết quả phân cách bằng dấu gạch đứng)</value>
+  </data>
+  <data name="SE2002A0014557FF5" xml:space="preserve">
+    <value>Đặt 0 để tắt. Dữ liệu luôn được lưu khi đăng nhập, đăng xuất và Làm mới + Lưu thủ công.</value>
+  </data>
+  <data name="SE35DC648BBCD2B96" xml:space="preserve">
+    <value>Chưa ghi nhận EXP</value>
+  </data>
+  <data name="SE42E8D06685543A4" xml:space="preserve">
+    <value>Personal Estate|Apartment (phân cách bằng dấu gạch đứng)</value>
+  </data>
+  <data name="SE437ADAA5C9E502E" xml:space="preserve">
+    <value>True khi người chơi đã được tải</value>
+  </data>
+  <data name="SE4418F9CA9F6B472" xml:space="preserve">
+    <value>Nhập dữ liệu cũ</value>
+  </data>
+  <data name="SE45EED6A3DFD03A0" xml:space="preserve">
+    <value>Việc xóa nhân vật cần giao dịch riêng.</value>
+  </data>
+  <data name="SE5B321D75386340D" xml:space="preserve">
+    <value>DPS cận chiến</value>
+  </data>
+  <data name="SE61D3A1625505269" xml:space="preserve">
+    <value>Nhân vật bị xóa vẫn bị chặn sau khi khởi động lại hoặc đăng nhập. Bỏ chặn để cho phép theo dõi khi đăng nhập lần sau hoặc dùng Làm mới + Lưu; dữ liệu đã xóa không được khôi phục.</value>
+  </data>
+  <data name="SE685A07AD757F3C4" xml:space="preserve">
+    <value>Đã xóa dữ liệu nhân vật. Các chặn theo dõi vẫn được giữ. Dùng Làm mới + Lưu để bắt đầu lại.</value>
+  </data>
+  <data name="SE6AB252C08D28979" xml:space="preserve">
+    <value>chủ sở hữu hoặc trạng thái sẵn sàng của danh sách dịch chuyển đã thay đổi</value>
+  </data>
+  <data name="SE6CC224ED3E58C4F" xml:space="preserve">
+    <value>Chưa có dữ liệu nhà riêng. Nhấn Làm mới + Lưu để quét.</value>
+  </data>
+  <data name="SE6E7D5ED3AAA1051" xml:space="preserve">
+    <value>{0} (HQ)</value>
+  </data>
+  <data name="SE7E0204D2A5B7E0F" xml:space="preserve">
+    <value>Sở hữu: {0:N0}</value>
+  </data>
+  <data name="SE80688389CF0B99B" xml:space="preserve">
+    <value>Nhân vật này có thể không ở trong Free Company.</value>
+  </data>
+  <data name="SE82F4ACA307BB935" xml:space="preserve">
+    <value>Nhân vật hiện tại</value>
+  </data>
+  <data name="SE8B89A4B72C1832E" xml:space="preserve">
+    <value>Phần trăm hoàn thành</value>
+  </data>
+  <data name="SE938945C6BB292AC" xml:space="preserve">
+    <value>Tổng Gil người hầu:</value>
+  </data>
+  <data name="SE93901090AB95988" xml:space="preserve">
+    <value>So sánh bộ sưu tập</value>
+  </data>
+  <data name="SEA7289B581086653" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="SEA8B9668F931444F" xml:space="preserve">
+    <value>chủ sở hữu nhật ký chưa được tải</value>
+  </data>
+  <data name="SEC46D9C8A33336BE" xml:space="preserve">
+    <value>Nhận ulong contentId (0 = nhân vật trực tiếp hiện tại); trả về JSON aetheryte mới nhất với known/capturedUtc</value>
+  </data>
+  <data name="SED6CFB97F27724B6" xml:space="preserve">
+    <value>Hiện thông báo Echo khi lưu</value>
+  </data>
+  <data name="SEE55294545B15231" xml:space="preserve">
+    <value>Chi tiết: {0}</value>
+  </data>
+  <data name="SEF1E91348DADBE69" xml:space="preserve">
+    <value>So sánh tiến độ MSQ</value>
+  </data>
+  <data name="SEFA8C4D583534C3D" xml:space="preserve">
+    <value>Có {0} nhân vật đã chọn đang bị ẩn và sẽ không bị xóa.</value>
+  </data>
+  <data name="SF09E3D9BA4EFD3E8" xml:space="preserve">
+    <value>Trở về thế giới gốc rồi nhấn Làm mới + Lưu để thu thập thông tin FC.</value>
+  </data>
+  <data name="SF0A2142C1820F81D" xml:space="preserve">
+    <value>Theo dõi nhân vật đã bị chặn trước khi lưu được bản chụp.</value>
+  </data>
+  <data name="SF0C2BAF16F0410E5" xml:space="preserve">
+    <value>Giám sát cửa sổ (lưu khi đóng)</value>
+  </data>
+  <data name="SF0D747B84631FC18" xml:space="preserve">
+    <value>Lược đồ v{0} | Bản chụp v{1}</value>
+  </data>
+  <data name="SF0F47832EB42A20B" xml:space="preserve">
+    <value>  Không có vật phẩm.</value>
+  </data>
+  <data name="SF1878A5BD2C9D20B" xml:space="preserve">
+    <value>Nhà riêng</value>
+  </data>
+  <data name="SF24884EE8565D312" xml:space="preserve">
+    <value>/xadb để bật/tắt</value>
+  </data>
+  <data name="SF2D1DAB083102E34" xml:space="preserve">
+    <value>NPC</value>
+  </data>
+  <data name="SF2E8E71245A07260" xml:space="preserve">
+    <value>Vào doanh trại Đại quân đoàn trong trò chơi, rồi nhấn Làm mới + Lưu.</value>
+  </data>
+  <data name="SF34A19D89FD8CB67" xml:space="preserve">
+    <value>[{0}] {1} • {2} • {3}</value>
+  </data>
+  <data name="SF4501F9C69B92A4C" xml:space="preserve">
+    <value>Tìm vật phẩm theo tên (ít nhất 2 ký tự)...</value>
+  </data>
+  <data name="SF516BD9A92A2DE05" xml:space="preserve">
+    <value>Không có nhân vật đã lưu để so sánh. Làm mới nhân vật không bị chặn hoặc bỏ chặn trong Cài đặt.</value>
+  </data>
+  <data name="SF5617F8C9B05F622" xml:space="preserve">
+    <value>{0}  (Cấp {1} — {2:N0} gil — {3} vật phẩm — {4} mặt hàng rao bán){5}</value>
+  </data>
+  <data name="SF5B7D7E61AF50E53" xml:space="preserve">
+    <value>{0:P1}</value>
+  </data>
+  <data name="SF5C315AC19B52DE9" xml:space="preserve">
+    <value>Trang bị - Tinh thể linh hồn</value>
+  </data>
+  <data name="SF61D94609DC79860" xml:space="preserve">
+    <value>Đang hoạt động - {0} hiển thị, {1} bị AutoRetainer loại trừ.</value>
+  </data>
+  <data name="SF62AB4CE4380C1B9" xml:space="preserve">
+    <value>Tìm tên hoặc thế giới...</value>
+  </data>
+  <data name="SF6D138F3CF697C27" xml:space="preserve">
+    <value>Đã đạt cấp tối đa ({0}).</value>
+  </data>
+  <data name="SF6D971AC4FC827FF" xml:space="preserve">
+    <value>Sở hữu: {0}</value>
+  </data>
+  <data name="SF70265942B7EE22A" xml:space="preserve">
+    <value>Đặt gil rương đã lưu về 0 cho các nhân vật của FC này. Hãy mở rương FC để thu thập lại.</value>
+  </data>
+  <data name="SF810B66877419CE9" xml:space="preserve">
+    <value>Mới</value>
+  </data>
+  <data name="SF9130E467E662842" xml:space="preserve">
+    <value>Tên FC</value>
+  </data>
+  <data name="SF965BCF31BC65565" xml:space="preserve">
+    <value>Mặt hàng rao bán ({0})</value>
+  </data>
+  <data name="SF97E9DA0E3B879F0" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="SFA7FE67124E94375" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="SFAA84857F907DE9E" xml:space="preserve">
+    <value>Từ chối xóa tất cả vì không thể tạo bản sao lưu cơ sở dữ liệu.</value>
+  </data>
+  <data name="SFACEC2FA18C36E6B" xml:space="preserve">
+    <value>Tải ban đầu</value>
+  </data>
+  <data name="SFB320BF05EEC7E4E" xml:space="preserve">
+    <value>NPC#{0}</value>
+  </data>
+  <data name="SFB688F3BD39F2E80" xml:space="preserve">
+    <value>    {0} (đang mở)</value>
+  </data>
+  <data name="SFB8E7A1A3CB7B25D" xml:space="preserve">
+    <value>Vật phẩm</value>
+  </data>
+  <data name="SFBB2A6DF2066E08D" xml:space="preserve">
+    <value>Từ chối chuyển đổi lược đồ vì không thể tạo bản sao lưu cơ sở dữ liệu.</value>
+  </data>
+  <data name="SFC35544112753F37" xml:space="preserve">
+    <value>Bật theo dõi cửa sổ</value>
+  </data>
+  <data name="SFC601080C7F26A25" xml:space="preserve">
+    <value>Hiện tất cả cột</value>
+  </data>
+  <data name="SFC7DF7A9A99E7B6D" xml:space="preserve">
+    <value>Phòng riêng</value>
+  </data>
+  <data name="SFD6A7F1D82E0E1E6" xml:space="preserve">
+    <value>Nhật ký ở trạng thái {0}; giá trị trước đó được giữ lại ({1}).</value>
+  </data>
+  <data name="SFE73C632DA735661" xml:space="preserve">
+    <value>Xu nhiệm vụ:</value>
+  </data>
+  <data name="SFEDEB3DD3D6CBEC3" xml:space="preserve">
+    <value>(Thay đổi túi đồ cập nhật bộ nhớ; đóng cửa sổ có thể kích hoạt lưu nếu được bật.)</value>
+  </data>
+  <data name="SFF8059DC6752AFDD" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+</root>

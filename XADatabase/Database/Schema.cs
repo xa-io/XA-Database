@@ -2,13 +2,20 @@ namespace XADatabase.Database;
 
 public static class Schema
 {
-    public const int CurrentVersion = 22;
+    public const int CurrentVersion = 23;
     public const int CurrentSnapshotVersion = 3;
 
     public static readonly string[] CreateStatements =
     {
         @"CREATE TABLE IF NOT EXISTS schema_version (
             version INTEGER NOT NULL
+        )",
+
+        @"CREATE TABLE IF NOT EXISTS character_tracking_blocks (
+            content_id INTEGER PRIMARY KEY,
+            character_name TEXT NOT NULL DEFAULT '',
+            world TEXT NOT NULL DEFAULT '',
+            blocked_utc TEXT NOT NULL DEFAULT ''
         )",
 
         @"CREATE TABLE IF NOT EXISTS xa_characters (

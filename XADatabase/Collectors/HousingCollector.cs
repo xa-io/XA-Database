@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -61,7 +62,7 @@ public static class HousingCollector
             {
                 return SectionResult<(string, string, string)>.Unavailable(
                     value,
-                    "housing identity is not authoritative in the current character context");
+                    UiMessage.Retain(UiMessage.Key("SDDF63F9862028E8F")));
             }
 
             return isEmpty
@@ -71,7 +72,7 @@ public static class HousingCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Personal housing collection failed.");
-            return SectionResult<(string, string, string)>.Failed(default, ex.Message);
+            return SectionResult<(string, string, string)>.Failed(default, UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

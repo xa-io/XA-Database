@@ -1,8 +1,10 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.CompilerServices;
 using Dalamud.Plugin.Services;
+using Lumina.Excel;
 using Lumina.Excel.Sheets;
 using XADatabase.Core.Collection;
 using XADatabase.Models;
@@ -123,8 +125,8 @@ public static class JobCollector
     {
         try
         {
-            if (!services.PlayerState.IsLoaded)
-                return SectionResult<List<Models.JobEntry>>.Unavailable([], "player job data is not loaded");
+            if (!services.PlayerState.IsLoaded || services.PlayerState.ContentId == 0)
+                return SectionResult<List<Models.JobEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S9A1AE78E1DAE970C")));
 
             var value = Collect(services.PlayerState, services.DataManager, observation, previous);
             return value.Count == 0
@@ -134,7 +136,7 @@ public static class JobCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Job collection failed.");
-            return SectionResult<List<Models.JobEntry>>.Failed([], ex.Message);
+            return SectionResult<List<Models.JobEntry>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 
@@ -143,24 +145,111 @@ public static class JobCollector
     {
         var results = new List<Models.JobEntry>();
 
-        if (!playerState.IsLoaded)
+        if (!playerState.IsLoaded || playerState.ContentId == 0)
             return results;
 
+        var ownerContentId = playerState.ContentId;
+        var capturedUtc = DateTime.UtcNow.ToString("O");
         var classJobSheet = dataManager.GetExcelSheet<ClassJob>();
+        ExcelSheet<ParamGrow>? growth = null;
+        try
+        {
+            growth = dataManager.GetExcelSheet<ParamGrow>();
+        }
+        catch (Exception)
+        {
+            // EXP requirements are optional metadata; preserve valid levels and raw EXP.
+        }
 
         var prior = previous.ToList();
+        var samples = new Dictionary<int, (int Level, long? Experience, long? Required, string CapturedUtc)>();
         foreach (var definition in GetCatalog(dataManager))
         {
+            EnsureCurrentOwner(playerState, ownerContentId);
             if (!classJobSheet.TryGetRow(definition.ClassJobId, out var classJob))
                 continue;
             var track = JobAvailability.Normalize(definition);
-            track.Level = playerState.GetClassJobLevel(classJob);
+            if (classJob.ExpArrayIndex >= 0 && samples.TryGetValue(classJob.ExpArrayIndex, out var sample))
+            {
+                // SCH and SMN share one progression track, but retain independent unlock evidence.
+                track.Level = sample.Level;
+                track.Experience = sample.Experience;
+                track.ExperienceRequired = sample.Required;
+                track.ExperienceOwnerContentId = sample.Experience.HasValue ? ownerContentId : 0;
+                track.ExperienceCapturedUtc = sample.CapturedUtc;
+            }
+            else
+            {
+                track.Level = playerState.GetClassJobLevel(classJob);
+                CaptureExperience(playerState, classJob, growth, track, ownerContentId, capturedUtc);
+                if (classJob.ExpArrayIndex >= 0)
+                    samples[classJob.ExpArrayIndex] = (track.Level, track.Experience, track.ExperienceRequired, track.ExperienceCapturedUtc);
+            }
             var retained = prior.FirstOrDefault(job => job.ClassJobId == track.ClassJobId);
             results.Add(JobAvailability.Resolve(track, observation.Items, observation.LoadedContainers,
-                playerState.ContentId, retained));
+                ownerContentId, retained));
         }
 
+        EnsureCurrentOwner(playerState, ownerContentId);
         return results;
+    }
+
+    private static void EnsureCurrentOwner(IPlayerState playerState, ulong ownerContentId)
+    {
+        if (!playerState.IsLoaded || playerState.ContentId != ownerContentId)
+            throw new InvalidOperationException("Player ownership changed during job collection.");
+    }
+
+    private static void CaptureExperience(IPlayerState playerState, ClassJob classJob,
+        ExcelSheet<ParamGrow>? growth, JobEntry track, ulong ownerContentId, string capturedUtc)
+    {
+        if (classJob.ExpArrayIndex < 0 || track.Level <= 0)
+            return;
+
+        // A level-up between these reads must never pair old-level EXP with a new denominator.
+        for (var attempt = 0; attempt < 2; attempt++)
+        {
+            int experience;
+            int confirmedLevel;
+            try
+            {
+                experience = playerState.GetClassJobExperience(classJob);
+                confirmedLevel = playerState.GetClassJobLevel(classJob);
+            }
+            catch (Exception)
+            {
+                // Managed API bounds/read failures leave EXP unknown without losing levels.
+                EnsureCurrentOwner(playerState, ownerContentId);
+                return;
+            }
+            EnsureCurrentOwner(playerState, ownerContentId);
+            if (confirmedLevel != track.Level)
+            {
+                track.Level = confirmedLevel;
+                if (track.Level <= 0)
+                    return;
+                continue;
+            }
+            if (experience < 0)
+                return;
+
+            long? required = null;
+            try
+            {
+                if (!JobLevelCaps.IsAtCap(track) && growth != null &&
+                    growth.TryGetRow((uint)track.Level, out var levelGrowth) && levelGrowth.ExpToNext > 0)
+                    required = levelGrowth.ExpToNext;
+            }
+            catch (Exception)
+            {
+                // Raw EXP remains valid even if its optional level requirement is unavailable.
+            }
+            track.Experience = experience;
+            track.ExperienceRequired = required;
+            track.ExperienceOwnerContentId = ownerContentId;
+            track.ExperienceCapturedUtc = capturedUtc;
+            return;
+        }
     }
 
     /// <summary>Enrich legacy records without treating a historical missing item as proof of absence.</summary>
@@ -183,6 +272,17 @@ public static class JobCollector
             if (definition == null)
                 track.SoulCrystalItemId = 0;
             track.Level = saved.Level;
+            track.Experience = null;
+            track.ExperienceRequired = null;
+            track.ExperienceOwnerContentId = 0;
+            track.ExperienceCapturedUtc = string.Empty;
+            if (ownerContentId != 0 && saved.ExperienceOwnerContentId == ownerContentId)
+            {
+                track.Experience = saved.Experience;
+                track.ExperienceRequired = saved.ExperienceRequired;
+                track.ExperienceOwnerContentId = saved.ExperienceOwnerContentId;
+                track.ExperienceCapturedUtc = saved.ExperienceCapturedUtc;
+            }
             result.Add(JobAvailability.Resolve(track, savedItems, observedContainers, ownerContentId, saved,
                 canConfirmAbsence: false));
         }

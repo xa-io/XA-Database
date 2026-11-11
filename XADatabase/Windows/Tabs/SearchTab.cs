@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -22,23 +23,23 @@ public partial class MainWindow
         var tabFlags = selectSearchTabOnNextDraw ? ImGuiTabItemFlags.SetSelected : ImGuiTabItemFlags.None;
         selectSearchTabOnNextDraw = false;
 
-        using var tab = ImRaii.TabItem("Search", tabFlags);
+        using var tab = UiNative.TabScope(UiLocale.Native("S49C266BAAAA70981"), tabFlags);
         if (!tab.Success)
             return;
 
         ImGui.Spacing();
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Item Search");
-        ImGui.TextDisabled("Search inventories, retainers, saddlebags, armoire, and glamour dresser for all saved characters.");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S70627669605E0A26"));
+        ImGui.TextDisabled(UiLocale.Get("SBB18B95A3B1F6A33"));
         ImGui.Spacing();
 
         if (activeExactItemSearch != null)
         {
             var exactLabel = activeExactItemSearch.IsHq
-                ? $"{activeExactItemSearch.ItemName} (HQ)"
+                ? UiLocale.FormatKey("SE6E7D5ED3AAA1051", activeExactItemSearch.ItemName)
                 : activeExactItemSearch.ItemName;
-            ImGui.TextDisabled($"Exact item search: {exactLabel}");
+            ImGui.TextDisabled(UiLocale.FormatKey("SBAE22B4F08D82B59", exactLabel));
             ImGui.SameLine();
-            if (ImGui.SmallButton("Clear Exact Search"))
+            if (UiNative.SmallButton(UiLocale.Native("S98F7D5C0A10E1ED4")))
             {
                 activeExactItemSearch = null;
                 RefreshItemSearchResults();
@@ -48,7 +49,7 @@ public partial class MainWindow
         }
 
         ImGui.SetNextItemWidth(Scale(400f));
-        if (ImGui.InputTextWithHint("##GlobalItemSearch", "Search items by name (2+ chars)...", ref itemSearchText, 256))
+        if (ImGui.InputTextWithHint("##GlobalItemSearch", UiLocale.Get("SF4501F9C69B92A4C"), ref itemSearchText, 256))
         {
             activeExactItemSearch = null;
             RefreshItemSearchResults();
@@ -66,7 +67,7 @@ public partial class MainWindow
                 .ToList();
             var totalQuantity = grouped.Sum(result => (long)result.Qty);
 
-            ImGui.TextDisabled($"{grouped.Count} result(s)");
+            ImGui.TextDisabled(UiLocale.FormatKey("S3B8A17895496EECD", grouped.Count));
             ImGui.Spacing();
 
             using var searchTable = ImRaii.Table(
@@ -76,12 +77,12 @@ public partial class MainWindow
                 new Vector2(0, MathF.Max(0f, ImGui.GetContentRegionAvail().Y - Scale(30f))));
             if (searchTable.Success)
             {
-                ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.WidthStretch | ImGuiTableColumnFlags.DefaultSort);
-                ImGui.TableSetupColumn("Qty", ImGuiTableColumnFlags.WidthFixed, Scale(50f));
-                ImGui.TableSetupColumn("HQ", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-                ImGui.TableSetupColumn("Location", ImGuiTableColumnFlags.WidthFixed, Scale(180f));
-                ImGui.TableSetupColumn("Character", ImGuiTableColumnFlags.WidthFixed, Scale(160f));
-                ImGui.TableHeadersRow();
+                UiNative.TableSetupColumn(UiLocale.Native("S652BCC3A47842889"), ImGuiTableColumnFlags.WidthStretch | ImGuiTableColumnFlags.DefaultSort);
+                UiNative.TableSetupColumn(UiLocale.Native("SA9BE9C3E9AB66E18"), ImGuiTableColumnFlags.WidthFixed, Scale(50f));
+                UiNative.TableSetupColumn(UiLocale.Native("SA688D83AE8586526"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+                UiNative.TableSetupColumn(UiLocale.Native("S15B61974B2707A7B"), ImGuiTableColumnFlags.WidthFixed, Scale(180f));
+                UiNative.TableSetupColumn(UiLocale.Native("S1405A63E8A78B85C"), ImGuiTableColumnFlags.WidthFixed, Scale(160f));
+                UiNative.TableHeadersRow();
 
                 var sortSpecs = ImGui.TableGetSortSpecs();
                 if (sortSpecs.SpecsCount > 0)
@@ -116,11 +117,11 @@ public partial class MainWindow
                     ImGui.PopID();
 
                     ImGui.TableNextColumn();
-                    ImGui.Text($"x{result.Qty}");
+                    ImGui.Text(UiLocale.FormatKey("S9D58D099BBDD310C", result.Qty));
 
                     ImGui.TableNextColumn();
                     if (result.IsHq)
-                        ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "HQ");
+                        ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("SA688D83AE8586526"));
                     else
                         ImGui.TextDisabled("-");
 
@@ -133,24 +134,24 @@ public partial class MainWindow
                 ImGui.TableNextRow();
                 ImGui.TableSetBgColor(ImGuiTableBgTarget.RowBg0, ImGui.GetColorU32(new Vector4(0.15f, 0.15f, 0.25f, 1.0f)));
                 ImGui.TableNextColumn();
-                ImGui.TextColored(new Vector4(0.6f, 0.8f, 1.0f, 1.0f), "Total");
+                ImGui.TextColored(new Vector4(0.6f, 0.8f, 1.0f, 1.0f), UiLocale.Get("SC9B3C38247F744E1"));
                 ImGui.TableNextColumn();
-                ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), $"x{totalQuantity:N0}");
+                ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), UiLocale.FormatKey("S797CEA614A74E8AE", totalQuantity));
                 ImGui.TableNextColumn();
                 ImGui.TextDisabled("-");
                 ImGui.TableNextColumn();
-                ImGui.TextDisabled("All matching results");
+                ImGui.TextDisabled(UiLocale.Get("S7949B58313E57F0C"));
                 ImGui.TableNextColumn();
                 ImGui.TextDisabled("-");
             }
         }
         else if (activeExactItemSearch != null || itemSearchText.Length >= 2)
         {
-            ImGui.TextDisabled("No results found.");
+            ImGui.TextDisabled(UiLocale.Get("S7ECDBFEE6D1CE285"));
         }
         else
         {
-            ImGui.TextDisabled("Type at least 2 characters to search.");
+            ImGui.TextDisabled(UiLocale.Get("S96E38E17EB18192D"));
         }
     }
 
@@ -203,7 +204,7 @@ public partial class MainWindow
                 if (item.ItemId != request.ItemId || item.IsHq != request.IsHq)
                     continue;
 
-                results.Add(BuildItemLocationResult(snapshot, $"Retainer: {item.RetainerName}", item.ItemId, item.ItemName, item.Quantity, item.IsHq));
+                results.Add(BuildItemLocationResult(snapshot, RememberUiMessage(UiMessage.Format("S405A683A7FD2F2C1", item.RetainerName)), item.ItemId, item.ItemName, item.Quantity, item.IsHq));
             }
         }
 
@@ -246,14 +247,15 @@ public partial class MainWindow
         if (!plugin.ItemLocationTooltip.TryGetSummary(itemId, out var summary) || summary.TotalQuantity <= 0)
             return;
 
-        var tooltipLines = ItemLocationTooltipService.BuildTooltipLines(summary, plugin.Configuration.SearchHoverTooltipCharacterLimit);
+        var currentContentId = Plugin.ClientState.IsLoggedIn && Plugin.PlayerState.IsLoaded ? Plugin.PlayerState.ContentId : 0UL;
+        var tooltipLines = ItemLocationTooltipService.BuildTooltipLines(summary, plugin.Configuration.SearchHoverTooltipCharacterLimit, currentContentId);
         var itemLabel = string.IsNullOrWhiteSpace(summary.ItemName)
             ? ResolveSearchItemName(itemId)
             : summary.ItemName;
 
         ImGui.BeginTooltip();
         ImGui.PushTextWrapPos(Scale(520f));
-        ImGui.TextUnformatted(isHq ? $"{itemLabel} (HQ)" : itemLabel);
+        ImGui.TextUnformatted(isHq ? UiLocale.FormatKey("SE6E7D5ED3AAA1051", itemLabel) : itemLabel);
         ImGui.Separator();
         foreach (var line in tooltipLines)
             ImGui.TextUnformatted(line);

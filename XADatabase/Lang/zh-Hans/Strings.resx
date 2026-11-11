@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- XA Database UI text. Keep resource keys, numbered placeholders and protocol tokens stable. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="S0238F78295F749C2" xml:space="preserve">
+    <value>无法打开文件夹：{0}</value>
+  </data>
+  <data name="S032AE6EFD99CE8CC" xml:space="preserve">
+    <value>收藏柜</value>
+  </data>
+  <data name="S03BD054B237A0FA2" xml:space="preserve">
+    <value>可用IPC调用</value>
+  </data>
+  <data name="S03C9B82737C0DF5D" xml:space="preserve">
+    <value>刷新当前数据并将快照保存到数据库</value>
+  </data>
+  <data name="S04143C88F08C8755" xml:space="preserve">
+    <value>请在已登录且不处于加载画面时刷新，以采集该角色的可用地点信息。</value>
+  </data>
+  <data name="S0447FE78FFB9F4B1" xml:space="preserve">
+    <value>资料片</value>
+  </data>
+  <data name="S06A1AD637E7F4FBA" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="S07A4EA593AC57300" xml:space="preserve">
+    <value>雇员 ({0})</value>
+  </data>
+  <data name="S07D88BC00368A01D" xml:space="preserve">
+    <value>加载时打开插件</value>
+  </data>
+  <data name="S083BEEC45F76779E" xml:space="preserve">
+    <value>插件版本（例如“{0}”）</value>
+  </data>
+  <data name="S091F53012D432DF3" xml:space="preserve">
+    <value>候选快照比已保存的快照更旧或质量更低，因此已跳过保存。</value>
+  </data>
+  <data name="S0965D75E592D495F" xml:space="preserve">
+    <value>接收ulong contentId、uint aetheryteId（contentId 0 = 当前角色）；最新已知列表中存在该ID时返回true</value>
+  </data>
+  <data name="S096B73624B092BDC" xml:space="preserve">
+    <value>正在保存</value>
+  </data>
+  <data name="S09B7BF035BBDCCC6" xml:space="preserve">
+    <value>个人房屋</value>
+  </data>
+  <data name="S0A00CA8D368C83D2" xml:space="preserve">
+    <value>背包变化时，未能采集当前雇员的数据。</value>
+  </data>
+  <data name="S0A5DCFE0C0A63629" xml:space="preserve">
+    <value>物品位置查询</value>
+  </data>
+  <data name="S0A879412C6448035" xml:space="preserve">
+    <value>提示中显示的角色数上限</value>
+  </data>
+  <data name="S0ACC30AEC7D696BD" xml:space="preserve">
+    <value>进行中的任务（{0}个）</value>
+  </data>
+  <data name="S0B38EAC7037C64FE" xml:space="preserve">
+    <value>已确认为空</value>
+  </data>
+  <data name="S0C0EF40217B87CF5" xml:space="preserve">
+    <value>雇员水晶</value>
+  </data>
+  <data name="S0C7823E8C759AF7D" xml:space="preserve">
+    <value>储物空间</value>
+  </data>
+  <data name="S0CE1CBF9464231D9" xml:space="preserve">
+    <value>当前有事务正在执行，已跳过数据库健康检查。</value>
+  </data>
+  <data name="S0CE2743388FBD34E" xml:space="preserve">
+    <value>描述最近保存结果的结构化JSON数据</value>
+  </data>
+  <data name="S0D1A96DC3ED9A35C" xml:space="preserve">
+    <value>FC储物柜金币</value>
+  </data>
+  <data name="S0D21BD52022CA7F7" xml:space="preserve">
+    <value>在线</value>
+  </data>
+  <data name="S0D575EB6C04BD07B" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="S0D83E35074B3D840" xml:space="preserve">
+    <value>  尚未记录。请在游戏中打开此储物空间，然后保存。</value>
+  </data>
+  <data name="S0DF9565AAC93AF7A" xml:space="preserve">
+    <value>坐骑</value>
+  </data>
+  <data name="S0E66373F45DCF3DD" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="S0EF264FA9E6F08BB" xml:space="preserve">
+    <value> [雇员探险完成]</value>
+  </data>
+  <data name="S1044A4C056D0D685" xml:space="preserve">
+    <value>成员</value>
+  </data>
+  <data name="S10B089FB5D57BE1E" xml:space="preserve">
+    <value>显示未收集项</value>
+  </data>
+  <data name="S10E656210459117A" xml:space="preserve">
+    <value>没有冒险者分队数据。</value>
+  </data>
+  <data name="S112B3DAF205126AC" xml:space="preserve">
+    <value>冒险者分队数据尚未加载</value>
+  </data>
+  <data name="S11A6767D5674C7E4" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="S1257AC04471DB97B" xml:space="preserve">
+    <value>上限</value>
+  </data>
+  <data name="S12EED28D13D514EF" xml:space="preserve">
+    <value>已采集目录中的{0}/{1}个以太之光；共发现{2}个目的地（含房屋）。</value>
+  </data>
+  <data name="S135F5F742AD0DE08" xml:space="preserve">
+    <value>按ID、目的地或区域筛选</value>
+  </data>
+  <data name="S13D41EA5C48B57AC" xml:space="preserve">
+    <value>角色追踪已被屏蔽，未将快照保存加入队列。</value>
+  </data>
+  <data name="S1405A63E8A78B85C" xml:space="preserve">
+    <value>角色</value>
+  </data>
+  <data name="S143B270A32602D41" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="S1445831ADEAE3599" xml:space="preserve">
+    <value>关闭任务日志时采集失败；保留了此前的理符受理限额。</value>
+  </data>
+  <data name="S14574D3F46BA2C9A" xml:space="preserve">
+    <value>数据库正在保存。请在完成后重试。</value>
+  </data>
+  <data name="S14F6248D714CA9C7" xml:space="preserve">
+    <value>单价</value>
+  </data>
+  <data name="S1503916A2AB2B0FD" xml:space="preserve">
+    <value>简称</value>
+  </data>
+  <data name="S1533D367E933E4C2" xml:space="preserve">
+    <value>已采集</value>
+  </data>
+  <data name="S15B61974B2707A7B" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="S15FC384ACE23D4D9" xml:space="preserve">
+    <value>默认禁用。XA Database仅在本次插件会话中，将最近50条保存结果保留在内存中。</value>
+  </data>
+  <data name="S16DCAA923F16B449" xml:space="preserve">
+    <value>返回值</value>
+  </data>
+  <data name="S1709305C9FA966D1" xml:space="preserve">
+    <value>等级</value>
+  </data>
+  <data name="S1746B763AC4CF9AE" xml:space="preserve">
+    <value>雇员背包</value>
+  </data>
+  <data name="S17A9D4874CD22875" xml:space="preserve">
+    <value>FC成员（在线{0}人 / 共{1}人）</value>
+  </data>
+  <data name="S17ECC6C15565FAF4" xml:space="preserve">
+    <value>背包 3</value>
+  </data>
+  <data name="S180888143EFE0354" xml:space="preserve">
+    <value>保存已排队</value>
+  </data>
+  <data name="S183888021889E822" xml:space="preserve">
+    <value>航程</value>
+  </data>
+  <data name="S1946586C33C10399" xml:space="preserve">
+    <value>批量删除</value>
+  </data>
+  <data name="S197C6DC814E75B70" xml:space="preserve">
+    <value>已保留现有快照，未作更改。</value>
+  </data>
+  <data name="S19CC8D6CD6407CBC" xml:space="preserve">
+    <value>背包管理器尚未就绪</value>
+  </data>
+  <data name="S1A1C75E2DECC063E" xml:space="preserve">
+    <value>FC数据仅在原始服务器可用。</value>
+  </data>
+  <data name="S1B0337AFAE9C42F4" xml:space="preserve">
+    <value>尚未采集全部四个主背包的使用量。</value>
+  </data>
+  <data name="S1B18EBBC3F490C84" xml:space="preserve">
+    <value>战斗</value>
+  </data>
+  <data name="S1B367B9AE12589A0" xml:space="preserve">
+    <value>兵装库 - 手镯</value>
+  </data>
+  <data name="S1B4E5599FCA6BAD6" xml:space="preserve">
+    <value>由于角色会话已更改或追踪被屏蔽，已丢弃排队中的快照。</value>
+  </data>
+  <data name="S1C41C2A178AA300D" xml:space="preserve">
+    <value>金币</value>
+  </data>
+  <data name="S1C460C24A8D12A85" xml:space="preserve">
+    <value>[XA.DB TASK] 已通过 {0} 将快照保存加入队列：{1}</value>
+  </data>
+  <data name="S1C4C09864D40CE96" xml:space="preserve">
+    <value>{0}
+未在该角色的背包、兵装库灵魂水晶栏或装备中找到{1}灵魂水晶。</value>
+  </data>
+  <data name="S1CA35476452FA3E7" xml:space="preserve">
+    <value>尚未登录 — 请在上方选择角色以查看数据。</value>
+  </data>
+  <data name="S1CFD321B2044FF88" xml:space="preserve">
+    <value>[XA.DB TASK] 导入前备份失败，已拒绝导入旧版数据。</value>
+  </data>
+  <data name="S1D661D937F8F3E63" xml:space="preserve">
+    <value>导出所有角色CSV</value>
+  </data>
+  <data name="S1DC73B9111CCDC2F" xml:space="preserve">
+    <value>等级{0}</value>
+  </data>
+  <data name="S1E199471B45D7087" xml:space="preserve">
+    <value>主背包：已用{0}格，空闲{1}格，共{2}格。数据来自已保存的快照。</value>
+  </data>
+  <data name="S1F1B978E67A807DE" xml:space="preserve">
+    <value>航行探索</value>
+  </data>
+  <data name="S209974C6B8500116" xml:space="preserve">
+    <value>尚未采集职业数据。请点击“刷新”。</value>
+  </data>
+  <data name="S21DC5B0E7959DE56" xml:space="preserve">
+    <value>始终加载（{0}）：{1}</value>
+  </data>
+  <data name="S2238EE2471F1F695" xml:space="preserve">
+    <value>需要一个已保存且FC身份已知的角色。</value>
+  </data>
+  <data name="S22BE006BC3C8BD90" xml:space="preserve">
+    <value>清空任务日志</value>
+  </data>
+  <data name="S2324AD42E677AE15" xml:space="preserve">
+    <value>雇员 {0}</value>
+  </data>
+  <data name="S233259128DB1F0C0" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="S234E89CCC59A9EEF" xml:space="preserve">
+    <value>窗口监视</value>
+  </data>
+  <data name="S236E146971493EEB" xml:space="preserve">
+    <value>界面触发器：{0} / {1}</value>
+  </data>
+  <data name="S23965A5DDD25912D" xml:space="preserve">
+    <value>  背包（{0}种物品，共{1}个）</value>
+  </data>
+  <data name="S23C1CB78A3B43747" xml:space="preserve">
+    <value>内容ID</value>
+  </data>
+  <data name="S23E2B385F87CB62C" xml:space="preserve">
+    <value>此语言的翻译资源不完整，因此不可用。</value>
+  </data>
+  <data name="S23FB9F94432922B6" xml:space="preserve">
+    <value>无法从已加载的任务日志解析理符受理限额</value>
+  </data>
+  <data name="S24FF89F3339695A5" xml:space="preserve">
+    <value>合并所有已保存角色快照及旧版记录的结构化JSON名单</value>
+  </data>
+  <data name="S25A954C7EFFB5B84" xml:space="preserve">
+    <value>兵装库 - 饰品</value>
+  </data>
+  <data name="S264A44A9F4606627" xml:space="preserve">
+    <value>任务日志窗口尚未加载</value>
+  </data>
+  <data name="S26667B9A51BE83FC" xml:space="preserve">
+    <value>[XA.DB TASK] 已清空 XA Database 的所有表。</value>
+  </data>
+  <data name="S2676BF381EE13782" xml:space="preserve">
+    <value>仅返回公寓字符串</value>
+  </data>
+  <data name="S26FA09C5108A37FF" xml:space="preserve">
+    <value>复制任务日志</value>
+  </data>
+  <data name="S27BBA7ADED27CBD4" xml:space="preserve">
+    <value>保存前请切换回“当前角色（实时）”。</value>
+  </data>
+  <data name="S280E3D53BE822605" xml:space="preserve">
+    <value>熟练度</value>
+  </data>
+  <data name="S28F67D29F2E71463" xml:space="preserve">
+    <value>兵装库 - 身体</value>
+  </data>
+  <data name="S292C06F0045A45D0" xml:space="preserve">
+    <value>类别</value>
+  </data>
+  <data name="S292F1C2B0A0BC634" xml:space="preserve">
+    <value>兵装库 - 腿部</value>
+  </data>
+  <data name="S293D404A500F5F9A" xml:space="preserve">
+    <value>目的地</value>
+  </data>
+  <data name="S29FF9B45C696DA94" xml:space="preserve">
+    <value>已打开的游戏窗口（{0}）：</value>
+  </data>
+  <data name="S2A4DA715AE8664CC" xml:space="preserve">
+    <value>每次保存数据时在聊天中显示“[XA] 数据库已保存。”。</value>
+  </data>
+  <data name="S2ACA7648EC1E46C1" xml:space="preserve">
+    <value>背包（始终加载）</value>
+  </data>
+  <data name="S2B8F7592D572F3B1" xml:space="preserve">
+    <value>冒险者分队</value>
+  </data>
+  <data name="S2BA69E0B0AC87D99" xml:space="preserve">
+    <value>警告（{0}）：</value>
+  </data>
+  <data name="S2BD7A28650E52CD8" xml:space="preserve">
+    <value>当前角色上下文中无法确认部队标识信息</value>
+  </data>
+  <data name="S2CD16D2BC96F4097" xml:space="preserve">
+    <value>删除 {0} 并屏蔽后续追踪，直到在下方解除屏蔽。</value>
+  </data>
+  <data name="S2D5A77C1DFF5F639" xml:space="preserve">
+    <value>保存历史</value>
+  </data>
+  <data name="S2D9C014A222DB12A" xml:space="preserve">
+    <value>MAX</value>
+  </data>
+  <data name="S2DEB1D151652B7C4" xml:space="preserve">
+    <value>FC / 房屋</value>
+  </data>
+  <data name="S2E5FFE2CA6851003" xml:space="preserve">
+    <value>物品ID</value>
+  </data>
+  <data name="S2E758749DACA0A50" xml:space="preserve">
+    <value>{0} - 等级{1}</value>
+  </data>
+  <data name="S2E8FBF12FC672358" xml:space="preserve">
+    <value>传送列表边界无效</value>
+  </data>
+  <data name="S2ED9321D0C105731" xml:space="preserve">
+    <value>雇员金币</value>
+  </data>
+  <data name="S2F17A0F8D518E491" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="S304A3AC2354ED715" xml:space="preserve">
+    <value>解除屏蔽失败：{0}</value>
+  </data>
+  <data name="S309955E00850B8AF" xml:space="preserve">
+    <value>通用</value>
+  </data>
+  <data name="S30F815D2D6D15DB9" xml:space="preserve">
+    <value>旧版角色：{0} | xa_characters：{1}</value>
+  </data>
+  <data name="S31E2BD9B8155F0BB" xml:space="preserve">
+    <value>该角色没有符合条件的背包分区。</value>
+  </data>
+  <data name="S3229D16CA643CB86" xml:space="preserve">
+    <value>未确认</value>
+  </data>
+  <data name="S32470734FF20AB91" xml:space="preserve">
+    <value>缓存的背包属于其他角色，因此已跳过快照保存。</value>
+  </data>
+  <data name="S33071635FE9E72F7" xml:space="preserve">
+    <value>最新结果：{0} • {1} • {2}</value>
+  </data>
+  <data name="S3461785631C7B0C7" xml:space="preserve">
+    <value>采集期间任务日志所有者已更改</value>
+  </data>
+  <data name="S346FF810352DD2CB" xml:space="preserve">
+    <value>(数据库快照)</value>
+  </data>
+  <data name="S34C59B4CADD6ADD7" xml:space="preserve">
+    <value>部队</value>
+  </data>
+  <data name="S3506578D2291738A" xml:space="preserve">
+    <value>选择角色，然后按住 Ctrl 并点击删除。删除后将停止追踪这些角色。</value>
+  </data>
+  <data name="S356FF930B82A167B" xml:space="preserve">
+    <value>兵装库 - 耳饰</value>
+  </data>
+  <data name="S358FD9EED262500E" xml:space="preserve">
+    <value>潜水艇</value>
+  </data>
+  <data name="S3610231FDCABED6D" xml:space="preserve">
+    <value>已返回</value>
+  </data>
+  <data name="S3664895579F0A7E6" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="S36B6CA1886195C93" xml:space="preserve">
+    <value>追踪</value>
+  </data>
+  <data name="S375FFF2A00EE036D" xml:space="preserve">
+    <value>当前角色快照的结构化JSON摘要</value>
+  </data>
+  <data name="S376F5847F2D588D5" xml:space="preserve">
+    <value>按住 Ctrl+Shift 以启用删除。</value>
+  </data>
+  <data name="S37A314894DBC05AA" xml:space="preserve">
+    <value>导入旧版表</value>
+  </data>
+  <data name="S37E79233BBF51010" xml:space="preserve">
+    <value>接收JSON中的contentId（0=当前角色）、itemIds及可选的sources/isHq；分别返回armoire和glamourDresser分区</value>
+  </data>
+  <data name="S37E9D404C73CC84F" xml:space="preserve">
+    <value>完整的目的地目录不可用。仍会显示此前已发现的目的地。</value>
+  </data>
+  <data name="S3843971DCFDEE508" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="S38A186BB32684C56" xml:space="preserve">
+    <value>已更新{0}</value>
+  </data>
+  <data name="S38C294AF3A56473B" xml:space="preserve">
+    <value>当前角色（实时）</value>
+  </data>
+  <data name="S3908E53269831440" xml:space="preserve">
+    <value>FC金币</value>
+  </data>
+  <data name="S390F25134BA04A8E" xml:space="preserve">
+    <value>城镇</value>
+  </data>
+  <data name="S396DFC1BDC5A725F" xml:space="preserve">
+    <value>{0}  （未记录）</value>
+  </data>
+  <data name="S3973FEE211193180" xml:space="preserve">
+    <value>雇员第{0}页</value>
+  </data>
+  <data name="S39A23112317B3E7E" xml:space="preserve">
+    <value>可用 — 游戏内物品提示可显示XA记录的持有情况。</value>
+  </data>
+  <data name="S39B3F230AB71BEF4" xml:space="preserve">
+    <value>无法读取屏蔽列表：{0}</value>
+  </data>
+  <data name="S3A16CAFE081E6899" xml:space="preserve">
+    <value>在XA Database主窗口标题栏中显示当前版本号。</value>
+  </data>
+  <data name="S3A1F6A1F95EC7BB9" xml:space="preserve">
+    <value>登出后通过IPC保存</value>
+  </data>
+  <data name="S3A30B2D3A311DF69" xml:space="preserve">
+    <value>兵装库</value>
+  </data>
+  <data name="S3A62725216BF064A" xml:space="preserve">
+    <value>探险币</value>
+  </data>
+  <data name="S3AC1A9EC4FA7A9FA" xml:space="preserve">
+    <value>货币</value>
+  </data>
+  <data name="S3ACDD8B3420DB663" xml:space="preserve">
+    <value>    {0}（已加载）</value>
+  </data>
+  <data name="S3B1FE138209B296C" xml:space="preserve">
+    <value>主背包</value>
+  </data>
+  <data name="S3B3743EC6C83E553" xml:space="preserve">
+    <value>背包 2</value>
+  </data>
+  <data name="S3B8A17895496EECD" xml:space="preserve">
+    <value>{0}项结果</value>
+  </data>
+  <data name="S3B8D3AEEFFD977D0" xml:space="preserve">
+    <value>已释放</value>
+  </data>
+  <data name="S3BD72F47EFD04A92" xml:space="preserve">
+    <value>导入前的数据库备份失败，已拒绝导入旧数据。</value>
+  </data>
+  <data name="S3BD7B0C830B9C17A" xml:space="preserve">
+    <value>FC储物柜金币重置失败。未应用任何重置，请检查日志后重试。</value>
+  </data>
+  <data name="S3E285014A42B0382" xml:space="preserve">
+    <value>正在显示该角色最近保存的任务。</value>
+  </data>
+  <data name="S3E54DB194EC53E8F" xml:space="preserve">
+    <value>导出JSON快照</value>
+  </data>
+  <data name="S3F91391122918036" xml:space="preserve">
+    <value>雇员</value>
+  </data>
+  <data name="S3FC028FFBB163293" xml:space="preserve">
+    <value>公寓</value>
+  </data>
+  <data name="S405A683A7FD2F2C1" xml:space="preserve">
+    <value>雇员：{0}</value>
+  </data>
+  <data name="S40C9E59C5E152B0A" xml:space="preserve">
+    <value>已过期</value>
+  </data>
+  <data name="S40DE32B4B252D6EC" xml:space="preserve">
+    <value>快照状态：{0}</value>
+  </data>
+  <data name="S4135FDA45CA8361C" xml:space="preserve">
+    <value>当前角色尚未就绪或正在切换区域</value>
+  </data>
+  <data name="S41498B44BAAD02FF" xml:space="preserve">
+    <value>请在传唤铃处逐一召唤雇员以扫描其背包。</value>
+  </data>
+  <data name="S4169F30DF13B9BC3" xml:space="preserve">
+    <value>已跳过快照保存。</value>
+  </data>
+  <data name="S418A747504BD0569" xml:space="preserve">
+    <value>点击“导入旧版表”以重建xa_characters并移除旧表结构，或点击“清空所有表并重新开始”。每个操作都需要按住按钮3秒。</value>
+  </data>
+  <data name="S422D450805E4CCBB" xml:space="preserve">
+    <value>精确物品键匹配（接收以逗号或换行分隔的itemId:isHq键，返回Character@World格式的行）</value>
+  </data>
+  <data name="S434D23BB463022E3" xml:space="preserve">
+    <value>已解锁的以太之光</value>
+  </data>
+  <data name="S435A25C28C64A044" xml:space="preserve">
+    <value>工房舰艇数据尚未加载</value>
+  </data>
+  <data name="S43B7C75D56F02A88" xml:space="preserve">
+    <value>任务日志</value>
+  </data>
+  <data name="S43E22D414D10FF31" xml:space="preserve">
+    <value>自动保存计时器</value>
+  </data>
+  <data name="S445D87360CB85067" xml:space="preserve">
+    <value>刷新 + 保存</value>
+  </data>
+  <data name="S447D874CC591CFF2" xml:space="preserve">
+    <value>MSQ进度</value>
+  </data>
+  <data name="S448BF3E5DF1F6CF5" xml:space="preserve">
+    <value>当前正在访问{0} — 显示来自{1}的已保存FC数据。</value>
+  </data>
+  <data name="S44BC32C787166B66" xml:space="preserve">
+    <value>尚未采集货币数据。请点击“刷新”。</value>
+  </data>
+  <data name="S45940AC335FC57E7" xml:space="preserve">
+    <value>当前角色名称</value>
+  </data>
+  <data name="S4664827F8E890192" xml:space="preserve">
+    <value>进度</value>
+  </data>
+  <data name="S4703FD70DFD54415" xml:space="preserve">
+    <value>ETA</value>
+  </data>
+  <data name="S47113583760F1AD1" xml:space="preserve">
+    <value>工房窗口打开时，窗口监视器未能采集航行数据。</value>
+  </data>
+  <data name="S47A1FF3DF354DFEC" xml:space="preserve">
+    <value>  市场上架（{0}项）— 总价值：{1:N0}金币</value>
+  </data>
+  <data name="S48562ECDA3E4EFD0" xml:space="preserve">
+    <value>当前部队简称</value>
+  </data>
+  <data name="S4871794EF5B3AFB7" xml:space="preserve">
+    <value>供自动化插件使用的当前角色范围JSON物品搜索</value>
+  </data>
+  <data name="S48E9FC2874B297FF" xml:space="preserve">
+    <value>个人房屋</value>
+  </data>
+  <data name="S49B82D6448C20053" xml:space="preserve">
+    <value>旧版表中没有可用的部队数据。</value>
+  </data>
+  <data name="S49C266BAAAA70981" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="S49E96D7CDF58069C" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="S4A00629C1DFC0C81" xml:space="preserve">
+    <value>没有FC成员数据。</value>
+  </data>
+  <data name="S4A01B8185EA4577F" xml:space="preserve">
+    <value>受追踪的游戏窗口</value>
+  </data>
+  <data name="S4A165D637D80B8B6" xml:space="preserve">
+    <value>删除当前角色</value>
+  </data>
+  <data name="S4A46E0B800579CFE" xml:space="preserve">
+    <value>IPC保存</value>
+  </data>
+  <data name="S4A9B23D374CE9E81" xml:space="preserve">
+    <value>其他插件可以调用这些IPC通道与XA Database交互。</value>
+  </data>
+  <data name="S4AF86BA8F580244E" xml:space="preserve">
+    <value>飞空艇</value>
+  </data>
+  <data name="S4B242C61777D1764" xml:space="preserve">
+    <value>兵装库 - 头部</value>
+  </data>
+  <data name="S4B68AB3847FEDA7D" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="S4B9176AD7E36C8B6" xml:space="preserve">
+    <value>任务管理器尚未就绪</value>
+  </data>
+  <data name="S4BAD2B4E3A4E9DAC" xml:space="preserve">
+    <value>导出错误：{0}</value>
+  </data>
+  <data name="S4C8A829502398E99" xml:space="preserve">
+    <value>刷新内存中的当前数据（不写入DB）</value>
+  </data>
+  <data name="S4D4BEB05CB06CB8A" xml:space="preserve">
+    <value>雇员</value>
+  </data>
+  <data name="S4DA2492FA9719447" xml:space="preserve">
+    <value>当前角色的金币</value>
+  </data>
+  <data name="S4DABE7A9FB24BE68" xml:space="preserve">
+    <value>未收集</value>
+  </data>
+  <data name="S4ECF199A726B8C02" xml:space="preserve">
+    <value>{0}
+完整背包采集尚未确认灵魂水晶的持有情况。请登录该角色后刷新。</value>
+  </data>
+  <data name="S5009238DBA6B31D6" xml:space="preserve">
+    <value>上架物品</value>
+  </data>
+  <data name="S507AB8B48C587489" xml:space="preserve">
+    <value>存储查询读取已记录的内容，不会打开窗口或执行保存。请按itemIds筛选以避免响应过大。每个armoire/glamourDresser分区都有requested和recorded标志：仅当这两个标志及success均为true时，空items列表才能证明物品不存在。当前会话采集的内容在保存前即可查询；其他角色使用其已保存的内容。</value>
+  </data>
+  <data name="S51810D062D449400" xml:space="preserve">
+    <value>数据库完整性检查返回：{0}</value>
+  </data>
+  <data name="S51CC35F461DF8E5D" xml:space="preserve">
+    <value>能工巧匠</value>
+  </data>
+  <data name="S5238D9BD03D543E6" xml:space="preserve">
+    <value>市场</value>
+  </data>
+  <data name="S526E0087CC3F254D" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="S530273ED78BF860C" xml:space="preserve">
+    <value>翻译尚不可用</value>
+  </data>
+  <data name="S531C7B28ABF27600" xml:space="preserve">
+    <value>已解锁</value>
+  </data>
+  <data name="S53AADE77CD69A77B" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="S53AD6F999B1F062F" xml:space="preserve">
+    <value>保存失败</value>
+  </data>
+  <data name="S54E8726E32A86885" xml:space="preserve">
+    <value>已删除 {0} 并屏蔽追踪。在设置中解除屏蔽即可恢复追踪。</value>
+  </data>
+  <data name="S5524E59B92D9ADCD" xml:space="preserve">
+    <value>选择XA Database的界面语言。游戏数据和角色名称保持原样。</value>
+  </data>
+  <data name="S55988E28A4E8720A" xml:space="preserve">
+    <value>全部折叠</value>
+  </data>
+  <data name="S5755F23F674BD5DA" xml:space="preserve">
+    <value>FC部队长</value>
+  </data>
+  <data name="S5891F2684B4BF803" xml:space="preserve">
+    <value>在支持的背包右键菜单中添加XA物品搜索操作，并在XA Database中搜索该确切物品。</value>
+  </data>
+  <data name="S58E7D7F6E1662598" xml:space="preserve">
+    <value>兵装库 - 副手</value>
+  </data>
+  <data name="S58EB9032E3BB83F0" xml:space="preserve">
+    <value>左侧</value>
+  </data>
+  <data name="S5A33F8409E586D79" xml:space="preserve">
+    <value>在支持的窗口关闭时保存。背包变化始终会更新内存；此设置控制关闭窗口时是否保存到磁盘。</value>
+  </data>
+  <data name="S5B4C12FBF94BF1C1" xml:space="preserve">
+    <value>FC ID</value>
+  </data>
+  <data name="S5B74691D55D47B39" xml:space="preserve">
+    <value>此快照中没有当前等级的EXP数据。请登录该角色后刷新并保存。</value>
+  </data>
+  <data name="S5C2018499FDF1500" xml:space="preserve">
+    <value>已删除并屏蔽 {0}。</value>
+  </data>
+  <data name="S5D28A90F4498A814" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="S5D8CF52C1C4EC7CA" xml:space="preserve">
+    <value>用法示例（C#）</value>
+  </data>
+  <data name="S5DED1555FAF8F9E5" xml:space="preserve">
+    <value>quick_check未返回任何行。</value>
+  </data>
+  <data name="S5E43BDA04CBE18C9" xml:space="preserve">
+    <value>聊天提示</value>
+  </data>
+  <data name="S5E5F27DEE7512C5E" xml:space="preserve">
+    <value>[XA.DB TASK] 游戏窗口已打开：{0} / {1}</value>
+  </data>
+  <data name="S5EB0FC10F3E55510" xml:space="preserve">
+    <value>陆行鸟鞍囊 1</value>
+  </data>
+  <data name="S5F4A69C07975E1AA" xml:space="preserve">
+    <value>{0:F1}%</value>
+  </data>
+  <data name="S5FDA232AA9376960" xml:space="preserve">
+    <value>额外陆行鸟鞍囊 1</value>
+  </data>
+  <data name="S605C668DF84BCCAE" xml:space="preserve">
+    <value>FC成员列表属于未知或其他部队</value>
+  </data>
+  <data name="S62212484A010D609" xml:space="preserve">
+    <value>传送列表刷新尚未就绪</value>
+  </data>
+  <data name="S62DA74D0E1AC5A15" xml:space="preserve">
+    <value>检查失败</value>
+  </data>
+  <data name="S63309DFF733861CB" xml:space="preserve">
+    <value>默认禁用。XA Database仅在本次插件会话中，将最近50行任务日志保留在内存中。</value>
+  </data>
+  <data name="S643B875F91589E9B" xml:space="preserve">
+    <value>启用本次会话的保存历史</value>
+  </data>
+  <data name="S648120E50128CE4B" xml:space="preserve">
+    <value>已保存的FC标识信息已更改或不完整。请刷新总览面板后重试。</value>
+  </data>
+  <data name="S6483AFB893DF7A10" xml:space="preserve">
+    <value>所有通道均使用“XA.Database.”前缀。</value>
+  </data>
+  <data name="S64DC43DBD268266C" xml:space="preserve">
+    <value>公寓楼</value>
+  </data>
+  <data name="S64F9F54E398A68A7" xml:space="preserve">
+    <value>没有收藏品数据。请点击“刷新 + 保存”进行扫描。</value>
+  </data>
+  <data name="S652BCC3A47842889" xml:space="preserve">
+    <value>物品</value>
+  </data>
+  <data name="S65A44DF709DACDDA" xml:space="preserve">
+    <value>{0}  ({1}/{2} — {3:F0}%)</value>
+  </data>
+  <data name="S65FBA0E4E7988077" xml:space="preserve">
+    <value>手动保存</value>
+  </data>
+  <data name="S66165E484B3957E6" xml:space="preserve">
+    <value>自动保存已启用。</value>
+  </data>
+  <data name="S668BE2B6F9F431AC" xml:space="preserve">
+    <value>在此游戏/Dalamud版本中不可用；搜索页的悬停摘要仍可使用。</value>
+  </data>
+  <data name="S671F419BF85C14C4" xml:space="preserve">
+    <value>IPC协议v{0} — 结构化JSON数据包含各自的版本字段。</value>
+  </data>
+  <data name="S672772570FB3B9BD" xml:space="preserve">
+    <value>清空保存历史</value>
+  </data>
+  <data name="S67B696468610B879" xml:space="preserve">
+    <value>总览</value>
+  </data>
+  <data name="S67BCB5484E24045A" xml:space="preserve">
+    <value>加成</value>
+  </data>
+  <data name="S682FF08C1DD91C29" xml:space="preserve">
+    <value>额外陆行鸟鞍囊 2</value>
+  </data>
+  <data name="S686CE436123F0622" xml:space="preserve">
+    <value>每 {0} 分钟</value>
+  </data>
+  <data name="S68A4FB04C92888AA" xml:space="preserve">
+    <value>复制保存历史</value>
+  </data>
+  <data name="S68B3F4BFF6DE90AE" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="S68FA606EF31A34A9" xml:space="preserve">
+    <value>{0}
+已在该角色的背包或装备中发现灵魂水晶。</value>
+  </data>
+  <data name="S6B632DECB6D981B6" xml:space="preserve">
+    <value>CID</value>
+  </data>
+  <data name="S6BE1E8701C26E2E1" xml:space="preserve">
+    <value>已禁用 — 显示XA Database中的所有角色。</value>
+  </data>
+  <data name="S6CAC174B20EED633" xml:space="preserve">
+    <value>为已开放的职业和特职显示EXP进度。</value>
+  </data>
+  <data name="S6D4037A75F32C071" xml:space="preserve">
+    <value>以太之光查询读取最近一次观测结果，不会刷新数据或执行传送。False也可能表示未知、未采集、被隐藏或没有当前所有者。请检查JSON中的known/capturedUtc，以区分数据不可用与已知列表中没有该目的地。保存的访问权限可能已过时；共享房屋的以太之光ID会匹配所有具有该ID的目的地。</value>
+  </data>
+  <data name="S6E0CA8814D4969C9" xml:space="preserve">
+    <value>未找到该角色的部队数据。</value>
+  </data>
+  <data name="S6E2BE98D70C994BC" xml:space="preserve">
+    <value>雇员市场上架物品</value>
+  </data>
+  <data name="S6E7E3FC8E8CA98FE" xml:space="preserve">
+    <value>已保存{0} @ {1}的快照</value>
+  </data>
+  <data name="S6EDC6879BEB0F393" xml:space="preserve">
+    <value>遵循AutoRetainer排除设置</value>
+  </data>
+  <data name="S6EFCB202E938457F" xml:space="preserve">
+    <value>所选已保存角色或FC已更改。请刷新总览面板后重试。</value>
+  </data>
+  <data name="S6FEE88179FD7274A" xml:space="preserve">
+    <value>登出保存使用了最后采集的缓存，因为实时角色已被卸载；未更新快照的新鲜度。</value>
+  </data>
+  <data name="S702A2F55C4A6B92A" xml:space="preserve">
+    <value>已用 / 总计</value>
+  </data>
+  <data name="S70627669605E0A26" xml:space="preserve">
+    <value>物品搜索</value>
+  </data>
+  <data name="S70D5B5EA9CA0A258" xml:space="preserve">
+    <value>收集</value>
+  </data>
+  <data name="S712DA63171E0C9DE" xml:space="preserve">
+    <value>解除屏蔽</value>
+  </data>
+  <data name="S7143F82330DF04E4" xml:space="preserve">
+    <value>FC点数</value>
+  </data>
+  <data name="S71AE0714161A9498" xml:space="preserve">
+    <value>任务日志窗口管理器尚未就绪</value>
+  </data>
+  <data name="S71B1C74C486A5DCF" xml:space="preserve">
+    <value>陆行鸟鞍囊</value>
+  </data>
+  <data name="S71EEEA390FA8E110" xml:space="preserve">
+    <value>背包</value>
+  </data>
+  <data name="S72FA4473E6BE82AC" xml:space="preserve">
+    <value>额外陆行鸟鞍囊</value>
+  </data>
+  <data name="S739E9786026D87D7" xml:space="preserve">
+    <value>角色追踪屏蔽列表</value>
+  </data>
+  <data name="S74A883A037BC227F" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="S74E5736F593F1F7C" xml:space="preserve">
+    <value>货币容器尚未加载</value>
+  </data>
+  <data name="S75081B593D15CF6E" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="S758F487FE8E9FCC5" xml:space="preserve">
+    <value>背包</value>
+  </data>
+  <data name="S76757A198361CD6F" xml:space="preserve">
+    <value>上次检查：{0} UTC</value>
+  </data>
+  <data name="S76988DD53306012C" xml:space="preserve">
+    <value>当前任务</value>
+  </data>
+  <data name="S76F5AD6722C4FC79" xml:space="preserve">
+    <value>房屋</value>
+  </data>
+  <data name="S77C25F89EDB3A236" xml:space="preserve">
+    <value>该角色的追踪已被屏蔽。请在设置的屏蔽列表中解除，以恢复追踪。</value>
+  </data>
+  <data name="S785FF7072D776EF4" xml:space="preserve">
+    <value>没有雇员数据。</value>
+  </data>
+  <data name="S78AE647DC5544D22" xml:space="preserve">
+    <value>服务器</value>
+  </data>
+  <data name="S78B72E20746EB54D" xml:space="preserve">
+    <value>XA DB 任务日志</value>
+  </data>
+  <data name="S78DFD091DE30566A" xml:space="preserve">
+    <value>理符受理限额</value>
+  </data>
+  <data name="S7936FC49B928F73E" xml:space="preserve">
+    <value>（概览）</value>
+  </data>
+  <data name="S7949B58313E57F0C" xml:space="preserve">
+    <value>所有匹配结果</value>
+  </data>
+  <data name="S795415C55BAF7FF2" xml:space="preserve">
+    <value>XA Database v{0} — 已注册{1}个IPC通道</value>
+  </data>
+  <data name="S79689782061DEC13" xml:space="preserve">
+    <value>格位</value>
+  </data>
+  <data name="S797CEA614A74E8AE" xml:space="preserve">
+    <value>x{0:N0}</value>
+  </data>
+  <data name="S7A33CB497CA4B0CD" xml:space="preserve">
+    <value>未找到可导入的旧版角色记录。</value>
+  </data>
+  <data name="S7A9ED8ABF1F3B65C" xml:space="preserve">
+    <value>自动保存</value>
+  </data>
+  <data name="S7AFBCC671BB57FC7" xml:space="preserve">
+    <value>体能 {0}  心智 {1}  战术 {2}</value>
+  </data>
+  <data name="S7C6DD5071A2AB51B" xml:space="preserve">
+    <value>远程魔法DPS</value>
+  </data>
+  <data name="S7DDB44D8A533A753" xml:space="preserve">
+    <value>刚刚</value>
+  </data>
+  <data name="S7E172801E508DA80" xml:space="preserve">
+    <value>xa.db 的绝对路径</value>
+  </data>
+  <data name="S7E2026FB03F67459" xml:space="preserve">
+    <value>您正在使用旧版数据库。</value>
+  </data>
+  <data name="S7E78D0A004E26AC9" xml:space="preserve">
+    <value>在插件加载及角色登录时打开XA Database。</value>
+  </data>
+  <data name="S7E7E49EADBB41ADC" xml:space="preserve">
+    <value>删除 ({0})</value>
+  </data>
+  <data name="S7ECDBFEE6D1CE285" xml:space="preserve">
+    <value>未找到结果。</value>
+  </data>
+  <data name="S7F149C0A3434A1BC" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S7F1E323B6272C620" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="S7F36639E6C55C0E4" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S803B341E8F8F1C12" xml:space="preserve">
+    <value>I:{0} O:{1} D:{2} B:{3}</value>
+  </data>
+  <data name="S80642E10D85E4D7C" xml:space="preserve">
+    <value>当前部队名称</value>
+  </data>
+  <data name="S806A92F7904E36C4" xml:space="preserve">
+    <value>数据库读写健康检查通过。</value>
+  </data>
+  <data name="S80D2E18C7DA9F0BE" xml:space="preserve">
+    <value>查询</value>
+  </data>
+  <data name="S80E8BFB2C2E94921" xml:space="preserve">
+    <value>{0} 分钟前</value>
+  </data>
+  <data name="S820A3236DFFB92C2" xml:space="preserve">
+    <value>在窗口标题显示版本</value>
+  </data>
+  <data name="S826EE60777A292CF" xml:space="preserve">
+    <value>XA Database v{0}</value>
+  </data>
+  <data name="S836571F23070C0C3" xml:space="preserve">
+    <value>部队</value>
+  </data>
+  <data name="S83663FDFBBED7D6A" xml:space="preserve">
+    <value>已保存的FC数据中存在冲突的标识信息。重置已取消。</value>
+  </data>
+  <data name="S83C59C259ABE3D4D" xml:space="preserve">
+    <value>按住 Ctrl+Shift 并点击，删除 {0} @ {1} 并屏蔽追踪。
+CID: {2}
+可在设置中解除屏蔽以恢复追踪。</value>
+  </data>
+  <data name="S83F0E02D70F1FEF0" xml:space="preserve">
+    <value>请打开并关闭传唤铃以加载雇员数据。</value>
+  </data>
+  <data name="S84B52E6E0DC000ED" xml:space="preserve">
+    <value>[XA.DB TASK] 已导入{0}个旧版角色并保留{1}个更可靠的现有快照，随后移除了旧版数据表。</value>
+  </data>
+  <data name="S852DB814C30CACC0" xml:space="preserve">
+    <value>已删除 {0} 个角色并屏蔽追踪。在设置中解除屏蔽即可恢复追踪。</value>
+  </data>
+  <data name="S852ED02F998DD412" xml:space="preserve">
+    <value>该角色的追踪已被屏蔽。请在设置的屏蔽列表中解除，以恢复追踪。</value>
+  </data>
+  <data name="S853F339DF46F0A58" xml:space="preserve">
+    <value>无法创建数据库备份，已拒绝删除角色。</value>
+  </data>
+  <data name="S855A3FA6112332ED" xml:space="preserve">
+    <value>已将{0}个已保存角色的FC储物柜金币重置为0。请访问FC储物柜以重新采集。</value>
+  </data>
+  <data name="S85E27073CA94E136" xml:space="preserve">
+    <value>接收uint aetheryteId；检查当前活动数据所有者的最新已知列表，不受界面中所选角色影响</value>
+  </data>
+  <data name="S85EC36BE2B0206C2" xml:space="preserve">
+    <value>MSQ进度（{0}/{1}）</value>
+  </data>
+  <data name="S86DB9BC63F5AFA74" xml:space="preserve">
+    <value>没有飞空艇或潜水艇数据。</value>
+  </data>
+  <data name="S883361D5D682A157" xml:space="preserve">
+    <value>右侧</value>
+  </data>
+  <data name="S88FACAB79F71E893" xml:space="preserve">
+    <value>飞空艇 / 潜水艇</value>
+  </data>
+  <data name="S8945C2A3FCA746A8" xml:space="preserve">
+    <value>大地使者</value>
+  </data>
+  <data name="S8A3C304DD1C2381A" xml:space="preserve">
+    <value>其他角色：</value>
+  </data>
+  <data name="S8AF956F9FD6030F7" xml:space="preserve">
+    <value>数据库健康检查失败：{0}</value>
+  </data>
+  <data name="S8B37596097474CAB" xml:space="preserve">
+    <value>搜索所有角色的物品……</value>
+  </data>
+  <data name="S8C390FC9B9A05E4D" xml:space="preserve">
+    <value>大国防联军</value>
+  </data>
+  <data name="S8C957B615C000EC7" xml:space="preserve">
+    <value>最后观测时间：{0} UTC。房屋访问权限可能变化。</value>
+  </data>
+  <data name="S8CA602145D13993B" xml:space="preserve">
+    <value>存放位置：</value>
+  </data>
+  <data name="S8CD8E0AEC1823106" xml:space="preserve">
+    <value>启用本次会话的任务日志</value>
+  </data>
+  <data name="S8D12B702F0536B92" xml:space="preserve">
+    <value>快照保存失败：{0}</value>
+  </data>
+  <data name="S8DACF2E422965C3D" xml:space="preserve">
+    <value>当前正在访问{0}（原始服务器：{1}）。</value>
+  </data>
+  <data name="S8E37953D23DACA5F" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="S8E6A6CCA7AAE1D1E" xml:space="preserve">
+    <value>步骤</value>
+  </data>
+  <data name="S8E720885AEEB6B2D" xml:space="preserve">
+    <value>数据库快照：{0}</value>
+  </data>
+  <data name="S8E80C529A5DB2577" xml:space="preserve">
+    <value>旧版FC Name|Tag|Points|Rank格式兼容数据</value>
+  </data>
+  <data name="S8F49852F940E97B4" xml:space="preserve">
+    <value>返回所有可见的已保存角色及当前活动数据所有者的最新以太之光JSON</value>
+  </data>
+  <data name="S8F5DE833433F41F2" xml:space="preserve">
+    <value>管弦乐琴</value>
+  </data>
+  <data name="S8F7B9CFDBEE1E0A3" xml:space="preserve">
+    <value>搜索物品</value>
+  </data>
+  <data name="S8F8D97D96A8ED13B" xml:space="preserve">
+    <value>已为{0}个角色导出汇总CSV</value>
+  </data>
+  <data name="S9118F978E38C3A8A" xml:space="preserve">
+    <value>远程魔法DPS</value>
+  </data>
+  <data name="S916D58222506FD4C" xml:space="preserve">
+    <value>投影台</value>
+  </data>
+  <data name="S91DA9626894C82DD" xml:space="preserve">
+    <value>已存储</value>
+  </data>
+  <data name="S920E413C7D411B61" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="S92340695899BD2D8" xml:space="preserve">
+    <value>活动</value>
+  </data>
+  <data name="S93601368FCC03824" xml:space="preserve">
+    <value>当前正在查看已保存的角色，因此已跳过快照保存。</value>
+  </data>
+  <data name="S9364D6EDC9C8CDB1" xml:space="preserve">
+    <value>没有被屏蔽的角色。</value>
+  </data>
+  <data name="S9450D833FA7707C7" xml:space="preserve">
+    <value>实用设置</value>
+  </data>
+  <data name="S9489390AF58BFDD4" xml:space="preserve">
+    <value>运气</value>
+  </data>
+  <data name="S9498B8226C134D15" xml:space="preserve">
+    <value>FC成员列表尚未加载</value>
+  </data>
+  <data name="S9509D8DE0EED2389" xml:space="preserve">
+    <value>雇员管理器尚未就绪</value>
+  </data>
+  <data name="S955BF878F88C8B2F" xml:space="preserve">
+    <value>手动刷新</value>
+  </data>
+  <data name="S96276AF7B2E4B197" xml:space="preserve">
+    <value>不可用 - 在AutoRetainer IPC就绪前显示所有角色。</value>
+  </data>
+  <data name="S96C413A437B0EF16" xml:space="preserve">
+    <value>跨角色总览</value>
+  </data>
+  <data name="S96E38E17EB18192D" xml:space="preserve">
+    <value>请至少输入2个字符进行搜索。</value>
+  </data>
+  <data name="S9713A19874F0AEDA" xml:space="preserve">
+    <value>FC简称</value>
+  </data>
+  <data name="S971BC2700A186A8C" xml:space="preserve">
+    <value>警告：{0}</value>
+  </data>
+  <data name="S97217056314E4E3D" xml:space="preserve">
+    <value>所有雇员的金币总数</value>
+  </data>
+  <data name="S97948DFAFA91968A" xml:space="preserve">
+    <value>宠物</value>
+  </data>
+  <data name="S97E55078F6B87EFC" xml:space="preserve">
+    <value>背包 4</value>
+  </data>
+  <data name="S97F1848D17CB68CE" xml:space="preserve">
+    <value>已导出{0}的CSV</value>
+  </data>
+  <data name="S9834A14AB9BCAA0F" xml:space="preserve">
+    <value>部分</value>
+  </data>
+  <data name="S987A1C5A0E17C80D" xml:space="preserve">
+    <value>传送列表的玩家上下文尚未就绪</value>
+  </data>
+  <data name="S98F7D5C0A10E1ED4" xml:space="preserve">
+    <value>清除精确搜索</value>
+  </data>
+  <data name="S997922DD3C5AA112" xml:space="preserve">
+    <value>角色追踪已被屏蔽，已跳过快照保存。</value>
+  </data>
+  <data name="S99AF6606FF9D6CD5" xml:space="preserve">
+    <value>菜单</value>
+  </data>
+  <data name="S99C577EE1073B92F" xml:space="preserve">
+    <value>打开XA Database窗口（别名）</value>
+  </data>
+  <data name="S9A1392EA28AA061D" xml:space="preserve">
+    <value>陆行鸟鞍囊 2</value>
+  </data>
+  <data name="S9A1AE78E1DAE970C" xml:space="preserve">
+    <value>玩家职业数据尚未加载</value>
+  </data>
+  <data name="S9A6E12C4DEC2A93D" xml:space="preserve">
+    <value>大地使者</value>
+  </data>
+  <data name="S9BB0DFCBD9579255" xml:space="preserve">
+    <value>已打开{0}</value>
+  </data>
+  <data name="S9D58D099BBDD310C" xml:space="preserve">
+    <value>x{0}</value>
+  </data>
+  <data name="S9D6322C1F4D9D3F3" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="S9D76144A3E2642B6" xml:space="preserve">
+    <value>（在线 / 总数）</value>
+  </data>
+  <data name="S9E6B716D97B704E2" xml:space="preserve">
+    <value>在跨角色视图、统计、搜索、IPC及全部角色导出中，隐藏AutoRetainer中不存在或已排除的角色。不会删除已保存的XA数据。</value>
+  </data>
+  <data name="S9E86248CF2351E38" xml:space="preserve">
+    <value>里程碑</value>
+  </data>
+  <data name="S9EC602358BBD02A3" xml:space="preserve">
+    <value>尚无数据库状态检查记录。</value>
+  </data>
+  <data name="S9F51D4A665936F28" xml:space="preserve">
+    <value>兵装库 - 项链</value>
+  </data>
+  <data name="S9F5B023A413A7D07" xml:space="preserve">
+    <value>全部展开</value>
+  </data>
+  <data name="S9F9FEADE761D22F3" xml:space="preserve">
+    <value>收藏</value>
+  </data>
+  <data name="SA0F7892F5D452CA2" xml:space="preserve">
+    <value>最后观测时间</value>
+  </data>
+  <data name="SA1794783AAB72D20" xml:space="preserve">
+    <value>离线</value>
+  </data>
+  <data name="SA1868771C2BB703D" xml:space="preserve">
+    <value>[XA.DB TASK] 旧版数据导入失败：{0}</value>
+  </data>
+  <data name="SA2121F16853860BC" xml:space="preserve">
+    <value>没有已登录角色拥有此请求，因此未将快照保存加入队列。</value>
+  </data>
+  <data name="SA28C0B434AC17106" xml:space="preserve">
+    <value>选择{0} @ {1}
+CID：{2}</value>
+  </data>
+  <data name="SA2BB34780AF80CF9" xml:space="preserve">
+    <value>部队长</value>
+  </data>
+  <data name="SA2F0DB545036B94D" xml:space="preserve">
+    <value>XASlave</value>
+  </data>
+  <data name="SA3E5F172F82C2317" xml:space="preserve">
+    <value>设置提示摘要中列出的角色数量。优先显示`xa.db`中最新的快照。</value>
+  </data>
+  <data name="SA3F34A20146A0680" xml:space="preserve">
+    <value>背包使用量</value>
+  </data>
+  <data name="SA4130D7D2C3A137F" xml:space="preserve">
+    <value>等级</value>
+  </data>
+  <data name="SA424E33D90931D1E" xml:space="preserve">
+    <value>未解锁</value>
+  </data>
+  <data name="SA491A33C72CD4D18" xml:space="preserve">
+    <value>治疗职业</value>
+  </data>
+  <data name="SA4D50FB854036548" xml:space="preserve">
+    <value>部分</value>
+  </data>
+  <data name="SA4FE65264EF7DBB3" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SA574AACE826263DE" xml:space="preserve">
+    <value>MSQ里程碑</value>
+  </data>
+  <data name="SA5B0296939B206E1" xml:space="preserve">
+    <value>在游戏内物品提示中显示XA记录的物品总数及角色最近的存放位置，并在搜索页的悬停提示中显示相同摘要。</value>
+  </data>
+  <data name="SA5F35A892DF946EC" xml:space="preserve">
+    <value>玩家收藏品管理器尚未就绪</value>
+  </data>
+  <data name="SA61A3CABF1C81876" xml:space="preserve">
+    <value>兵装库 - 脚部</value>
+  </data>
+  <data name="SA6694466BC38DF28" xml:space="preserve">
+    <value>没有已保存的FC标识信息。</value>
+  </data>
+  <data name="SA688D83AE8586526" xml:space="preserve">
+    <value>HQ</value>
+  </data>
+  <data name="SA8494C12F2243903" xml:space="preserve">
+    <value>异常</value>
+  </data>
+  <data name="SA862C65B8647E545" xml:space="preserve">
+    <value>退出时的缓存数据缺少可信的实时刷新时间，因此已跳过快照保存。</value>
+  </data>
+  <data name="SA8A06E4A5695553C" xml:space="preserve">
+    <value>区域</value>
+  </data>
+  <data name="SA8AAFEAEFEBEBFEB" xml:space="preserve">
+    <value>角色追踪已被屏蔽。请从追踪屏蔽列表中解除该角色，才能再次保存。</value>
+  </data>
+  <data name="SA8E05CD7F798AF14" xml:space="preserve">
+    <value>请在游戏中进入FC工房，然后点击“刷新 + 保存”。</value>
+  </data>
+  <data name="SA959E6F6ECA81D04" xml:space="preserve">
+    <value>兵装库 - 手部</value>
+  </data>
+  <data name="SA988B37F49A349A0" xml:space="preserve">
+    <value>兵装库 - 戒指</value>
+  </data>
+  <data name="SA9BE9C3E9AB66E18" xml:space="preserve">
+    <value>数量</value>
+  </data>
+  <data name="SA9D5371006FE45F8" xml:space="preserve">
+    <value>尚无保存历史记录。</value>
+  </data>
+  <data name="SA9F1E35C9FE5517A" xml:space="preserve">
+    <value>在背包右键菜单中添加物品搜索</value>
+  </data>
+  <data name="SAA3F5DEBF5EB6E68" xml:space="preserve">
+    <value>查看角色：</value>
+  </data>
+  <data name="SAB0171CA0494D441" xml:space="preserve">
+    <value>空闲</value>
+  </data>
+  <data name="SAB2882C86465B1DA" xml:space="preserve">
+    <value>总计</value>
+  </data>
+  <data name="SAB3AF211E9EEBBEC" xml:space="preserve">
+    <value>FC成员</value>
+  </data>
+  <data name="SAB6378F0885BFB60" xml:space="preserve">
+    <value>等级</value>
+  </data>
+  <data name="SABB200F25D1FB014" xml:space="preserve">
+    <value>背包摘要</value>
+  </data>
+  <data name="SABB2E54884775F3C" xml:space="preserve">
+    <value>详情：{0}</value>
+  </data>
+  <data name="SAC7A6A60D24F99F6" xml:space="preserve">
+    <value>  没有市场上架记录。</value>
+  </data>
+  <data name="SACA1325D67104EA6" xml:space="preserve">
+    <value>启用物品位置提示</value>
+  </data>
+  <data name="SAD617A0FDD57E3F4" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="SAD8B5B29358AFA5A" xml:space="preserve">
+    <value>雇员探险</value>
+  </data>
+  <data name="SADDD098B139F1CFF" xml:space="preserve">
+    <value>初始加载</value>
+  </data>
+  <data name="SADEDC646019442F1" xml:space="preserve">
+    <value>能工巧匠</value>
+  </data>
+  <data name="SAE5F833FA701EC8D" xml:space="preserve">
+    <value>[XA.DB TASK] 全部清空失败：{0}</value>
+  </data>
+  <data name="SAEB5A6A9785A3CC1" xml:space="preserve">
+    <value>已采集{0}，但出现警告：{1}。</value>
+  </data>
+  <data name="SAEF7DE28D52977F1" xml:space="preserve">
+    <value>服务器</value>
+  </data>
+  <data name="SAF888094231C6561" xml:space="preserve">
+    <value>按住 Ctrl+Shift 以启用删除 {0}。</value>
+  </data>
+  <data name="SB0B9FE24FFA96291" xml:space="preserve">
+    <value>手动</value>
+  </data>
+  <data name="SB0F730C3E78A1EB2" xml:space="preserve">
+    <value>以太之光</value>
+  </data>
+  <data name="SB12E2712E9E99A3B" xml:space="preserve">
+    <value>FC房屋位置</value>
+  </data>
+  <data name="SB1F76909EFB5D36B" xml:space="preserve">
+    <value>当前没有打开受追踪的游戏窗口。</value>
+  </data>
+  <data name="SB2800D263D727654" xml:space="preserve">
+    <value>  使用量按实际格位计算；已存储的套装部件会分别显示为单个物品。</value>
+  </data>
+  <data name="SB2BFEB1B9ADA2E3D" xml:space="preserve">
+    <value>删除失败：{0}</value>
+  </data>
+  <data name="SB318E37E09357EB7" xml:space="preserve">
+    <value>进行中的任务</value>
+  </data>
+  <data name="SB34D7B18C0DBEE86" xml:space="preserve">
+    <value>取消批量删除</value>
+  </data>
+  <data name="SB39E4A4790298D90" xml:space="preserve">
+    <value>[XA.DB TASK] 界面关闭触发器：{0} / {1}</value>
+  </data>
+  <data name="SB3C01D8CCBED5270" xml:space="preserve">
+    <value>无法读取任何一致的背包容器数据</value>
+  </data>
+  <data name="SB3F76A175A725BD3" xml:space="preserve">
+    <value>目录中有{0}个以太之光；采集状态未知。</value>
+  </data>
+  <data name="SB4777CCC172FB07E" xml:space="preserve">
+    <value>FC</value>
+  </data>
+  <data name="SB502B407719D0563" xml:space="preserve">
+    <value>水晶</value>
+  </data>
+  <data name="SB552B02D742811C9" xml:space="preserve">
+    <value>清空所有表并重新开始</value>
+  </data>
+  <data name="SB59019D8F40E7908" xml:space="preserve">
+    <value>远程物理DPS</value>
+  </data>
+  <data name="SB613C01692CF23F5" xml:space="preserve">
+    <value>友好部族</value>
+  </data>
+  <data name="SB764CDC0EAB71374" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="SB78B07226640BD2E" xml:space="preserve">
+    <value>请打开雇员的出售列表以扫描上架物品。</value>
+  </data>
+  <data name="SB80380DD3DDB3EC1" xml:space="preserve">
+    <value>全部清空失败：{0}</value>
+  </data>
+  <data name="SB867DAB544C4E5F7" xml:space="preserve">
+    <value>  已记录为空。</value>
+  </data>
+  <data name="SB8DE8E60AD9E726A" xml:space="preserve">
+    <value>间隔（分钟）</value>
+  </data>
+  <data name="SB9D80D581212AD1A" xml:space="preserve">
+    <value>打开XA Database窗口</value>
+  </data>
+  <data name="SBA45470FE0E22ABC" xml:space="preserve">
+    <value>关闭窗口{0}时，窗口监视器未能采集数据。</value>
+  </data>
+  <data name="SBA691BA042BCEDD9" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="SBAADDF70FB5D432B" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="SBAE22B4F08D82B59" xml:space="preserve">
+    <value>精确物品搜索：{0}</value>
+  </data>
+  <data name="SBB18B95A3B1F6A33" xml:space="preserve">
+    <value>搜索所有已保存角色的背包、雇员、陆行鸟鞍囊、收藏柜及投影台。</value>
+  </data>
+  <data name="SBB5153D6568D6F9E" xml:space="preserve">
+    <value>没有MSQ数据。请点击“刷新 + 保存”进行扫描。</value>
+  </data>
+  <data name="SBBE5A18AE4D74103" xml:space="preserve">
+    <value>已导入{0}个旧版角色，保留{1}个更可靠的现有快照，并移除旧版表。</value>
+  </data>
+  <data name="SBC8C83215FD632BB" xml:space="preserve">
+    <value>远程物理DPS</value>
+  </data>
+  <data name="SBD07E6A93FEEC1A8" xml:space="preserve">
+    <value>房屋</value>
+  </data>
+  <data name="SBDD254B65BAAC169" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="SBE302FBE8D2665C1" xml:space="preserve">
+    <value>{0} @ {1}
+CID：{2}</value>
+  </data>
+  <data name="SBEE96D7D9CC73E10" xml:space="preserve">
+    <value>FC成员</value>
+  </data>
+  <data name="SC0086F23DCDDCDDA" xml:space="preserve">
+    <value>部队工房</value>
+  </data>
+  <data name="SC00A0EC37FE95916" xml:space="preserve">
+    <value>兵装库</value>
+  </data>
+  <data name="SC03A80AD728B58F9" xml:space="preserve">
+    <value>雇员物品（{0} 种，共 {1} 个）</value>
+  </data>
+  <data name="SC0B21FB164DEEFC9" xml:space="preserve">
+    <value>防护职业</value>
+  </data>
+  <data name="SC107EB2D7191EEAC" xml:space="preserve">
+    <value>传送管理器尚未就绪</value>
+  </data>
+  <data name="SC208ED8EADE47B2E" xml:space="preserve">
+    <value>{0}
+尚未解锁该基础职业。</value>
+  </data>
+  <data name="SC25F85967D4C3D73" xml:space="preserve">
+    <value>{0}小时{1}分钟前</value>
+  </data>
+  <data name="SC2E11723919F5E0E" xml:space="preserve">
+    <value>等级{0}：{1:N0} / {2:N0} EXP
+采集时间：{3}</value>
+  </data>
+  <data name="SC4DC8A3877A429EB" xml:space="preserve">
+    <value>已装备</value>
+  </data>
+  <data name="SC52FF5EA803D5775" xml:space="preserve">
+    <value>清除选择</value>
+  </data>
+  <data name="SC65D265A9C88ECAC" xml:space="preserve">
+    <value>检查数据库状态</value>
+  </data>
+  <data name="SC6E26D849FA4605D" xml:space="preserve">
+    <value>{0}
+未找到灵魂水晶。尚未解锁该特职。</value>
+  </data>
+  <data name="SC73044BDFF3114B3" xml:space="preserve">
+    <value>尚无任务日志记录。</value>
+  </data>
+  <data name="SC73223506E8427EB" xml:space="preserve">
+    <value>  没有背包数据。请在传唤铃处召唤该雇员。</value>
+  </data>
+  <data name="SC7B8066B8698C156" xml:space="preserve">
+    <value>导入旧数据失败：{0}</value>
+  </data>
+  <data name="SC7D6D84ECF8CAA8E" xml:space="preserve">
+    <value>请至少选择一个可删除的角色。</value>
+  </data>
+  <data name="SC86898B4947C86AC" xml:space="preserve">
+    <value>已解除角色屏蔽。重新登录或点击“刷新 + 保存”以恢复追踪。</value>
+  </data>
+  <data name="SC89A0B1587027C5F" xml:space="preserve">
+    <value>探索</value>
+  </data>
+  <data name="SC8E0A64665C94C76" xml:space="preserve">
+    <value>共享房屋 - 第{0}区，{1}号</value>
+  </data>
+  <data name="SC9B3C38247F744E1" xml:space="preserve">
+    <value>总计</value>
+  </data>
+  <data name="SCA24FB4A2E279918" xml:space="preserve">
+    <value>{0}：x{1:N0}</value>
+  </data>
+  <data name="SCB1AB2421A96749A" xml:space="preserve">
+    <value>当前没有可删除的角色。</value>
+  </data>
+  <data name="SCC905D20E65F493B" xml:space="preserve">
+    <value>已持久保存</value>
+  </data>
+  <data name="SCE415759F2178383" xml:space="preserve">
+    <value>九宫幻卡</value>
+  </data>
+  <data name="SCE4683E7013A18CD" xml:space="preserve">
+    <value>通道</value>
+  </data>
+  <data name="SCEA4D2E010B8FD52" xml:space="preserve">
+    <value>清除选择</value>
+  </data>
+  <data name="SCEE6B4FDFF8FDABD" xml:space="preserve">
+    <value>客户端登出</value>
+  </data>
+  <data name="SCEFAADD2A645EFF3" xml:space="preserve">
+    <value>FC住宅</value>
+  </data>
+  <data name="SCF16C931E55C065E" xml:space="preserve">
+    <value>导出当前角色CSV</value>
+  </data>
+  <data name="SCF831580BA2855D7" xml:space="preserve">
+    <value>快照保存已加入队列：{0}</value>
+  </data>
+  <data name="SCFCF56BCF7B01E33" xml:space="preserve">
+    <value>另有{0}个角色。</value>
+  </data>
+  <data name="SD011043D0E341B67" xml:space="preserve">
+    <value>地区 / 服务器 / 世界</value>
+  </data>
+  <data name="SD0527E4B3D658351" xml:space="preserve">
+    <value>登出</value>
+  </data>
+  <data name="SD079EE92C1CB3559" xml:space="preserve">
+    <value>货币</value>
+  </data>
+  <data name="SD12264858FCA986B" xml:space="preserve">
+    <value>{0} 等级{1}</value>
+  </data>
+  <data name="SD1EC69E64B9609D0" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="SD2F0D818AF8ED861" xml:space="preserve">
+    <value>请在游戏中打开FC成员列表，然后点击“刷新 + 保存”。</value>
+  </data>
+  <data name="SD307EB2C321B2036" xml:space="preserve">
+    <value>已启用 — 背包右键菜单可在XA Database中搜索确切物品。</value>
+  </data>
+  <data name="SD320934FCE8B9E7E" xml:space="preserve">
+    <value>当前部队信用点 / 点数</value>
+  </data>
+  <data name="SD330614BD85EA7A2" xml:space="preserve">
+    <value>[XA.DB TASK] 已通过{2}保存{0} @ {1}的快照（{3}）。</value>
+  </data>
+  <data name="SD3A008EF1335692D" xml:space="preserve">
+    <value>地区</value>
+  </data>
+  <data name="SD426CE3B64412927" xml:space="preserve">
+    <value>{0}小时{1}分钟</value>
+  </data>
+  <data name="SD4B1EA5708DD5329" xml:space="preserve">
+    <value>概览</value>
+  </data>
+  <data name="SD55645A6E1EA8A64" xml:space="preserve">
+    <value>[XA.DB TASK] 保存失败：{0}</value>
+  </data>
+  <data name="SD8D42034D6422720" xml:space="preserve">
+    <value>已导出{0}的JSON</value>
+  </data>
+  <data name="SD9D4CE98764A7DBA" xml:space="preserve">
+    <value>未检测到进行中的任务。请点击“刷新 + 保存”进行扫描。</value>
+  </data>
+  <data name="SDAA770F1592059A7" xml:space="preserve">
+    <value>不可用 - 尚未定位物品提示钩子。</value>
+  </data>
+  <data name="SDB3532CBED9597AF" xml:space="preserve">
+    <value>自动保存</value>
+  </data>
+  <data name="SDB3BB14865C18617" xml:space="preserve">
+    <value>{0:N0}</value>
+  </data>
+  <data name="SDB9FBD6554DCB8D4" xml:space="preserve">
+    <value>FC储物柜</value>
+  </data>
+  <data name="SDBA11490683A59BB" xml:space="preserve">
+    <value>按住 Ctrl 并点击，删除选中的可见角色并屏蔽后续追踪。可在设置中解除屏蔽。</value>
+  </data>
+  <data name="SDC524BD73DB451F0" xml:space="preserve">
+    <value>当前或缓存的角色数据尚未就绪，因此已跳过快照保存。</value>
+  </data>
+  <data name="SDC547787116B1A2A" xml:space="preserve">
+    <value>仅显示结果</value>
+  </data>
+  <data name="SDC937B59892604F5" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="SDCD1D5223F73B3A9" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="SDCD82030EF28EC51" xml:space="preserve">
+    <value>选择角色……</value>
+  </data>
+  <data name="SDD2CCFB954BF5236" xml:space="preserve">
+    <value>显示所有雇员（背包 + 市场）</value>
+  </data>
+  <data name="SDD658E234182F543" xml:space="preserve">
+    <value>共享房屋</value>
+  </data>
+  <data name="SDDD1F007BB41D9A7" xml:space="preserve">
+    <value>所选角色已不存在。请先刷新角色列表，再执行删除。</value>
+  </data>
+  <data name="SDDD9818ABACFDE7A" xml:space="preserve">
+    <value>可用</value>
+  </data>
+  <data name="SDDF63F9862028E8F" xml:space="preserve">
+    <value>当前角色上下文中无法确认房屋标识信息</value>
+  </data>
+  <data name="SDE303D9350FD81D1" xml:space="preserve">
+    <value>[XA] 数据库已保存。</value>
+  </data>
+  <data name="SDEA3CB92C7E4A0C5" xml:space="preserve">
+    <value>兵装库 - 主手</value>
+  </data>
+  <data name="SDEB3B90A8780B039" xml:space="preserve">
+    <value>{0}的状态为{1}；已保留之前的值{2}。</value>
+  </data>
+  <data name="SDF27398427D31589" xml:space="preserve">
+    <value>背包 1</value>
+  </data>
+  <data name="SDF6D1C33CD03C59D" xml:space="preserve">
+    <value>导入旧表</value>
+  </data>
+  <data name="SE04C2DDD2A5361F4" xml:space="preserve">
+    <value>跨角色物品搜索（接收查询字符串，返回以 | 分隔的结果）</value>
+  </data>
+  <data name="SE2002A0014557FF5" xml:space="preserve">
+    <value>设为0可禁用。登录、退出及手动点击“刷新 + 保存”时始终会保存数据。</value>
+  </data>
+  <data name="SE35DC648BBCD2B96" xml:space="preserve">
+    <value>EXP未记录</value>
+  </data>
+  <data name="SE42E8D06685543A4" xml:space="preserve">
+    <value>Personal Estate|Apartment（以 | 分隔）</value>
+  </data>
+  <data name="SE437ADAA5C9E502E" xml:space="preserve">
+    <value>玩家已加载时为true</value>
+  </data>
+  <data name="SE4418F9CA9F6B472" xml:space="preserve">
+    <value>导入旧数据</value>
+  </data>
+  <data name="SE45EED6A3DFD03A0" xml:space="preserve">
+    <value>删除角色需要独立的事务。</value>
+  </data>
+  <data name="SE5B321D75386340D" xml:space="preserve">
+    <value>近战DPS</value>
+  </data>
+  <data name="SE61D3A1625505269" xml:space="preserve">
+    <value>删除的角色在重启和登录后仍会被屏蔽。解除屏蔽后，可在下次登录或点击“刷新 + 保存”时恢复追踪；已删除的数据不会恢复。</value>
+  </data>
+  <data name="SE685A07AD757F3C4" xml:space="preserve">
+    <value>已清空角色数据，追踪屏蔽仍然保留。使用“刷新 + 保存”重新开始。</value>
+  </data>
+  <data name="SE6AB252C08D28979" xml:space="preserve">
+    <value>传送列表所有者或就绪状态已更改</value>
+  </data>
+  <data name="SE6CC224ED3E58C4F" xml:space="preserve">
+    <value>没有个人房屋数据。请点击“刷新 + 保存”进行扫描。</value>
+  </data>
+  <data name="SE6E7D5ED3AAA1051" xml:space="preserve">
+    <value>{0} (HQ)</value>
+  </data>
+  <data name="SE7E0204D2A5B7E0F" xml:space="preserve">
+    <value>已拥有：{0:N0}</value>
+  </data>
+  <data name="SE80688389CF0B99B" xml:space="preserve">
+    <value>该角色可能尚未加入部队。</value>
+  </data>
+  <data name="SE82F4ACA307BB935" xml:space="preserve">
+    <value>当前角色</value>
+  </data>
+  <data name="SE8B89A4B72C1832E" xml:space="preserve">
+    <value>完成百分比</value>
+  </data>
+  <data name="SE938945C6BB292AC" xml:space="preserve">
+    <value>雇员金币总计：</value>
+  </data>
+  <data name="SE93901090AB95988" xml:space="preserve">
+    <value>收藏对比</value>
+  </data>
+  <data name="SEA7289B581086653" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="SEA8B9668F931444F" xml:space="preserve">
+    <value>任务日志所有者尚未加载</value>
+  </data>
+  <data name="SEC46D9C8A33336BE" xml:space="preserve">
+    <value>接收ulong contentId（0 = 当前在线角色）；返回包含known/capturedUtc的最新以太之光JSON</value>
+  </data>
+  <data name="SED6CFB97F27724B6" xml:space="preserve">
+    <value>保存时显示回显消息</value>
+  </data>
+  <data name="SEE55294545B15231" xml:space="preserve">
+    <value>详细信息：{0}</value>
+  </data>
+  <data name="SEF1E91348DADBE69" xml:space="preserve">
+    <value>MSQ进度对比</value>
+  </data>
+  <data name="SEFA8C4D583534C3D" xml:space="preserve">
+    <value>所选角色中有 {0} 个已隐藏，不会被删除。</value>
+  </data>
+  <data name="SF09E3D9BA4EFD3E8" xml:space="preserve">
+    <value>请返回所属世界并点击“刷新 + 保存”以采集FC信息。</value>
+  </data>
+  <data name="SF0A2142C1820F81D" xml:space="preserve">
+    <value>快照保存前，该角色的追踪已被屏蔽。</value>
+  </data>
+  <data name="SF0C2BAF16F0410E5" xml:space="preserve">
+    <value>窗口监视（关闭时自动保存）</value>
+  </data>
+  <data name="SF0D747B84631FC18" xml:space="preserve">
+    <value>架构 v{0} | 快照 v{1}</value>
+  </data>
+  <data name="SF0F47832EB42A20B" xml:space="preserve">
+    <value>  没有物品。</value>
+  </data>
+  <data name="SF1878A5BD2C9D20B" xml:space="preserve">
+    <value>个人房屋</value>
+  </data>
+  <data name="SF24884EE8565D312" xml:space="preserve">
+    <value>使用 /xadb 切换显示</value>
+  </data>
+  <data name="SF2D1DAB083102E34" xml:space="preserve">
+    <value>NPC</value>
+  </data>
+  <data name="SF2E8E71245A07260" xml:space="preserve">
+    <value>请在游戏中进入GC兵营，然后点击“刷新 + 保存”。</value>
+  </data>
+  <data name="SF34A19D89FD8CB67" xml:space="preserve">
+    <value>[{0}] {1} • {2} • {3}</value>
+  </data>
+  <data name="SF4501F9C69B92A4C" xml:space="preserve">
+    <value>按名称搜索物品（至少2个字符）……</value>
+  </data>
+  <data name="SF516BD9A92A2DE05" xml:space="preserve">
+    <value>没有可比较的已保存角色。请刷新未被屏蔽的角色，或在设置中解除屏蔽。</value>
+  </data>
+  <data name="SF5617F8C9B05F622" xml:space="preserve">
+    <value>{0}  （等级{1} — {2:N0}金币 — {3}件物品 — {4}项上架）{5}</value>
+  </data>
+  <data name="SF5B7D7E61AF50E53" xml:space="preserve">
+    <value>{0:P1}</value>
+  </data>
+  <data name="SF5C315AC19B52DE9" xml:space="preserve">
+    <value>兵装库 - 灵魂水晶</value>
+  </data>
+  <data name="SF61D94609DC79860" xml:space="preserve">
+    <value>已启用 — 显示{0}个，AutoRetainer排除{1}个。</value>
+  </data>
+  <data name="SF62AB4CE4380C1B9" xml:space="preserve">
+    <value>搜索姓名或服务器……</value>
+  </data>
+  <data name="SF6D138F3CF697C27" xml:space="preserve">
+    <value>已达到等级上限（{0}）。</value>
+  </data>
+  <data name="SF6D971AC4FC827FF" xml:space="preserve">
+    <value>已拥有：{0}</value>
+  </data>
+  <data name="SF70265942B7EE22A" xml:space="preserve">
+    <value>将此FC角色已保存的部队储物柜金币数重置为0。请访问FC储物柜以重新采集。</value>
+  </data>
+  <data name="SF810B66877419CE9" xml:space="preserve">
+    <value>最新</value>
+  </data>
+  <data name="SF9130E467E662842" xml:space="preserve">
+    <value>FC名称</value>
+  </data>
+  <data name="SF965BCF31BC65565" xml:space="preserve">
+    <value>市场上架（{0}项）</value>
+  </data>
+  <data name="SF97E9DA0E3B879F0" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="SFA7FE67124E94375" xml:space="preserve">
+    <value>数据库</value>
+  </data>
+  <data name="SFAA84857F907DE9E" xml:space="preserve">
+    <value>无法创建数据库备份，已拒绝全部清空。</value>
+  </data>
+  <data name="SFACEC2FA18C36E6B" xml:space="preserve">
+    <value>初始加载</value>
+  </data>
+  <data name="SFB320BF05EEC7E4E" xml:space="preserve">
+    <value>NPC#{0}</value>
+  </data>
+  <data name="SFB688F3BD39F2E80" xml:space="preserve">
+    <value>    {0}（已打开）</value>
+  </data>
+  <data name="SFB8E7A1A3CB7B25D" xml:space="preserve">
+    <value>物品</value>
+  </data>
+  <data name="SFBB2A6DF2066E08D" xml:space="preserve">
+    <value>由于无法创建数据库备份，已拒绝执行架构迁移。</value>
+  </data>
+  <data name="SFC35544112753F37" xml:space="preserve">
+    <value>启用窗口监视</value>
+  </data>
+  <data name="SFC601080C7F26A25" xml:space="preserve">
+    <value>显示所有列</value>
+  </data>
+  <data name="SFC7DF7A9A99E7B6D" xml:space="preserve">
+    <value>个人房间</value>
+  </data>
+  <data name="SFD6A7F1D82E0E1E6" xml:space="preserve">
+    <value>任务日志状态为{0}；已保留先前值（{1}）。</value>
+  </data>
+  <data name="SFE73C632DA735661" xml:space="preserve">
+    <value>探险币：</value>
+  </data>
+  <data name="SFEDEB3DD3D6CBEC3" xml:space="preserve">
+    <value>（背包变化会更新内存数据；启用后，关闭可见窗口可触发保存。）</value>
+  </data>
+  <data name="SFF8059DC6752AFDD" xml:space="preserve">
+    <value>操作</value>
+  </data>
+</root>

@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using FFXIVClientStructs.FFXIV.Client.UI.Info;
@@ -21,9 +22,9 @@ public static class FcMemberCollector
             var proxy = InfoProxyFreeCompanyMember.Instance();
             if (proxy == null || !FreeCompanyCollector.TryGetCurrentFcId(out var fcId)
                 || !FreeCompanyIdentityPolicy.CanReuse(fcId, proxy->FreeCompanyId))
-                return SectionResult<List<FcMemberEntry>>.Unavailable([], "FC member list belongs to an unknown or different free company");
+                return SectionResult<List<FcMemberEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S605C668DF84BCCAE")));
             if (proxy->GetEntryCount() == 0)
-                return SectionResult<List<FcMemberEntry>>.Unavailable([], "FC member list is not loaded");
+                return SectionResult<List<FcMemberEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S9498B8226C134D15")));
 
             var value = Collect(services, protectContentId);
             return value.Count == 0
@@ -33,7 +34,7 @@ public static class FcMemberCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] FC member collection failed.");
-            return SectionResult<List<FcMemberEntry>>.Failed([], ex.Message);
+            return SectionResult<List<FcMemberEntry>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

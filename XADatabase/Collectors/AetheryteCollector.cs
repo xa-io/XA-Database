@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using FFXIVClientStructs.FFXIV.Client.Game.UI;
@@ -17,19 +18,19 @@ public static class AetheryteCollector
         try
         {
             if (!CanCapture(services, expectedContentId))
-                return SectionResult<List<AetheryteEntry>>.Unavailable([], "teleport-list player context is not ready");
+                return SectionResult<List<AetheryteEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S987A1C5A0E17C80D")));
 
             var observedOwnerBefore = services.PlayerState.ContentId;
             var telepo = Telepo.Instance();
             if (telepo == null)
-                return SectionResult<List<AetheryteEntry>>.Unavailable([], "teleport manager is not ready");
+                return SectionResult<List<AetheryteEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("SC107EB2D7191EEAC")));
 
             // Exactly one refresh per capture, never an enumeration that refreshes on each index.
             if (telepo->UpdateAetheryteList() == null)
-                return SectionResult<List<AetheryteEntry>>.Unavailable([], "teleport-list refresh is not ready");
+                return SectionResult<List<AetheryteEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S62212484A010D609")));
 
             if (!CanCapture(services, expectedContentId))
-                return SectionResult<List<AetheryteEntry>>.Unavailable([], "teleport-list owner or readiness changed");
+                return SectionResult<List<AetheryteEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("SE6AB252C08D28979")));
 
             var first = telepo->TeleportList.First;
             var last = telepo->TeleportList.Last;
@@ -37,7 +38,7 @@ public static class AetheryteCollector
             var count = telepo->TeleportList.LongCount;
             if (count < 0 || count > AetheryteData.MaximumDestinations
                 || (count > 0 && (first == null || last == null || end == null || last > end)))
-                return SectionResult<List<AetheryteEntry>>.Failed([], "teleport-list bounds are invalid");
+                return SectionResult<List<AetheryteEntry>>.Failed([], UiMessage.Retain(UiMessage.Key("S2E8FBF12FC672358")));
 
             // Copy native structs before sheet lookup or any other host work.
             var copied = new TeleportInfo[(int)count];
@@ -50,7 +51,7 @@ public static class AetheryteCollector
                 && telepo->TeleportList.Last == last
                 && telepo->TeleportList.End == end;
             if (!observationStable)
-                return SectionResult<List<AetheryteEntry>>.Unavailable([], "teleport-list owner or readiness changed");
+                return SectionResult<List<AetheryteEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("SE6AB252C08D28979")));
 
             var rows = new List<AetheryteEntry>(copied.Length);
             var aetherytes = services.DataManager.GetExcelSheet<Aetheryte>();
@@ -83,7 +84,7 @@ public static class AetheryteCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Aetheryte collection failed.");
-            return SectionResult<List<AetheryteEntry>>.Failed([], ex.Message);
+            return SectionResult<List<AetheryteEntry>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

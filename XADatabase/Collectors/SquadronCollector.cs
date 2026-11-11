@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using Dalamud.Plugin.Services;
@@ -21,14 +22,14 @@ public static class SquadronCollector
         {
             var manager = GcArmyManager.Instance();
             if (manager == null || manager->GetMemberCount() == 0)
-                return SectionResult<SquadronInfo?>.Unavailable(null, "squadron data is not loaded");
+                return SectionResult<SquadronInfo?>.Unavailable(null, UiMessage.Retain(UiMessage.Key("S112B3DAF205126AC")));
 
             return SectionResult<SquadronInfo?>.Available(Collect(services));
         }
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Squadron collection failed.");
-            return SectionResult<SquadronInfo?>.Failed(null, ex.Message);
+            return SectionResult<SquadronInfo?>.Failed(null, UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

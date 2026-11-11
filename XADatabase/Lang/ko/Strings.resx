@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- XA Database UI text. Keep resource keys, numbered placeholders and protocol tokens stable. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="S0238F78295F749C2" xml:space="preserve">
+    <value>폴더를 열지 못했습니다: {0}</value>
+  </data>
+  <data name="S032AE6EFD99CE8CC" xml:space="preserve">
+    <value>애장품 보관함</value>
+  </data>
+  <data name="S03BD054B237A0FA2" xml:space="preserve">
+    <value>사용 가능한 IPC 호출</value>
+  </data>
+  <data name="S03C9B82737C0DF5D" xml:space="preserve">
+    <value>현재 데이터 새로고침 + 데이터베이스에 스냅샷 저장</value>
+  </data>
+  <data name="S04143C88F08C8755" xml:space="preserve">
+    <value>로그인한 상태에서 로딩 화면이 아닐 때 새로고침하여 이 캐릭터의 접근 정보를 수집하세요.</value>
+  </data>
+  <data name="S0447FE78FFB9F4B1" xml:space="preserve">
+    <value>확장팩</value>
+  </data>
+  <data name="S06A1AD637E7F4FBA" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="S07A4EA593AC57300" xml:space="preserve">
+    <value>집사 ({0})</value>
+  </data>
+  <data name="S07D88BC00368A01D" xml:space="preserve">
+    <value>로드 시 플러그인 열기</value>
+  </data>
+  <data name="S083BEEC45F76779E" xml:space="preserve">
+    <value>플러그인 버전(예: "{0}")</value>
+  </data>
+  <data name="S091F53012D432DF3" xml:space="preserve">
+    <value>저장 후보가 이미 저장된 스냅샷보다 오래되었거나 품질이 낮아 스냅샷 저장을 건너뛰었습니다.</value>
+  </data>
+  <data name="S0965D75E592D495F" xml:space="preserve">
+    <value>ulong contentId, uint aetheryteId(contentId 0 = 현재)를 받아 해당 ID가 최신 확인 목록에 있으면 true 반환</value>
+  </data>
+  <data name="S096B73624B092BDC" xml:space="preserve">
+    <value>저장 중</value>
+  </data>
+  <data name="S09B7BF035BBDCCC6" xml:space="preserve">
+    <value>개인 주택</value>
+  </data>
+  <data name="S0A00CA8D368C83D2" xml:space="preserve">
+    <value>소지품 변경 중 현재 호출한 집사의 데이터를 수집하지 못했습니다.</value>
+  </data>
+  <data name="S0A5DCFE0C0A63629" xml:space="preserve">
+    <value>아이템 위치 찾기</value>
+  </data>
+  <data name="S0A879412C6448035" xml:space="preserve">
+    <value>툴팁 캐릭터 수 제한</value>
+  </data>
+  <data name="S0ACC30AEC7D696BD" xml:space="preserve">
+    <value>진행 중인 퀘스트({0}개)</value>
+  </data>
+  <data name="S0B38EAC7037C64FE" xml:space="preserve">
+    <value>비어 있음 확인됨</value>
+  </data>
+  <data name="S0C0EF40217B87CF5" xml:space="preserve">
+    <value>집사 크리스탈</value>
+  </data>
+  <data name="S0C7823E8C759AF7D" xml:space="preserve">
+    <value>보관함</value>
+  </data>
+  <data name="S0CE1CBF9464231D9" xml:space="preserve">
+    <value>트랜잭션이 진행 중이므로 데이터베이스 상태 검사를 건너뛰었습니다.</value>
+  </data>
+  <data name="S0CE2743388FBD34E" xml:space="preserve">
+    <value>마지막 저장 결과를 설명하는 구조화된 JSON 데이터</value>
+  </data>
+  <data name="S0D1A96DC3ED9A35C" xml:space="preserve">
+    <value>FC 금고의 길</value>
+  </data>
+  <data name="S0D21BD52022CA7F7" xml:space="preserve">
+    <value>접속 중</value>
+  </data>
+  <data name="S0D575EB6C04BD07B" xml:space="preserve">
+    <value>속도</value>
+  </data>
+  <data name="S0D83E35074B3D840" xml:space="preserve">
+    <value>  기록되지 않았습니다. 게임에서 이 보관함을 연 뒤 저장하세요.</value>
+  </data>
+  <data name="S0DF9565AAC93AF7A" xml:space="preserve">
+    <value>탈것</value>
+  </data>
+  <data name="S0E66373F45DCF3DD" xml:space="preserve">
+    <value>레이블</value>
+  </data>
+  <data name="S0EF264FA9E6F08BB" xml:space="preserve">
+    <value> [집사 수행 완료]</value>
+  </data>
+  <data name="S1044A4C056D0D685" xml:space="preserve">
+    <value>부대원</value>
+  </data>
+  <data name="S10B089FB5D57BE1E" xml:space="preserve">
+    <value>미수집 항목 표시</value>
+  </data>
+  <data name="S10E656210459117A" xml:space="preserve">
+    <value>모험가 소대 데이터가 없습니다.</value>
+  </data>
+  <data name="S112B3DAF205126AC" xml:space="preserve">
+    <value>모험가 소대 데이터가 로드되지 않음</value>
+  </data>
+  <data name="S11A6767D5674C7E4" xml:space="preserve">
+    <value>완료</value>
+  </data>
+  <data name="S1257AC04471DB97B" xml:space="preserve">
+    <value>상한</value>
+  </data>
+  <data name="S12EED28D13D514EF" xml:space="preserve">
+    <value>목록 내 에테라이트 {0}/{1}개 수집; 주택을 포함한 확인된 목적지 {2}개.</value>
+  </data>
+  <data name="S135F5F742AD0DE08" xml:space="preserve">
+    <value>ID, 목적지 또는 지역으로 필터</value>
+  </data>
+  <data name="S13D41EA5C48B57AC" xml:space="preserve">
+    <value>캐릭터 추적이 차단되어 스냅샷 저장을 대기열에 추가하지 않았습니다.</value>
+  </data>
+  <data name="S1405A63E8A78B85C" xml:space="preserve">
+    <value>캐릭터</value>
+  </data>
+  <data name="S143B270A32602D41" xml:space="preserve">
+    <value>완료</value>
+  </data>
+  <data name="S1445831ADEAE3599" xml:space="preserve">
+    <value>임무 목록을 닫을 때 수집하지 못했습니다. 이전 수주권 수를 유지했습니다.</value>
+  </data>
+  <data name="S14574D3F46BA2C9A" xml:space="preserve">
+    <value>데이터베이스를 저장 중입니다. 완료 후 다시 시도하세요.</value>
+  </data>
+  <data name="S14F6248D714CA9C7" xml:space="preserve">
+    <value>개당 가격</value>
+  </data>
+  <data name="S1503916A2AB2B0FD" xml:space="preserve">
+    <value>약칭</value>
+  </data>
+  <data name="S1533D367E933E4C2" xml:space="preserve">
+    <value>수집됨</value>
+  </data>
+  <data name="S15B61974B2707A7B" xml:space="preserve">
+    <value>위치</value>
+  </data>
+  <data name="S15FC384ACE23D4D9" xml:space="preserve">
+    <value>기본적으로 꺼져 있습니다. XA Database는 현재 플러그인 세션 동안에만 최근 저장 결과 50개를 메모리에 보관합니다.</value>
+  </data>
+  <data name="S16DCAA923F16B449" xml:space="preserve">
+    <value>반환값</value>
+  </data>
+  <data name="S1709305C9FA966D1" xml:space="preserve">
+    <value>레벨</value>
+  </data>
+  <data name="S1746B763AC4CF9AE" xml:space="preserve">
+    <value>집사 소지품</value>
+  </data>
+  <data name="S17A9D4874CD22875" xml:space="preserve">
+    <value>FC 부대원(접속 중 {0}명 / 전체 {1}명)</value>
+  </data>
+  <data name="S17ECC6C15565FAF4" xml:space="preserve">
+    <value>소지품 3</value>
+  </data>
+  <data name="S180888143EFE0354" xml:space="preserve">
+    <value>저장 대기 중</value>
+  </data>
+  <data name="S183888021889E822" xml:space="preserve">
+    <value>항속</value>
+  </data>
+  <data name="S1946586C33C10399" xml:space="preserve">
+    <value>여러 캐릭터 삭제</value>
+  </data>
+  <data name="S197C6DC814E75B70" xml:space="preserve">
+    <value>기존 스냅샷을 변경 없이 유지했습니다.</value>
+  </data>
+  <data name="S19CC8D6CD6407CBC" xml:space="preserve">
+    <value>소지품 관리자가 준비되지 않음</value>
+  </data>
+  <data name="S1A1C75E2DECC063E" xml:space="preserve">
+    <value>FC 데이터는 홈 월드에서만 사용할 수 있습니다.</value>
+  </data>
+  <data name="S1B0337AFAE9C42F4" xml:space="preserve">
+    <value>기본 소지품 가방 4개의 사용량을 모두 수집하지 못했습니다.</value>
+  </data>
+  <data name="S1B18EBBC3F490C84" xml:space="preserve">
+    <value>전투</value>
+  </data>
+  <data name="S1B367B9AE12589A0" xml:space="preserve">
+    <value>장비함 - 팔찌</value>
+  </data>
+  <data name="S1B4E5599FCA6BAD6" xml:space="preserve">
+    <value>캐릭터 세션이 변경되었거나 추적이 차단되어 대기 중인 스냅샷을 폐기했습니다.</value>
+  </data>
+  <data name="S1C41C2A178AA300D" xml:space="preserve">
+    <value>길</value>
+  </data>
+  <data name="S1C460C24A8D12A85" xml:space="preserve">
+    <value>[XA.DB TASK] {0}을(를) 통한 스냅샷 저장 대기열 추가: {1}</value>
+  </data>
+  <data name="S1C4C09864D40CE96" xml:space="preserve">
+    <value>{0}
+이 캐릭터의 가방, 장비함의 소울 크리스탈 칸 또는 장비에서 {1} 소울 크리스탈을 찾지 못했습니다.</value>
+  </data>
+  <data name="S1CA35476452FA3E7" xml:space="preserve">
+    <value>로그인하지 않았습니다 — 위에서 캐릭터를 선택하여 데이터를 확인하세요.</value>
+  </data>
+  <data name="S1CFD321B2044FF88" xml:space="preserve">
+    <value>[XA.DB TASK] 가져오기 전 백업에 실패하여 이전 형식 데이터 가져오기를 거부했습니다.</value>
+  </data>
+  <data name="S1D661D937F8F3E63" xml:space="preserve">
+    <value>모든 캐릭터 CSV 내보내기</value>
+  </data>
+  <data name="S1DC73B9111CCDC2F" xml:space="preserve">
+    <value>계급 {0}</value>
+  </data>
+  <data name="S1E199471B45D7087" xml:space="preserve">
+    <value>기본 소지품: 사용 {0}칸, 빈 칸 {1}개, 총 {2}칸. 저장된 스냅샷입니다.</value>
+  </data>
+  <data name="S1F1B978E67A807DE" xml:space="preserve">
+    <value>탐사 항해</value>
+  </data>
+  <data name="S209974C6B8500116" xml:space="preserve">
+    <value>아직 클래스·잡 데이터를 수집하지 않았습니다. 새로고침을 누르세요.</value>
+  </data>
+  <data name="S21DC5B0E7959DE56" xml:space="preserve">
+    <value>항상 불러옴({0}): {1}</value>
+  </data>
+  <data name="S2238EE2471F1F695" xml:space="preserve">
+    <value>FC 식별 정보가 확인된 저장된 캐릭터가 필요합니다.</value>
+  </data>
+  <data name="S22BE006BC3C8BD90" xml:space="preserve">
+    <value>작업 로그 지우기</value>
+  </data>
+  <data name="S2324AD42E677AE15" xml:space="preserve">
+    <value>집사 {0}</value>
+  </data>
+  <data name="S233259128DB1F0C0" xml:space="preserve">
+    <value>퀘스트</value>
+  </data>
+  <data name="S234E89CCC59A9EEF" xml:space="preserve">
+    <value>창 감시</value>
+  </data>
+  <data name="S236E146971493EEB" xml:space="preserve">
+    <value>애드온 감지: {0} / {1}</value>
+  </data>
+  <data name="S23965A5DDD25912D" xml:space="preserve">
+    <value>  소지품({0}종류, 총 {1}개)</value>
+  </data>
+  <data name="S23C1CB78A3B43747" xml:space="preserve">
+    <value>콘텐츠 ID</value>
+  </data>
+  <data name="S23E2B385F87CB62C" xml:space="preserve">
+    <value>번역 리소스가 불완전하여 이 언어를 사용할 수 없습니다.</value>
+  </data>
+  <data name="S23FB9F94432922B6" xml:space="preserve">
+    <value>로드된 임무 목록에서 수주권 수를 읽지 못함</value>
+  </data>
+  <data name="S24FF89F3339695A5" xml:space="preserve">
+    <value>저장된 모든 캐릭터 스냅샷과 이전 형식 레코드를 통합한 구조화된 JSON 목록</value>
+  </data>
+  <data name="S25A954C7EFFB5B84" xml:space="preserve">
+    <value>장비함 - 장신구</value>
+  </data>
+  <data name="S264A44A9F4606627" xml:space="preserve">
+    <value>임무 목록 창이 로드되지 않음</value>
+  </data>
+  <data name="S26667B9A51BE83FC" xml:space="preserve">
+    <value>[XA.DB TASK] XA Database의 모든 테이블을 비웠습니다.</value>
+  </data>
+  <data name="S2676BF381EE13782" xml:space="preserve">
+    <value>아파트 문자열만 반환</value>
+  </data>
+  <data name="S26FA09C5108A37FF" xml:space="preserve">
+    <value>작업 로그 복사</value>
+  </data>
+  <data name="S27BBA7ADED27CBD4" xml:space="preserve">
+    <value>저장하기 전에 현재 캐릭터(실시간)로 전환하세요.</value>
+  </data>
+  <data name="S280E3D53BE822605" xml:space="preserve">
+    <value>숙련도</value>
+  </data>
+  <data name="S28F67D29F2E71463" xml:space="preserve">
+    <value>장비함 - 몸통</value>
+  </data>
+  <data name="S292C06F0045A45D0" xml:space="preserve">
+    <value>분류</value>
+  </data>
+  <data name="S292F1C2B0A0BC634" xml:space="preserve">
+    <value>장비함 - 다리</value>
+  </data>
+  <data name="S293D404A500F5F9A" xml:space="preserve">
+    <value>목적지</value>
+  </data>
+  <data name="S29FF9B45C696DA94" xml:space="preserve">
+    <value>열린 게임 창({0}):</value>
+  </data>
+  <data name="S2A4DA715AE8664CC" xml:space="preserve">
+    <value>데이터를 저장할 때마다 채팅에 "[XA] 데이터베이스가 저장되었습니다."를 표시합니다.</value>
+  </data>
+  <data name="S2ACA7648EC1E46C1" xml:space="preserve">
+    <value>소지품(항상 불러옴)</value>
+  </data>
+  <data name="S2B8F7592D572F3B1" xml:space="preserve">
+    <value>모험가 소대</value>
+  </data>
+  <data name="S2BA69E0B0AC87D99" xml:space="preserve">
+    <value>경고({0}):</value>
+  </data>
+  <data name="S2BD7A28650E52CD8" xml:space="preserve">
+    <value>현재 캐릭터 상태에서 자유부대 식별 정보가 확인되지 않음</value>
+  </data>
+  <data name="S2CD16D2BC96F4097" xml:space="preserve">
+    <value>{0}을(를) 삭제하고 아래에서 차단을 해제할 때까지 추적을 차단합니다.</value>
+  </data>
+  <data name="S2D5A77C1DFF5F639" xml:space="preserve">
+    <value>저장 기록</value>
+  </data>
+  <data name="S2D9C014A222DB12A" xml:space="preserve">
+    <value>MAX</value>
+  </data>
+  <data name="S2DEB1D151652B7C4" xml:space="preserve">
+    <value>FC / 하우징</value>
+  </data>
+  <data name="S2E5FFE2CA6851003" xml:space="preserve">
+    <value>아이템 ID</value>
+  </data>
+  <data name="S2E758749DACA0A50" xml:space="preserve">
+    <value>{0} - 레벨 {1}</value>
+  </data>
+  <data name="S2E8FBF12FC672358" xml:space="preserve">
+    <value>텔레포 목록의 범위가 잘못됨</value>
+  </data>
+  <data name="S2ED9321D0C105731" xml:space="preserve">
+    <value>집사 길</value>
+  </data>
+  <data name="S2F17A0F8D518E491" xml:space="preserve">
+    <value>잡</value>
+  </data>
+  <data name="S304A3AC2354ED715" xml:space="preserve">
+    <value>차단 해제 실패: {0}</value>
+  </data>
+  <data name="S309955E00850B8AF" xml:space="preserve">
+    <value>공통</value>
+  </data>
+  <data name="S30F815D2D6D15DB9" xml:space="preserve">
+    <value>이전 캐릭터: {0} | xa_characters: {1}</value>
+  </data>
+  <data name="S31E2BD9B8155F0BB" xml:space="preserve">
+    <value>이 캐릭터에 대해 조건에 맞는 소지품 섹션이 없습니다.</value>
+  </data>
+  <data name="S3229D16CA643CB86" xml:space="preserve">
+    <value>미확인</value>
+  </data>
+  <data name="S32470734FF20AB91" xml:space="preserve">
+    <value>캐시된 소지품이 다른 캐릭터의 것이므로 스냅샷 저장을 건너뛰었습니다.</value>
+  </data>
+  <data name="S33071635FE9E72F7" xml:space="preserve">
+    <value>최신 결과: {0} • {1} • {2}</value>
+  </data>
+  <data name="S3461785631C7B0C7" xml:space="preserve">
+    <value>수집 중 임무 목록 소유자가 변경됨</value>
+  </data>
+  <data name="S346FF810352DD2CB" xml:space="preserve">
+    <value>(DB 스냅샷)</value>
+  </data>
+  <data name="S34C59B4CADD6ADD7" xml:space="preserve">
+    <value>자유부대</value>
+  </data>
+  <data name="S3506578D2291738A" xml:space="preserve">
+    <value>캐릭터를 선택한 다음 Ctrl을 누른 채 삭제를 클릭하세요. 삭제된 캐릭터는 더 이상 추적하지 않습니다.</value>
+  </data>
+  <data name="S356FF930B82A167B" xml:space="preserve">
+    <value>장비함 - 귀걸이</value>
+  </data>
+  <data name="S358FD9EED262500E" xml:space="preserve">
+    <value>잠수함</value>
+  </data>
+  <data name="S3610231FDCABED6D" xml:space="preserve">
+    <value>귀환함</value>
+  </data>
+  <data name="S3664895579F0A7E6" xml:space="preserve">
+    <value>내보내기</value>
+  </data>
+  <data name="S36B6CA1886195C93" xml:space="preserve">
+    <value>추적</value>
+  </data>
+  <data name="S375FFF2A00EE036D" xml:space="preserve">
+    <value>현재 캐릭터 스냅샷의 구조화된 JSON 요약</value>
+  </data>
+  <data name="S376F5847F2D588D5" xml:space="preserve">
+    <value>Ctrl+Shift를 누르고 있으면 삭제할 수 있습니다.</value>
+  </data>
+  <data name="S37A314894DBC05AA" xml:space="preserve">
+    <value>이전 테이블 가져오기</value>
+  </data>
+  <data name="S37E79233BBF51010" xml:space="preserve">
+    <value>JSON의 contentId(0=현재), itemIds 및 선택적 sources/isHq를 받아 armoire와 glamourDresser 섹션을 별도로 반환</value>
+  </data>
+  <data name="S37E9D404C73CC84F" xml:space="preserve">
+    <value>전체 목적지 목록을 사용할 수 없습니다. 이전에 확인한 목적지는 계속 표시됩니다.</value>
+  </data>
+  <data name="S3843971DCFDEE508" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="S38A186BB32684C56" xml:space="preserve">
+    <value>{0} 갱신됨</value>
+  </data>
+  <data name="S38C294AF3A56473B" xml:space="preserve">
+    <value>현재 캐릭터(실시간)</value>
+  </data>
+  <data name="S3908E53269831440" xml:space="preserve">
+    <value>FC 길</value>
+  </data>
+  <data name="S390F25134BA04A8E" xml:space="preserve">
+    <value>도시</value>
+  </data>
+  <data name="S396DFC1BDC5A725F" xml:space="preserve">
+    <value>{0}  (미기록)</value>
+  </data>
+  <data name="S3973FEE211193180" xml:space="preserve">
+    <value>집사 페이지 {0}</value>
+  </data>
+  <data name="S39A23112317B3E7E" xml:space="preserve">
+    <value>사용 가능 — 게임 내 아이템 도움말에 XA 소유 현황을 표시할 수 있습니다.</value>
+  </data>
+  <data name="S39B3F230AB71BEF4" xml:space="preserve">
+    <value>차단 목록을 읽지 못했습니다: {0}</value>
+  </data>
+  <data name="S3A16CAFE081E6899" xml:space="preserve">
+    <value>XA Database 기본 창 제목에 현재 버전 번호를 추가합니다.</value>
+  </data>
+  <data name="S3A1F6A1F95EC7BB9" xml:space="preserve">
+    <value>로그아웃 후 IPC 저장</value>
+  </data>
+  <data name="S3A30B2D3A311DF69" xml:space="preserve">
+    <value>장비함</value>
+  </data>
+  <data name="S3A62725216BF064A" xml:space="preserve">
+    <value>집사 급료</value>
+  </data>
+  <data name="S3AC1A9EC4FA7A9FA" xml:space="preserve">
+    <value>화폐</value>
+  </data>
+  <data name="S3ACDD8B3420DB663" xml:space="preserve">
+    <value>    {0} (불러옴)</value>
+  </data>
+  <data name="S3B1FE138209B296C" xml:space="preserve">
+    <value>기본 소지품</value>
+  </data>
+  <data name="S3B3743EC6C83E553" xml:space="preserve">
+    <value>소지품 2</value>
+  </data>
+  <data name="S3B8A17895496EECD" xml:space="preserve">
+    <value>검색 결과 {0}개</value>
+  </data>
+  <data name="S3B8D3AEEFFD977D0" xml:space="preserve">
+    <value>해제됨</value>
+  </data>
+  <data name="S3BD72F47EFD04A92" xml:space="preserve">
+    <value>가져오기 전 데이터베이스 백업에 실패하여 이전 데이터 가져오기를 거부했습니다.</value>
+  </data>
+  <data name="S3BD7B0C830B9C17A" xml:space="preserve">
+    <value>FC 금고의 길을 초기화하지 못했습니다. 변경 사항은 적용되지 않았습니다. 로그를 확인한 뒤 다시 시도하세요.</value>
+  </data>
+  <data name="S3E285014A42B0382" xml:space="preserve">
+    <value>이 캐릭터의 마지막으로 저장된 퀘스트를 표시합니다.</value>
+  </data>
+  <data name="S3E54DB194EC53E8F" xml:space="preserve">
+    <value>JSON 스냅샷 내보내기</value>
+  </data>
+  <data name="S3F91391122918036" xml:space="preserve">
+    <value>집사</value>
+  </data>
+  <data name="S3FC028FFBB163293" xml:space="preserve">
+    <value>아파트</value>
+  </data>
+  <data name="S405A683A7FD2F2C1" xml:space="preserve">
+    <value>집사: {0}</value>
+  </data>
+  <data name="S40C9E59C5E152B0A" xml:space="preserve">
+    <value>오래됨</value>
+  </data>
+  <data name="S40DE32B4B252D6EC" xml:space="preserve">
+    <value>스냅샷 상태: {0}</value>
+  </data>
+  <data name="S4135FDA45CA8361C" xml:space="preserve">
+    <value>현재 캐릭터가 준비되지 않았거나 지역 이동 중임</value>
+  </data>
+  <data name="S41498B44BAAD02FF" xml:space="preserve">
+    <value>집사 초인종에서 각 집사를 불러 소지품을 스캔하세요.</value>
+  </data>
+  <data name="S4169F30DF13B9BC3" xml:space="preserve">
+    <value>스냅샷 저장을 건너뛰었습니다.</value>
+  </data>
+  <data name="S418A747504BD0569" xml:space="preserve">
+    <value>'이전 테이블 가져오기'로 xa_characters를 다시 구성하고 이전 테이블 구조를 제거하거나, '모든 테이블 지우고 새로 시작'을 누르세요. 각 작업은 3초간 길게 눌러야 합니다.</value>
+  </data>
+  <data name="S422D450805E4CCBB" xml:space="preserve">
+    <value>아이템 키 정확히 일치(쉼표 또는 줄바꿈으로 구분한 itemId:isHq 키를 받아 Character@World 형식의 줄 반환)</value>
+  </data>
+  <data name="S434D23BB463022E3" xml:space="preserve">
+    <value>개방한 에테라이트</value>
+  </data>
+  <data name="S435A25C28C64A044" xml:space="preserve">
+    <value>지하공방의 비공정·잠수함 데이터가 로드되지 않음</value>
+  </data>
+  <data name="S43B7C75D56F02A88" xml:space="preserve">
+    <value>임무 목록</value>
+  </data>
+  <data name="S43E22D414D10FF31" xml:space="preserve">
+    <value>자동 저장 타이머</value>
+  </data>
+  <data name="S445D87360CB85067" xml:space="preserve">
+    <value>새로고침 + 저장</value>
+  </data>
+  <data name="S447D874CC591CFF2" xml:space="preserve">
+    <value>MSQ 진행도</value>
+  </data>
+  <data name="S448BF3E5DF1F6CF5" xml:space="preserve">
+    <value>현재 {0} 방문 중 — {1}에서 저장한 FC 데이터를 표시합니다.</value>
+  </data>
+  <data name="S44BC32C787166B66" xml:space="preserve">
+    <value>아직 화폐 데이터를 수집하지 않았습니다. 새로고침을 누르세요.</value>
+  </data>
+  <data name="S45940AC335FC57E7" xml:space="preserve">
+    <value>현재 캐릭터 이름</value>
+  </data>
+  <data name="S4664827F8E890192" xml:space="preserve">
+    <value>진행 상황</value>
+  </data>
+  <data name="S4703FD70DFD54415" xml:space="preserve">
+    <value>ETA</value>
+  </data>
+  <data name="S47113583760F1AD1" xml:space="preserve">
+    <value>공방 창이 열려 있는 동안 항해 데이터를 수집하지 못했습니다.</value>
+  </data>
+  <data name="S47A1FF3DF354DFEC" xml:space="preserve">
+    <value>  장터 출품({0}건) — 총 가치: {1:N0}길</value>
+  </data>
+  <data name="S48562ECDA3E4EFD0" xml:space="preserve">
+    <value>현재 자유부대 약칭</value>
+  </data>
+  <data name="S4871794EF5B3AFB7" xml:space="preserve">
+    <value>자동화 플러그인용 현재 캐릭터 범위의 JSON 아이템 검색</value>
+  </data>
+  <data name="S48E9FC2874B297FF" xml:space="preserve">
+    <value>개인 주택</value>
+  </data>
+  <data name="S49B82D6448C20053" xml:space="preserve">
+    <value>이전 테이블에는 자유부대 데이터가 없습니다.</value>
+  </data>
+  <data name="S49C266BAAAA70981" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="S49E96D7CDF58069C" xml:space="preserve">
+    <value>수량</value>
+  </data>
+  <data name="S4A00629C1DFC0C81" xml:space="preserve">
+    <value>FC 부대원 데이터가 없습니다.</value>
+  </data>
+  <data name="S4A01B8185EA4577F" xml:space="preserve">
+    <value>추적 대상 게임 창</value>
+  </data>
+  <data name="S4A165D637D80B8B6" xml:space="preserve">
+    <value>현재 캐릭터 삭제</value>
+  </data>
+  <data name="S4A46E0B800579CFE" xml:space="preserve">
+    <value>IPC 저장</value>
+  </data>
+  <data name="S4A9B23D374CE9E81" xml:space="preserve">
+    <value>다른 플러그인은 이 IPC 채널을 호출하여 XA Database와 연동할 수 있습니다.</value>
+  </data>
+  <data name="S4AF86BA8F580244E" xml:space="preserve">
+    <value>비공정</value>
+  </data>
+  <data name="S4B242C61777D1764" xml:space="preserve">
+    <value>장비함 - 머리</value>
+  </data>
+  <data name="S4B68AB3847FEDA7D" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="S4B9176AD7E36C8B6" xml:space="preserve">
+    <value>퀘스트 관리자가 준비되지 않음</value>
+  </data>
+  <data name="S4BAD2B4E3A4E9DAC" xml:space="preserve">
+    <value>내보내기 오류: {0}</value>
+  </data>
+  <data name="S4C8A829502398E99" xml:space="preserve">
+    <value>메모리의 현재 데이터 새로고침(DB에 쓰지 않음)</value>
+  </data>
+  <data name="S4D4BEB05CB06CB8A" xml:space="preserve">
+    <value>집사</value>
+  </data>
+  <data name="S4DA2492FA9719447" xml:space="preserve">
+    <value>현재 캐릭터의 길</value>
+  </data>
+  <data name="S4DABE7A9FB24BE68" xml:space="preserve">
+    <value>미수집</value>
+  </data>
+  <data name="S4ECF199A726B8C02" xml:space="preserve">
+    <value>{0}
+소지품 전체 수집으로 소울 크리스탈 보유 여부가 확인되지 않았습니다. 이 캐릭터로 로그인한 상태에서 새로고침하세요.</value>
+  </data>
+  <data name="S5009238DBA6B31D6" xml:space="preserve">
+    <value>출품</value>
+  </data>
+  <data name="S507AB8B48C587489" xml:space="preserve">
+    <value>보관함 쿼리는 창을 열거나 저장하지 않고 기록된 내용만 읽습니다. 응답이 너무 커지지 않도록 itemIds로 필터링하세요. 각 armoire/glamourDresser 섹션에는 requested 및 recorded 플래그가 있습니다. 빈 items 목록은 두 플래그와 success가 모두 true일 때만 해당 아이템이 없음을 의미합니다. 현재 세션에서 수집한 내용은 저장 전에도 조회할 수 있으며, 다른 캐릭터는 저장된 내용을 사용합니다.</value>
+  </data>
+  <data name="S51810D062D449400" xml:space="preserve">
+    <value>데이터베이스 무결성 검사 결과: {0}</value>
+  </data>
+  <data name="S51CC35F461DF8E5D" xml:space="preserve">
+    <value>제작자</value>
+  </data>
+  <data name="S5238D9BD03D543E6" xml:space="preserve">
+    <value>장터</value>
+  </data>
+  <data name="S526E0087CC3F254D" xml:space="preserve">
+    <value>설명</value>
+  </data>
+  <data name="S530273ED78BF860C" xml:space="preserve">
+    <value>번역이 아직 제공되지 않습니다</value>
+  </data>
+  <data name="S531C7B28ABF27600" xml:space="preserve">
+    <value>개방됨</value>
+  </data>
+  <data name="S53AADE77CD69A77B" xml:space="preserve">
+    <value>열</value>
+  </data>
+  <data name="S53AD6F999B1F062F" xml:space="preserve">
+    <value>저장 실패</value>
+  </data>
+  <data name="S54E8726E32A86885" xml:space="preserve">
+    <value>{0}을(를) 삭제하고 추적을 차단했습니다. 재개하려면 설정에서 차단을 해제하세요.</value>
+  </data>
+  <data name="S5524E59B92D9ADCD" xml:space="preserve">
+    <value>XA Database 표시 언어를 선택하세요. 게임 데이터와 캐릭터 이름은 원래 이름을 유지합니다.</value>
+  </data>
+  <data name="S55988E28A4E8720A" xml:space="preserve">
+    <value>모두 접기</value>
+  </data>
+  <data name="S5755F23F674BD5DA" xml:space="preserve">
+    <value>FC 부대장</value>
+  </data>
+  <data name="S5891F2684B4BF803" xml:space="preserve">
+    <value>지원되는 소지품 우클릭 메뉴에 XA 아이템 검색을 추가하여 해당 아이템을 XA Database에서 정확히 검색합니다.</value>
+  </data>
+  <data name="S58E7D7F6E1662598" xml:space="preserve">
+    <value>장비함 - 보조 무기</value>
+  </data>
+  <data name="S58EB9032E3BB83F0" xml:space="preserve">
+    <value>왼쪽</value>
+  </data>
+  <data name="S5A33F8409E586D79" xml:space="preserve">
+    <value>지원되는 창을 닫을 때 저장합니다. 소지품 변경 사항은 항상 메모리에 반영되며, 이 설정은 창을 닫을 때 디스크에 저장할지 제어합니다.</value>
+  </data>
+  <data name="S5B4C12FBF94BF1C1" xml:space="preserve">
+    <value>FC ID</value>
+  </data>
+  <data name="S5B74691D55D47B39" xml:space="preserve">
+    <value>이 스냅샷에는 현재 레벨의 EXP 정보가 없습니다. 해당 캐릭터로 로그인한 상태에서 새로고침하고 저장하세요.</value>
+  </data>
+  <data name="S5C2018499FDF1500" xml:space="preserve">
+    <value>{0}을(를) 삭제하고 차단했습니다.</value>
+  </data>
+  <data name="S5D28A90F4498A814" xml:space="preserve">
+    <value>실패</value>
+  </data>
+  <data name="S5D8CF52C1C4EC7CA" xml:space="preserve">
+    <value>사용 예제(C#)</value>
+  </data>
+  <data name="S5DED1555FAF8F9E5" xml:space="preserve">
+    <value>quick_check가 반환한 행이 없습니다.</value>
+  </data>
+  <data name="S5E43BDA04CBE18C9" xml:space="preserve">
+    <value>채팅 알림</value>
+  </data>
+  <data name="S5E5F27DEE7512C5E" xml:space="preserve">
+    <value>[XA.DB TASK] 게임 창 열림: {0} / {1}</value>
+  </data>
+  <data name="S5EB0FC10F3E55510" xml:space="preserve">
+    <value>초코보 가방 1</value>
+  </data>
+  <data name="S5F4A69C07975E1AA" xml:space="preserve">
+    <value>{0:F1}%</value>
+  </data>
+  <data name="S5FDA232AA9376960" xml:space="preserve">
+    <value>추가 초코보 가방 1</value>
+  </data>
+  <data name="S605C668DF84BCCAE" xml:space="preserve">
+    <value>FC 부대원 목록이 알 수 없거나 다른 자유부대에 속합니다</value>
+  </data>
+  <data name="S62212484A010D609" xml:space="preserve">
+    <value>텔레포 목록 갱신이 준비되지 않음</value>
+  </data>
+  <data name="S62DA74D0E1AC5A15" xml:space="preserve">
+    <value>검사 실패</value>
+  </data>
+  <data name="S63309DFF733861CB" xml:space="preserve">
+    <value>기본적으로 꺼져 있습니다. XA Database는 현재 플러그인 세션 동안에만 최근 작업 로그 50줄을 메모리에 보관합니다.</value>
+  </data>
+  <data name="S643B875F91589E9B" xml:space="preserve">
+    <value>현재 세션의 저장 이력 활성화</value>
+  </data>
+  <data name="S648120E50128CE4B" xml:space="preserve">
+    <value>저장된 FC 식별 정보가 변경되었거나 불완전합니다. 대시보드를 새로고침한 후 다시 시도하세요.</value>
+  </data>
+  <data name="S6483AFB893DF7A10" xml:space="preserve">
+    <value>모든 채널은 "XA.Database." 접두사를 사용합니다.</value>
+  </data>
+  <data name="S64DC43DBD268266C" xml:space="preserve">
+    <value>아파트 건물</value>
+  </data>
+  <data name="S64F9F54E398A68A7" xml:space="preserve">
+    <value>수집품 데이터가 없습니다. 새로고침 + 저장을 눌러 스캔하세요.</value>
+  </data>
+  <data name="S652BCC3A47842889" xml:space="preserve">
+    <value>아이템</value>
+  </data>
+  <data name="S65A44DF709DACDDA" xml:space="preserve">
+    <value>{0}  ({1}/{2} — {3:F0}%)</value>
+  </data>
+  <data name="S65FBA0E4E7988077" xml:space="preserve">
+    <value>수동 저장</value>
+  </data>
+  <data name="S66165E484B3957E6" xml:space="preserve">
+    <value>자동 저장이 활성화되어 있습니다.</value>
+  </data>
+  <data name="S668BE2B6F9F431AC" xml:space="preserve">
+    <value>이 게임/Dalamud 빌드에서는 사용할 수 없습니다. 검색 탭의 마우스 오버 요약은 계속 사용할 수 있습니다.</value>
+  </data>
+  <data name="S671F419BF85C14C4" xml:space="preserve">
+    <value>IPC 계약 v{0} — 구조화된 JSON 데이터에는 자체 버전 필드가 포함됩니다.</value>
+  </data>
+  <data name="S672772570FB3B9BD" xml:space="preserve">
+    <value>저장 이력 지우기</value>
+  </data>
+  <data name="S67B696468610B879" xml:space="preserve">
+    <value>대시보드</value>
+  </data>
+  <data name="S67BCB5484E24045A" xml:space="preserve">
+    <value>보너스</value>
+  </data>
+  <data name="S682FF08C1DD91C29" xml:space="preserve">
+    <value>추가 초코보 가방 2</value>
+  </data>
+  <data name="S686CE436123F0622" xml:space="preserve">
+    <value>{0}분 간격</value>
+  </data>
+  <data name="S68A4FB04C92888AA" xml:space="preserve">
+    <value>저장 이력 복사</value>
+  </data>
+  <data name="S68B3F4BFF6DE90AE" xml:space="preserve">
+    <value>폴더 열기</value>
+  </data>
+  <data name="S68FA606EF31A34A9" xml:space="preserve">
+    <value>{0}
+이 캐릭터의 소지품 또는 장비에서 소울 크리스탈을 확인했습니다.</value>
+  </data>
+  <data name="S6B632DECB6D981B6" xml:space="preserve">
+    <value>CID</value>
+  </data>
+  <data name="S6BE1E8701C26E2E1" xml:space="preserve">
+    <value>비활성 — XA Database의 모든 캐릭터를 표시합니다.</value>
+  </data>
+  <data name="S6CAC174B20EED633" xml:space="preserve">
+    <value>사용 가능한 클래스와 잡의 EXP 진행도를 표시합니다.</value>
+  </data>
+  <data name="S6D4037A75F32C071" xml:space="preserve">
+    <value>에테라이트 조회는 마지막 관측 결과를 읽으며 새로고침이나 텔레포를 수행하지 않습니다. False는 알 수 없음, 미수집, 숨김 또는 현재 소유자 없음도 의미합니다. JSON의 known/capturedUtc를 확인하여 데이터 이용 불가와 알려진 목록에 목적지가 없는 경우를 구분하세요. 저장된 접근 정보는 오래되었을 수 있습니다. 공유 주택 에테라이트 ID는 같은 ID를 가진 모든 목적지와 일치합니다.</value>
+  </data>
+  <data name="S6E0CA8814D4969C9" xml:space="preserve">
+    <value>이 캐릭터의 자유부대 데이터가 없습니다.</value>
+  </data>
+  <data name="S6E2BE98D70C994BC" xml:space="preserve">
+    <value>집사 장터 출품</value>
+  </data>
+  <data name="S6E7E3FC8E8CA98FE" xml:space="preserve">
+    <value>{0} @ {1}의 스냅샷 저장됨</value>
+  </data>
+  <data name="S6EDC6879BEB0F393" xml:space="preserve">
+    <value>AutoRetainer 제외 설정 적용</value>
+  </data>
+  <data name="S6EFCB202E938457F" xml:space="preserve">
+    <value>선택한 저장된 캐릭터 또는 FC가 변경되었습니다. 대시보드를 새로고침한 후 다시 시도하세요.</value>
+  </data>
+  <data name="S6FEE88179FD7274A" xml:space="preserve">
+    <value>로그아웃 시 캐릭터가 이미 언로드되어 마지막 수집 캐시를 저장했습니다. 스냅샷의 최신성은 갱신하지 않았습니다.</value>
+  </data>
+  <data name="S702A2F55C4A6B92A" xml:space="preserve">
+    <value>사용 / 전체</value>
+  </data>
+  <data name="S70627669605E0A26" xml:space="preserve">
+    <value>아이템 검색</value>
+  </data>
+  <data name="S70D5B5EA9CA0A258" xml:space="preserve">
+    <value>수집</value>
+  </data>
+  <data name="S712DA63171E0C9DE" xml:space="preserve">
+    <value>차단 해제</value>
+  </data>
+  <data name="S7143F82330DF04E4" xml:space="preserve">
+    <value>FC 점수</value>
+  </data>
+  <data name="S71AE0714161A9498" xml:space="preserve">
+    <value>임무 목록 창 관리자가 준비되지 않음</value>
+  </data>
+  <data name="S71B1C74C486A5DCF" xml:space="preserve">
+    <value>초코보 가방</value>
+  </data>
+  <data name="S71EEEA390FA8E110" xml:space="preserve">
+    <value>소지품</value>
+  </data>
+  <data name="S72FA4473E6BE82AC" xml:space="preserve">
+    <value>추가 초코보 가방</value>
+  </data>
+  <data name="S739E9786026D87D7" xml:space="preserve">
+    <value>캐릭터 추적 차단 목록</value>
+  </data>
+  <data name="S74A883A037BC227F" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="S74E5736F593F1F7C" xml:space="preserve">
+    <value>화폐 컨테이너가 로드되지 않음</value>
+  </data>
+  <data name="S75081B593D15CF6E" xml:space="preserve">
+    <value>비활성화됨</value>
+  </data>
+  <data name="S758F487FE8E9FCC5" xml:space="preserve">
+    <value>소지품</value>
+  </data>
+  <data name="S76757A198361CD6F" xml:space="preserve">
+    <value>마지막 검사: {0} UTC</value>
+  </data>
+  <data name="S76988DD53306012C" xml:space="preserve">
+    <value>현재 임무</value>
+  </data>
+  <data name="S76F5AD6722C4FC79" xml:space="preserve">
+    <value>하우징</value>
+  </data>
+  <data name="S77C25F89EDB3A236" xml:space="preserve">
+    <value>이 캐릭터의 추적이 차단되어 있습니다. 재개하려면 설정의 차단 목록에서 해제하세요.</value>
+  </data>
+  <data name="S785FF7072D776EF4" xml:space="preserve">
+    <value>집사 데이터가 없습니다.</value>
+  </data>
+  <data name="S78AE647DC5544D22" xml:space="preserve">
+    <value>월드</value>
+  </data>
+  <data name="S78B72E20746EB54D" xml:space="preserve">
+    <value>XA DB 작업 로그</value>
+  </data>
+  <data name="S78DFD091DE30566A" xml:space="preserve">
+    <value>길드의뢰 수주권</value>
+  </data>
+  <data name="S7936FC49B928F73E" xml:space="preserve">
+    <value>(개요)</value>
+  </data>
+  <data name="S7949B58313E57F0C" xml:space="preserve">
+    <value>일치하는 모든 결과</value>
+  </data>
+  <data name="S795415C55BAF7FF2" xml:space="preserve">
+    <value>XA Database v{0} — IPC 채널 {1}개 등록됨</value>
+  </data>
+  <data name="S79689782061DEC13" xml:space="preserve">
+    <value>슬롯</value>
+  </data>
+  <data name="S797CEA614A74E8AE" xml:space="preserve">
+    <value>x{0:N0}</value>
+  </data>
+  <data name="S7A33CB497CA4B0CD" xml:space="preserve">
+    <value>가져올 이전 형식의 캐릭터 레코드가 없습니다.</value>
+  </data>
+  <data name="S7A9ED8ABF1F3B65C" xml:space="preserve">
+    <value>자동 저장</value>
+  </data>
+  <data name="S7AFBCC671BB57FC7" xml:space="preserve">
+    <value>신체 {0}  정신 {1}  전술 {2}</value>
+  </data>
+  <data name="S7C6DD5071A2AB51B" xml:space="preserve">
+    <value>원거리 마법 DPS</value>
+  </data>
+  <data name="S7DDB44D8A533A753" xml:space="preserve">
+    <value>방금</value>
+  </data>
+  <data name="S7E172801E508DA80" xml:space="preserve">
+    <value>xa.db의 절대 경로</value>
+  </data>
+  <data name="S7E2026FB03F67459" xml:space="preserve">
+    <value>이전 버전의 데이터베이스를 사용하고 있습니다.</value>
+  </data>
+  <data name="S7E78D0A004E26AC9" xml:space="preserve">
+    <value>플러그인을 로드하거나 캐릭터로 로그인할 때 XA Database를 엽니다.</value>
+  </data>
+  <data name="S7E7E49EADBB41ADC" xml:space="preserve">
+    <value>삭제 ({0})</value>
+  </data>
+  <data name="S7ECDBFEE6D1CE285" xml:space="preserve">
+    <value>검색 결과가 없습니다.</value>
+  </data>
+  <data name="S7F149C0A3434A1BC" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S7F1E323B6272C620" xml:space="preserve">
+    <value>정상</value>
+  </data>
+  <data name="S7F36639E6C55C0E4" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S803B341E8F8F1C12" xml:space="preserve">
+    <value>I:{0} O:{1} D:{2} B:{3}</value>
+  </data>
+  <data name="S80642E10D85E4D7C" xml:space="preserve">
+    <value>현재 자유부대 이름</value>
+  </data>
+  <data name="S806A92F7904E36C4" xml:space="preserve">
+    <value>데이터베이스 읽기/쓰기 상태 검사를 통과했습니다.</value>
+  </data>
+  <data name="S80D2E18C7DA9F0BE" xml:space="preserve">
+    <value>쿼리</value>
+  </data>
+  <data name="S80E8BFB2C2E94921" xml:space="preserve">
+    <value>{0}분 전</value>
+  </data>
+  <data name="S820A3236DFFB92C2" xml:space="preserve">
+    <value>창 제목에 버전 표시</value>
+  </data>
+  <data name="S826EE60777A292CF" xml:space="preserve">
+    <value>XA Database v{0}</value>
+  </data>
+  <data name="S836571F23070C0C3" xml:space="preserve">
+    <value>자유부대</value>
+  </data>
+  <data name="S83663FDFBBED7D6A" xml:space="preserve">
+    <value>저장된 FC 데이터의 식별 정보가 서로 충돌합니다. 초기화를 취소했습니다.</value>
+  </data>
+  <data name="S83C59C259ABE3D4D" xml:space="preserve">
+    <value>Ctrl+Shift를 누른 채 클릭하면 {0} @ {1}을(를) 삭제하고 추적을 차단합니다.
+CID: {2}
+추적을 재개하려면 설정에서 차단을 해제하세요.</value>
+  </data>
+  <data name="S83F0E02D70F1FEF0" xml:space="preserve">
+    <value>집사 데이터를 불러오려면 집사 초인종을 열었다가 닫으세요.</value>
+  </data>
+  <data name="S84B52E6E0DC000ED" xml:space="preserve">
+    <value>[XA.DB TASK] 이전 형식의 캐릭터 {0}개를 가져오고 더 안전한 기존 스냅샷 {1}개를 유지한 후 이전 테이블을 삭제했습니다.</value>
+  </data>
+  <data name="S852DB814C30CACC0" xml:space="preserve">
+    <value>캐릭터 {0}개를 삭제하고 추적을 차단했습니다. 재개하려면 설정에서 차단을 해제하세요.</value>
+  </data>
+  <data name="S852ED02F998DD412" xml:space="preserve">
+    <value>이 캐릭터의 추적이 차단되어 있습니다. 재개하려면 설정의 차단 목록에서 해제하세요.</value>
+  </data>
+  <data name="S853F339DF46F0A58" xml:space="preserve">
+    <value>데이터베이스 백업을 만들 수 없어 캐릭터 삭제를 거부했습니다.</value>
+  </data>
+  <data name="S855A3FA6112332ED" xml:space="preserve">
+    <value>저장된 캐릭터 {0}개의 FC 금고 길을 0으로 초기화했습니다. 다시 수집하려면 FC 금고를 여세요.</value>
+  </data>
+  <data name="S85E27073CA94E136" xml:space="preserve">
+    <value>uint aetheryteId를 받아 UI에서 선택한 캐릭터와 관계없이 현재 활성 소유자의 최신 확인 목록을 검사</value>
+  </data>
+  <data name="S85EC36BE2B0206C2" xml:space="preserve">
+    <value>MSQ 진행도({0}/{1})</value>
+  </data>
+  <data name="S86DB9BC63F5AFA74" xml:space="preserve">
+    <value>비공정 또는 잠수함 데이터가 없습니다.</value>
+  </data>
+  <data name="S883361D5D682A157" xml:space="preserve">
+    <value>오른쪽</value>
+  </data>
+  <data name="S88FACAB79F71E893" xml:space="preserve">
+    <value>비공정 / 잠수함</value>
+  </data>
+  <data name="S8945C2A3FCA746A8" xml:space="preserve">
+    <value>채집가</value>
+  </data>
+  <data name="S8A3C304DD1C2381A" xml:space="preserve">
+    <value>다른 캐릭터:</value>
+  </data>
+  <data name="S8AF956F9FD6030F7" xml:space="preserve">
+    <value>데이터베이스 상태 검사 실패: {0}</value>
+  </data>
+  <data name="S8B37596097474CAB" xml:space="preserve">
+    <value>모든 캐릭터의 아이템 검색...</value>
+  </data>
+  <data name="S8C390FC9B9A05E4D" xml:space="preserve">
+    <value>총사령부</value>
+  </data>
+  <data name="S8C957B615C000EC7" xml:space="preserve">
+    <value>마지막 확인: {0} UTC. 주택 접근 권한은 변경될 수 있습니다.</value>
+  </data>
+  <data name="S8CA602145D13993B" xml:space="preserve">
+    <value>보관 위치:</value>
+  </data>
+  <data name="S8CD8E0AEC1823106" xml:space="preserve">
+    <value>현재 세션의 작업 로그 활성화</value>
+  </data>
+  <data name="S8D12B702F0536B92" xml:space="preserve">
+    <value>스냅샷 저장 실패: {0}</value>
+  </data>
+  <data name="S8DACF2E422965C3D" xml:space="preserve">
+    <value>현재 {0} 방문 중(홈 월드: {1}).</value>
+  </data>
+  <data name="S8E37953D23DACA5F" xml:space="preserve">
+    <value>값</value>
+  </data>
+  <data name="S8E6A6CCA7AAE1D1E" xml:space="preserve">
+    <value>단계</value>
+  </data>
+  <data name="S8E720885AEEB6B2D" xml:space="preserve">
+    <value>DB 스냅샷: {0}</value>
+  </data>
+  <data name="S8E80C529A5DB2577" xml:space="preserve">
+    <value>이전 FC Name|Tag|Points|Rank 형식의 호환 데이터</value>
+  </data>
+  <data name="S8F49852F940E97B4" xml:space="preserve">
+    <value>표시되는 모든 저장된 캐릭터와 현재 활성 소유자의 최신 에테라이트 JSON 반환</value>
+  </data>
+  <data name="S8F5DE833433F41F2" xml:space="preserve">
+    <value>오케스트리온</value>
+  </data>
+  <data name="S8F7B9CFDBEE1E0A3" xml:space="preserve">
+    <value>아이템 검색</value>
+  </data>
+  <data name="S8F8D97D96A8ED13B" xml:space="preserve">
+    <value>캐릭터 {0}개의 통합 CSV를 내보냈습니다</value>
+  </data>
+  <data name="S9118F978E38C3A8A" xml:space="preserve">
+    <value>원거리 마법 DPS</value>
+  </data>
+  <data name="S916D58222506FD4C" xml:space="preserve">
+    <value>투영의 옷장</value>
+  </data>
+  <data name="S91DA9626894C82DD" xml:space="preserve">
+    <value>저장됨</value>
+  </data>
+  <data name="S920E413C7D411B61" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="S92340695899BD2D8" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="S93601368FCC03824" xml:space="preserve">
+    <value>저장된 캐릭터를 보고 있으므로 스냅샷 저장을 건너뛰었습니다.</value>
+  </data>
+  <data name="S9364D6EDC9C8CDB1" xml:space="preserve">
+    <value>차단된 캐릭터가 없습니다.</value>
+  </data>
+  <data name="S9450D833FA7707C7" xml:space="preserve">
+    <value>일반 설정</value>
+  </data>
+  <data name="S9489390AF58BFDD4" xml:space="preserve">
+    <value>운</value>
+  </data>
+  <data name="S9498B8226C134D15" xml:space="preserve">
+    <value>FC 부대원 목록을 불러오지 않았습니다</value>
+  </data>
+  <data name="S9509D8DE0EED2389" xml:space="preserve">
+    <value>집사 관리자가 준비되지 않음</value>
+  </data>
+  <data name="S955BF878F88C8B2F" xml:space="preserve">
+    <value>수동 새로고침</value>
+  </data>
+  <data name="S96276AF7B2E4B197" xml:space="preserve">
+    <value>사용 불가 - AutoRetainer IPC가 준비될 때까지 모든 캐릭터를 표시합니다.</value>
+  </data>
+  <data name="S96C413A437B0EF16" xml:space="preserve">
+    <value>캐릭터 통합 대시보드</value>
+  </data>
+  <data name="S96E38E17EB18192D" xml:space="preserve">
+    <value>검색하려면 2자 이상 입력하세요.</value>
+  </data>
+  <data name="S9713A19874F0AEDA" xml:space="preserve">
+    <value>FC 약칭</value>
+  </data>
+  <data name="S971BC2700A186A8C" xml:space="preserve">
+    <value>경고: {0}</value>
+  </data>
+  <data name="S97217056314E4E3D" xml:space="preserve">
+    <value>모든 집사의 길 합계</value>
+  </data>
+  <data name="S97948DFAFA91968A" xml:space="preserve">
+    <value>꼬마 친구</value>
+  </data>
+  <data name="S97E55078F6B87EFC" xml:space="preserve">
+    <value>소지품 4</value>
+  </data>
+  <data name="S97F1848D17CB68CE" xml:space="preserve">
+    <value>{0}의 CSV를 내보냈습니다</value>
+  </data>
+  <data name="S9834A14AB9BCAA0F" xml:space="preserve">
+    <value>부분</value>
+  </data>
+  <data name="S987A1C5A0E17C80D" xml:space="preserve">
+    <value>텔레포 목록의 플레이어 정보가 준비되지 않음</value>
+  </data>
+  <data name="S98F7D5C0A10E1ED4" xml:space="preserve">
+    <value>정확한 검색 해제</value>
+  </data>
+  <data name="S997922DD3C5AA112" xml:space="preserve">
+    <value>캐릭터 추적이 차단되어 스냅샷 저장을 건너뛰었습니다.</value>
+  </data>
+  <data name="S99AF6606FF9D6CD5" xml:space="preserve">
+    <value>메뉴</value>
+  </data>
+  <data name="S99C577EE1073B92F" xml:space="preserve">
+    <value>XA Database 창 열기(별칭)</value>
+  </data>
+  <data name="S9A1392EA28AA061D" xml:space="preserve">
+    <value>초코보 가방 2</value>
+  </data>
+  <data name="S9A1AE78E1DAE970C" xml:space="preserve">
+    <value>플레이어 클래스·잡 데이터가 로드되지 않음</value>
+  </data>
+  <data name="S9A6E12C4DEC2A93D" xml:space="preserve">
+    <value>채집가</value>
+  </data>
+  <data name="S9BB0DFCBD9579255" xml:space="preserve">
+    <value>{0} 열림</value>
+  </data>
+  <data name="S9D58D099BBDD310C" xml:space="preserve">
+    <value>x{0}</value>
+  </data>
+  <data name="S9D6322C1F4D9D3F3" xml:space="preserve">
+    <value>로그인</value>
+  </data>
+  <data name="S9D76144A3E2642B6" xml:space="preserve">
+    <value>(접속 중 / 전체)</value>
+  </data>
+  <data name="S9E6B716D97B704E2" xml:space="preserve">
+    <value>AutoRetainer에 없거나 제외된 캐릭터를 통합 보기, 합계, 검색, IPC 및 모든 캐릭터 내보내기에서 숨깁니다. 저장된 XA 데이터는 삭제되지 않습니다.</value>
+  </data>
+  <data name="S9E86248CF2351E38" xml:space="preserve">
+    <value>진행 단계</value>
+  </data>
+  <data name="S9EC602358BBD02A3" xml:space="preserve">
+    <value>아직 데이터베이스 상태 검사 기록이 없습니다.</value>
+  </data>
+  <data name="S9F51D4A665936F28" xml:space="preserve">
+    <value>장비함 - 목걸이</value>
+  </data>
+  <data name="S9F5B023A413A7D07" xml:space="preserve">
+    <value>모두 펼치기</value>
+  </data>
+  <data name="S9F9FEADE761D22F3" xml:space="preserve">
+    <value>수집품</value>
+  </data>
+  <data name="SA0F7892F5D452CA2" xml:space="preserve">
+    <value>마지막 확인</value>
+  </data>
+  <data name="SA1794783AAB72D20" xml:space="preserve">
+    <value>미접속</value>
+  </data>
+  <data name="SA1868771C2BB703D" xml:space="preserve">
+    <value>[XA.DB TASK] 이전 형식 데이터 가져오기 실패: {0}</value>
+  </data>
+  <data name="SA2121F16853860BC" xml:space="preserve">
+    <value>로그인한 캐릭터가 이 요청의 소유자가 아니므로 스냅샷 저장을 대기열에 추가하지 않았습니다.</value>
+  </data>
+  <data name="SA28C0B434AC17106" xml:space="preserve">
+    <value>{0} @ {1} 선택
+CID: {2}</value>
+  </data>
+  <data name="SA2BB34780AF80CF9" xml:space="preserve">
+    <value>부대장</value>
+  </data>
+  <data name="SA2F0DB545036B94D" xml:space="preserve">
+    <value>XASlave</value>
+  </data>
+  <data name="SA3E5F172F82C2317" xml:space="preserve">
+    <value>도움말 요약에 표시할 캐릭터 수를 설정합니다. `xa.db`의 최신 스냅샷부터 표시합니다.</value>
+  </data>
+  <data name="SA3F34A20146A0680" xml:space="preserve">
+    <value>소지품 사용량</value>
+  </data>
+  <data name="SA4130D7D2C3A137F" xml:space="preserve">
+    <value>계급</value>
+  </data>
+  <data name="SA424E33D90931D1E" xml:space="preserve">
+    <value>미개방</value>
+  </data>
+  <data name="SA491A33C72CD4D18" xml:space="preserve">
+    <value>회복 역할</value>
+  </data>
+  <data name="SA4D50FB854036548" xml:space="preserve">
+    <value>부분</value>
+  </data>
+  <data name="SA4FE65264EF7DBB3" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="SA574AACE826263DE" xml:space="preserve">
+    <value>MSQ 진행 단계</value>
+  </data>
+  <data name="SA5B0296939B206E1" xml:space="preserve">
+    <value>게임 내 아이템 툴팁에 XA에 기록된 아이템 합계와 캐릭터별 최근 보관 위치를 표시하며, 검색 탭에서 마우스를 올려도 같은 요약을 보여줍니다.</value>
+  </data>
+  <data name="SA5F35A892DF946EC" xml:space="preserve">
+    <value>플레이어 수집품 관리자들이 준비되지 않음</value>
+  </data>
+  <data name="SA61A3CABF1C81876" xml:space="preserve">
+    <value>장비함 - 발</value>
+  </data>
+  <data name="SA6694466BC38DF28" xml:space="preserve">
+    <value>저장된 FC 식별 정보가 없습니다.</value>
+  </data>
+  <data name="SA688D83AE8586526" xml:space="preserve">
+    <value>HQ</value>
+  </data>
+  <data name="SA8494C12F2243903" xml:space="preserve">
+    <value>기능 저하</value>
+  </data>
+  <data name="SA862C65B8647E545" xml:space="preserve">
+    <value>로그아웃 시 캐시된 데이터에 신뢰할 수 있는 게임 내 갱신 시각이 없어 스냅샷 저장을 건너뛰었습니다.</value>
+  </data>
+  <data name="SA8A06E4A5695553C" xml:space="preserve">
+    <value>지역</value>
+  </data>
+  <data name="SA8AAFEAEFEBEBFEB" xml:space="preserve">
+    <value>캐릭터 추적이 차단되었습니다. 다시 저장하려면 추적 차단 목록에서 해제하세요.</value>
+  </data>
+  <data name="SA8E05CD7F798AF14" xml:space="preserve">
+    <value>게임에서 FC 지하공방에 들어간 뒤 새로고침 + 저장을 누르세요.</value>
+  </data>
+  <data name="SA959E6F6ECA81D04" xml:space="preserve">
+    <value>장비함 - 손</value>
+  </data>
+  <data name="SA988B37F49A349A0" xml:space="preserve">
+    <value>장비함 - 반지</value>
+  </data>
+  <data name="SA9BE9C3E9AB66E18" xml:space="preserve">
+    <value>수량</value>
+  </data>
+  <data name="SA9D5371006FE45F8" xml:space="preserve">
+    <value>아직 저장 기록이 없습니다.</value>
+  </data>
+  <data name="SA9F1E35C9FE5517A" xml:space="preserve">
+    <value>소지품 우클릭 메뉴에 아이템 검색 추가</value>
+  </data>
+  <data name="SAA3F5DEBF5EB6E68" xml:space="preserve">
+    <value>조회할 캐릭터:</value>
+  </data>
+  <data name="SAB0171CA0494D441" xml:space="preserve">
+    <value>대기 중</value>
+  </data>
+  <data name="SAB2882C86465B1DA" xml:space="preserve">
+    <value>합계</value>
+  </data>
+  <data name="SAB3AF211E9EEBBEC" xml:space="preserve">
+    <value>FC 부대원</value>
+  </data>
+  <data name="SAB6378F0885BFB60" xml:space="preserve">
+    <value>레벨</value>
+  </data>
+  <data name="SABB200F25D1FB014" xml:space="preserve">
+    <value>소지품 요약</value>
+  </data>
+  <data name="SABB2E54884775F3C" xml:space="preserve">
+    <value>세부 정보: {0}</value>
+  </data>
+  <data name="SAC7A6A60D24F99F6" xml:space="preserve">
+    <value>  장터 출품 내역이 없습니다.</value>
+  </data>
+  <data name="SACA1325D67104EA6" xml:space="preserve">
+    <value>아이템 보관 위치 도움말 활성화</value>
+  </data>
+  <data name="SAD617A0FDD57E3F4" xml:space="preserve">
+    <value>잡</value>
+  </data>
+  <data name="SAD8B5B29358AFA5A" xml:space="preserve">
+    <value>집사 수행</value>
+  </data>
+  <data name="SADDD098B139F1CFF" xml:space="preserve">
+    <value>초기 로드</value>
+  </data>
+  <data name="SADEDC646019442F1" xml:space="preserve">
+    <value>제작자</value>
+  </data>
+  <data name="SAE5F833FA701EC8D" xml:space="preserve">
+    <value>[XA.DB TASK] 전체 삭제 실패: {0}</value>
+  </data>
+  <data name="SAEB5A6A9785A3CC1" xml:space="preserve">
+    <value>{0} 수집 중 경고 발생: {1}.</value>
+  </data>
+  <data name="SAEF7DE28D52977F1" xml:space="preserve">
+    <value>서버</value>
+  </data>
+  <data name="SAF888094231C6561" xml:space="preserve">
+    <value>Ctrl+Shift를 누르고 있으면 {0}을(를) 삭제할 수 있습니다.</value>
+  </data>
+  <data name="SB0B9FE24FFA96291" xml:space="preserve">
+    <value>수동</value>
+  </data>
+  <data name="SB0F730C3E78A1EB2" xml:space="preserve">
+    <value>에테라이트</value>
+  </data>
+  <data name="SB12E2712E9E99A3B" xml:space="preserve">
+    <value>FC 주택 위치</value>
+  </data>
+  <data name="SB1F76909EFB5D36B" xml:space="preserve">
+    <value>현재 추적 대상 게임 창이 열려 있지 않습니다.</value>
+  </data>
+  <data name="SB2800D263D727654" xml:space="preserve">
+    <value>  사용량은 실제 칸 수로 계산합니다. 보관된 의상 부위는 개별 아이템으로 표시됩니다.</value>
+  </data>
+  <data name="SB2BFEB1B9ADA2E3D" xml:space="preserve">
+    <value>삭제 실패: {0}</value>
+  </data>
+  <data name="SB318E37E09357EB7" xml:space="preserve">
+    <value>진행 중인 퀘스트</value>
+  </data>
+  <data name="SB34D7B18C0DBEE86" xml:space="preserve">
+    <value>여러 캐릭터 삭제 취소</value>
+  </data>
+  <data name="SB39E4A4790298D90" xml:space="preserve">
+    <value>[XA.DB TASK] 애드온 닫기 감지: {0} / {1}</value>
+  </data>
+  <data name="SB3C01D8CCBED5270" xml:space="preserve">
+    <value>일관된 소지품 컨테이너를 읽을 수 없음</value>
+  </data>
+  <data name="SB3F76A175A725BD3" xml:space="preserve">
+    <value>목록 내 에테라이트 {0}개; 수집 상태를 알 수 없습니다.</value>
+  </data>
+  <data name="SB4777CCC172FB07E" xml:space="preserve">
+    <value>FC</value>
+  </data>
+  <data name="SB502B407719D0563" xml:space="preserve">
+    <value>크리스탈</value>
+  </data>
+  <data name="SB552B02D742811C9" xml:space="preserve">
+    <value>모든 테이블을 비우고 새로 시작</value>
+  </data>
+  <data name="SB59019D8F40E7908" xml:space="preserve">
+    <value>원거리 물리 DPS</value>
+  </data>
+  <data name="SB613C01692CF23F5" xml:space="preserve">
+    <value>우호 부족</value>
+  </data>
+  <data name="SB764CDC0EAB71374" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="SB78B07226640BD2E" xml:space="preserve">
+    <value>집사의 판매 목록을 열어 장터 출품 정보를 스캔하세요.</value>
+  </data>
+  <data name="SB80380DD3DDB3EC1" xml:space="preserve">
+    <value>전체 삭제 실패: {0}</value>
+  </data>
+  <data name="SB867DAB544C4E5F7" xml:space="preserve">
+    <value>  비어 있는 상태로 기록되었습니다.</value>
+  </data>
+  <data name="SB8DE8E60AD9E726A" xml:space="preserve">
+    <value>간격(분)</value>
+  </data>
+  <data name="SB9D80D581212AD1A" xml:space="preserve">
+    <value>XA Database 창 열기</value>
+  </data>
+  <data name="SBA45470FE0E22ABC" xml:space="preserve">
+    <value>{0} 창을 닫는 동안 데이터를 수집하지 못했습니다.</value>
+  </data>
+  <data name="SBA691BA042BCEDD9" xml:space="preserve">
+    <value>사용 불가</value>
+  </data>
+  <data name="SBAADDF70FB5D432B" xml:space="preserve">
+    <value>유형</value>
+  </data>
+  <data name="SBAE22B4F08D82B59" xml:space="preserve">
+    <value>아이템 정확히 검색: {0}</value>
+  </data>
+  <data name="SBB18B95A3B1F6A33" xml:space="preserve">
+    <value>저장된 모든 캐릭터의 소지품, 집사, 초코보 가방, 애장품 보관함, 투영의 옷장을 검색합니다.</value>
+  </data>
+  <data name="SBB5153D6568D6F9E" xml:space="preserve">
+    <value>MSQ 데이터가 없습니다. 새로고침 + 저장을 눌러 스캔하세요.</value>
+  </data>
+  <data name="SBBE5A18AE4D74103" xml:space="preserve">
+    <value>이전 캐릭터 {0}개를 가져오고 더 안전한 기존 스냅샷 {1}개를 유지한 뒤 이전 테이블을 제거했습니다.</value>
+  </data>
+  <data name="SBC8C83215FD632BB" xml:space="preserve">
+    <value>원거리 물리 DPS</value>
+  </data>
+  <data name="SBD07E6A93FEEC1A8" xml:space="preserve">
+    <value>주택</value>
+  </data>
+  <data name="SBDD254B65BAAC169" xml:space="preserve">
+    <value>구성</value>
+  </data>
+  <data name="SBE302FBE8D2665C1" xml:space="preserve">
+    <value>{0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SBEE96D7D9CC73E10" xml:space="preserve">
+    <value>FC 부대원</value>
+  </data>
+  <data name="SC0086F23DCDDCDDA" xml:space="preserve">
+    <value>지하공방</value>
+  </data>
+  <data name="SC00A0EC37FE95916" xml:space="preserve">
+    <value>장비함</value>
+  </data>
+  <data name="SC03A80AD728B58F9" xml:space="preserve">
+    <value>집사 소지품({0}종, 총 {1}개)</value>
+  </data>
+  <data name="SC0B21FB164DEEFC9" xml:space="preserve">
+    <value>방어 역할</value>
+  </data>
+  <data name="SC107EB2D7191EEAC" xml:space="preserve">
+    <value>텔레포 관리자가 준비되지 않음</value>
+  </data>
+  <data name="SC208ED8EADE47B2E" xml:space="preserve">
+    <value>{0}
+클래스가 개방되지 않았습니다.</value>
+  </data>
+  <data name="SC25F85967D4C3D73" xml:space="preserve">
+    <value>{0}시간 {1}분 전</value>
+  </data>
+  <data name="SC2E11723919F5E0E" xml:space="preserve">
+    <value>레벨 {0}: {1:N0} / {2:N0} EXP
+수집 시각: {3}</value>
+  </data>
+  <data name="SC4DC8A3877A429EB" xml:space="preserve">
+    <value>장착 중</value>
+  </data>
+  <data name="SC52FF5EA803D5775" xml:space="preserve">
+    <value>선택 지우기</value>
+  </data>
+  <data name="SC65D265A9C88ECAC" xml:space="preserve">
+    <value>데이터베이스 상태 검사</value>
+  </data>
+  <data name="SC6E26D849FA4605D" xml:space="preserve">
+    <value>{0}
+소울 크리스탈을 찾지 못했습니다. 잡이 개방되지 않았습니다.</value>
+  </data>
+  <data name="SC73044BDFF3114B3" xml:space="preserve">
+    <value>아직 작업 로그가 없습니다.</value>
+  </data>
+  <data name="SC73223506E8427EB" xml:space="preserve">
+    <value>  소지품 데이터가 없습니다. 초인종에서 이 집사를 호출하세요.</value>
+  </data>
+  <data name="SC7B8066B8698C156" xml:space="preserve">
+    <value>이전 데이터 가져오기 실패: {0}</value>
+  </data>
+  <data name="SC7D6D84ECF8CAA8E" xml:space="preserve">
+    <value>삭제할 수 있는 캐릭터를 하나 이상 선택하세요.</value>
+  </data>
+  <data name="SC86898B4947C86AC" xml:space="preserve">
+    <value>캐릭터 차단을 해제했습니다. 다시 로그인하거나 새로고침 + 저장으로 추적을 재개하세요.</value>
+  </data>
+  <data name="SC89A0B1587027C5F" xml:space="preserve">
+    <value>탐사</value>
+  </data>
+  <data name="SC8E0A64665C94C76" xml:space="preserve">
+    <value>공유 주택 - {0}구 {1}번지</value>
+  </data>
+  <data name="SC9B3C38247F744E1" xml:space="preserve">
+    <value>합계</value>
+  </data>
+  <data name="SCA24FB4A2E279918" xml:space="preserve">
+    <value>{0}: x{1:N0}</value>
+  </data>
+  <data name="SCB1AB2421A96749A" xml:space="preserve">
+    <value>현재 삭제할 수 있는 캐릭터가 없습니다.</value>
+  </data>
+  <data name="SCC905D20E65F493B" xml:space="preserve">
+    <value>저장됨</value>
+  </data>
+  <data name="SCE415759F2178383" xml:space="preserve">
+    <value>트리플 트라이어드 카드</value>
+  </data>
+  <data name="SCE4683E7013A18CD" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="SCEA4D2E010B8FD52" xml:space="preserve">
+    <value>선택 지우기</value>
+  </data>
+  <data name="SCEE6B4FDFF8FDABD" xml:space="preserve">
+    <value>클라이언트 로그아웃</value>
+  </data>
+  <data name="SCEFAADD2A645EFF3" xml:space="preserve">
+    <value>FC 주택</value>
+  </data>
+  <data name="SCF16C931E55C065E" xml:space="preserve">
+    <value>현재 캐릭터 CSV 내보내기</value>
+  </data>
+  <data name="SCF831580BA2855D7" xml:space="preserve">
+    <value>스냅샷 저장 대기열에 추가됨: {0}</value>
+  </data>
+  <data name="SCFCF56BCF7B01E33" xml:space="preserve">
+    <value>다른 캐릭터 {0}개.</value>
+  </data>
+  <data name="SD011043D0E341B67" xml:space="preserve">
+    <value>지역 / 서버 / 월드</value>
+  </data>
+  <data name="SD0527E4B3D658351" xml:space="preserve">
+    <value>로그아웃</value>
+  </data>
+  <data name="SD079EE92C1CB3559" xml:space="preserve">
+    <value>화폐</value>
+  </data>
+  <data name="SD12264858FCA986B" xml:space="preserve">
+    <value>{0} Lv.{1}</value>
+  </data>
+  <data name="SD1EC69E64B9609D0" xml:space="preserve">
+    <value>모두 선택</value>
+  </data>
+  <data name="SD2F0D818AF8ED861" xml:space="preserve">
+    <value>게임에서 FC 부대원 목록을 연 다음 새로고침 + 저장을 누르세요.</value>
+  </data>
+  <data name="SD307EB2C321B2036" xml:space="preserve">
+    <value>활성 — 소지품 우클릭 메뉴에서 특정 아이템을 XA Database로 검색할 수 있습니다.</value>
+  </data>
+  <data name="SD320934FCE8B9E7E" xml:space="preserve">
+    <value>현재 자유부대 크레딧 / 점수</value>
+  </data>
+  <data name="SD330614BD85EA7A2" xml:space="preserve">
+    <value>[XA.DB TASK] {2}을(를) 통해 {0} @ {1}의 스냅샷 저장됨({3}).</value>
+  </data>
+  <data name="SD3A008EF1335692D" xml:space="preserve">
+    <value>지역</value>
+  </data>
+  <data name="SD426CE3B64412927" xml:space="preserve">
+    <value>{0}시간 {1}분</value>
+  </data>
+  <data name="SD4B1EA5708DD5329" xml:space="preserve">
+    <value>개요</value>
+  </data>
+  <data name="SD55645A6E1EA8A64" xml:space="preserve">
+    <value>[XA.DB TASK] 저장 실패: {0}</value>
+  </data>
+  <data name="SD8D42034D6422720" xml:space="preserve">
+    <value>{0}의 JSON을 내보냈습니다</value>
+  </data>
+  <data name="SD9D4CE98764A7DBA" xml:space="preserve">
+    <value>진행 중인 퀘스트가 없습니다. 새로고침 + 저장을 눌러 스캔하세요.</value>
+  </data>
+  <data name="SDAA770F1592059A7" xml:space="preserve">
+    <value>사용 불가 - 아이템 툴팁 후크를 아직 찾지 못했습니다.</value>
+  </data>
+  <data name="SDB3532CBED9597AF" xml:space="preserve">
+    <value>자동 저장</value>
+  </data>
+  <data name="SDB3BB14865C18617" xml:space="preserve">
+    <value>{0:N0}</value>
+  </data>
+  <data name="SDB9FBD6554DCB8D4" xml:space="preserve">
+    <value>FC 금고</value>
+  </data>
+  <data name="SDBA11490683A59BB" xml:space="preserve">
+    <value>Ctrl을 누른 채 클릭하면 선택한 표시 중인 캐릭터를 삭제하고 추적을 차단합니다. 설정에서 차단을 해제할 수 있습니다.</value>
+  </data>
+  <data name="SDC524BD73DB451F0" xml:space="preserve">
+    <value>현재 또는 캐시된 캐릭터 데이터가 준비되지 않아 스냅샷 저장을 건너뛰었습니다.</value>
+  </data>
+  <data name="SDC547787116B1A2A" xml:space="preserve">
+    <value>결과만 표시</value>
+  </data>
+  <data name="SDC937B59892604F5" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="SDCD1D5223F73B3A9" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="SDCD82030EF28EC51" xml:space="preserve">
+    <value>캐릭터 선택...</value>
+  </data>
+  <data name="SDD2CCFB954BF5236" xml:space="preserve">
+    <value>모든 집사 표시(소지품 + 장터)</value>
+  </data>
+  <data name="SDD658E234182F543" xml:space="preserve">
+    <value>공유 주택</value>
+  </data>
+  <data name="SDDD1F007BB41D9A7" xml:space="preserve">
+    <value>선택한 캐릭터가 더 이상 존재하지 않습니다. 삭제하기 전에 캐릭터 목록을 새로고침하세요.</value>
+  </data>
+  <data name="SDDD9818ABACFDE7A" xml:space="preserve">
+    <value>사용 가능</value>
+  </data>
+  <data name="SDDF63F9862028E8F" xml:space="preserve">
+    <value>현재 캐릭터 상태에서 주택 식별 정보가 확인되지 않음</value>
+  </data>
+  <data name="SDE303D9350FD81D1" xml:space="preserve">
+    <value>[XA] 데이터베이스가 저장되었습니다.</value>
+  </data>
+  <data name="SDEA3CB92C7E4A0C5" xml:space="preserve">
+    <value>장비함 - 주 무기</value>
+  </data>
+  <data name="SDEB3B90A8780B039" xml:space="preserve">
+    <value>{0} 상태: {1}; 이전 값을 유지했습니다{2}.</value>
+  </data>
+  <data name="SDF27398427D31589" xml:space="preserve">
+    <value>소지품 1</value>
+  </data>
+  <data name="SDF6D1C33CD03C59D" xml:space="preserve">
+    <value>기존 테이블 가져오기</value>
+  </data>
+  <data name="SE04C2DDD2A5361F4" xml:space="preserve">
+    <value>모든 캐릭터의 아이템 검색(검색 문자열을 받아 |로 구분한 결과 반환)</value>
+  </data>
+  <data name="SE2002A0014557FF5" xml:space="preserve">
+    <value>0으로 설정하면 비활성화됩니다. 로그인, 로그아웃 및 수동 새로고침 + 저장 시에는 항상 데이터를 저장합니다.</value>
+  </data>
+  <data name="SE35DC648BBCD2B96" xml:space="preserve">
+    <value>EXP 미기록</value>
+  </data>
+  <data name="SE42E8D06685543A4" xml:space="preserve">
+    <value>Personal Estate|Apartment(|로 구분)</value>
+  </data>
+  <data name="SE437ADAA5C9E502E" xml:space="preserve">
+    <value>플레이어가 로드되면 True</value>
+  </data>
+  <data name="SE4418F9CA9F6B472" xml:space="preserve">
+    <value>기존 데이터 가져오기</value>
+  </data>
+  <data name="SE45EED6A3DFD03A0" xml:space="preserve">
+    <value>캐릭터 삭제에는 별도의 트랜잭션이 필요합니다.</value>
+  </data>
+  <data name="SE5B321D75386340D" xml:space="preserve">
+    <value>근거리 물리 DPS</value>
+  </data>
+  <data name="SE61D3A1625505269" xml:space="preserve">
+    <value>삭제된 캐릭터는 재시작이나 로그인 후에도 차단됩니다. 차단을 해제하면 다음 로그인 또는 새로고침 + 저장으로 추적을 재개할 수 있습니다. 삭제된 데이터는 복원되지 않습니다.</value>
+  </data>
+  <data name="SE685A07AD757F3C4" xml:space="preserve">
+    <value>캐릭터 데이터를 지웠습니다. 추적 차단은 유지됩니다. 새로고침 + 저장으로 새로 시작하세요.</value>
+  </data>
+  <data name="SE6AB252C08D28979" xml:space="preserve">
+    <value>텔레포 목록 소유자 또는 준비 상태가 변경됨</value>
+  </data>
+  <data name="SE6CC224ED3E58C4F" xml:space="preserve">
+    <value>개인 주택 데이터가 없습니다. 새로고침 + 저장을 눌러 스캔하세요.</value>
+  </data>
+  <data name="SE6E7D5ED3AAA1051" xml:space="preserve">
+    <value>{0} (HQ)</value>
+  </data>
+  <data name="SE7E0204D2A5B7E0F" xml:space="preserve">
+    <value>보유: {0:N0}</value>
+  </data>
+  <data name="SE80688389CF0B99B" xml:space="preserve">
+    <value>이 캐릭터는 자유부대에 소속되어 있지 않을 수 있습니다.</value>
+  </data>
+  <data name="SE82F4ACA307BB935" xml:space="preserve">
+    <value>현재 캐릭터</value>
+  </data>
+  <data name="SE8B89A4B72C1832E" xml:space="preserve">
+    <value>완료율</value>
+  </data>
+  <data name="SE938945C6BB292AC" xml:space="preserve">
+    <value>집사 길 합계:</value>
+  </data>
+  <data name="SE93901090AB95988" xml:space="preserve">
+    <value>수집품 비교</value>
+  </data>
+  <data name="SEA7289B581086653" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="SEA8B9668F931444F" xml:space="preserve">
+    <value>임무 목록 소유자가 로드되지 않음</value>
+  </data>
+  <data name="SEC46D9C8A33336BE" xml:space="preserve">
+    <value>ulong contentId(0 = 현재 게임 내 캐릭터)를 받아 known/capturedUtc가 포함된 최신 에테라이트 JSON 반환</value>
+  </data>
+  <data name="SED6CFB97F27724B6" xml:space="preserve">
+    <value>저장 시 알림 메시지 표시</value>
+  </data>
+  <data name="SEE55294545B15231" xml:space="preserve">
+    <value>세부 정보: {0}</value>
+  </data>
+  <data name="SEF1E91348DADBE69" xml:space="preserve">
+    <value>MSQ 진행도 비교</value>
+  </data>
+  <data name="SEFA8C4D583534C3D" xml:space="preserve">
+    <value>선택한 캐릭터 {0}개가 숨겨져 있으므로 삭제되지 않습니다.</value>
+  </data>
+  <data name="SF09E3D9BA4EFD3E8" xml:space="preserve">
+    <value>원래 월드로 돌아가 새로고침 + 저장을 눌러 FC 정보를 수집하세요.</value>
+  </data>
+  <data name="SF0A2142C1820F81D" xml:space="preserve">
+    <value>스냅샷을 저장하기 전에 캐릭터 추적이 차단되었습니다.</value>
+  </data>
+  <data name="SF0C2BAF16F0410E5" xml:space="preserve">
+    <value>창 감시(닫을 때 자동 저장)</value>
+  </data>
+  <data name="SF0D747B84631FC18" xml:space="preserve">
+    <value>스키마 v{0} | 스냅샷 v{1}</value>
+  </data>
+  <data name="SF0F47832EB42A20B" xml:space="preserve">
+    <value>  아이템이 없습니다.</value>
+  </data>
+  <data name="SF1878A5BD2C9D20B" xml:space="preserve">
+    <value>개인 주택</value>
+  </data>
+  <data name="SF24884EE8565D312" xml:space="preserve">
+    <value>/xadb로 표시 전환</value>
+  </data>
+  <data name="SF2D1DAB083102E34" xml:space="preserve">
+    <value>NPC</value>
+  </data>
+  <data name="SF2E8E71245A07260" xml:space="preserve">
+    <value>게임에서 GC 병영에 들어간 다음 새로고침 + 저장을 누르세요.</value>
+  </data>
+  <data name="SF34A19D89FD8CB67" xml:space="preserve">
+    <value>[{0}] {1} • {2} • {3}</value>
+  </data>
+  <data name="SF4501F9C69B92A4C" xml:space="preserve">
+    <value>이름으로 아이템 검색(2자 이상)...</value>
+  </data>
+  <data name="SF516BD9A92A2DE05" xml:space="preserve">
+    <value>비교할 저장된 캐릭터가 없습니다. 차단되지 않은 캐릭터를 새로고침하거나 설정에서 차단을 해제하세요.</value>
+  </data>
+  <data name="SF5617F8C9B05F622" xml:space="preserve">
+    <value>{0}  (Lv{1} — {2:N0}길 — 아이템 {3}개 — 출품 {4}건){5}</value>
+  </data>
+  <data name="SF5B7D7E61AF50E53" xml:space="preserve">
+    <value>{0:P1}</value>
+  </data>
+  <data name="SF5C315AC19B52DE9" xml:space="preserve">
+    <value>장비함 - 소울 크리스탈</value>
+  </data>
+  <data name="SF61D94609DC79860" xml:space="preserve">
+    <value>활성 — 표시: {0}, AutoRetainer에서 제외: {1}.</value>
+  </data>
+  <data name="SF62AB4CE4380C1B9" xml:space="preserve">
+    <value>이름 또는 월드 검색...</value>
+  </data>
+  <data name="SF6D138F3CF697C27" xml:space="preserve">
+    <value>레벨 상한({0})에 도달했습니다.</value>
+  </data>
+  <data name="SF6D971AC4FC827FF" xml:space="preserve">
+    <value>보유: {0}</value>
+  </data>
+  <data name="SF70265942B7EE22A" xml:space="preserve">
+    <value>이 FC 캐릭터들의 저장된 부대 금고 길을 0으로 초기화합니다. FC 금고를 열어 다시 수집하세요.</value>
+  </data>
+  <data name="SF810B66877419CE9" xml:space="preserve">
+    <value>최신</value>
+  </data>
+  <data name="SF9130E467E662842" xml:space="preserve">
+    <value>FC 이름</value>
+  </data>
+  <data name="SF965BCF31BC65565" xml:space="preserve">
+    <value>장터 출품({0}건)</value>
+  </data>
+  <data name="SF97E9DA0E3B879F0" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="SFA7FE67124E94375" xml:space="preserve">
+    <value>데이터베이스</value>
+  </data>
+  <data name="SFAA84857F907DE9E" xml:space="preserve">
+    <value>데이터베이스 백업을 만들 수 없어 전체 삭제를 거부했습니다.</value>
+  </data>
+  <data name="SFACEC2FA18C36E6B" xml:space="preserve">
+    <value>초기 로드</value>
+  </data>
+  <data name="SFB320BF05EEC7E4E" xml:space="preserve">
+    <value>NPC#{0}</value>
+  </data>
+  <data name="SFB688F3BD39F2E80" xml:space="preserve">
+    <value>    {0} (열림)</value>
+  </data>
+  <data name="SFB8E7A1A3CB7B25D" xml:space="preserve">
+    <value>아이템</value>
+  </data>
+  <data name="SFBB2A6DF2066E08D" xml:space="preserve">
+    <value>데이터베이스 백업을 생성하지 못하여 스키마 마이그레이션을 거부했습니다.</value>
+  </data>
+  <data name="SFC35544112753F37" xml:space="preserve">
+    <value>창 감시 활성화</value>
+  </data>
+  <data name="SFC601080C7F26A25" xml:space="preserve">
+    <value>모든 열 표시</value>
+  </data>
+  <data name="SFC7DF7A9A99E7B6D" xml:space="preserve">
+    <value>개인실</value>
+  </data>
+  <data name="SFD6A7F1D82E0E1E6" xml:space="preserve">
+    <value>임무 목록 상태: {0}. 이전 값을 유지했습니다({1}).</value>
+  </data>
+  <data name="SFE73C632DA735661" xml:space="preserve">
+    <value>집사 급료:</value>
+  </data>
+  <data name="SFEDEB3DD3D6CBEC3" xml:space="preserve">
+    <value>(소지품 변경은 메모리에 반영됩니다. 설정이 켜져 있으면 표시 중인 창을 닫을 때 저장할 수 있습니다.)</value>
+  </data>
+  <data name="SFF8059DC6752AFDD" xml:space="preserve">
+    <value>동작</value>
+  </data>
+</root>

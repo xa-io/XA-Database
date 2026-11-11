@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- XA Database UI text. Keep resource keys, numbered placeholders and protocol tokens stable. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="S0238F78295F749C2" xml:space="preserve">
+    <value>Impossible d’ouvrir le dossier : {0}</value>
+  </data>
+  <data name="S032AE6EFD99CE8CC" xml:space="preserve">
+    <value>Bahut</value>
+  </data>
+  <data name="S03BD054B237A0FA2" xml:space="preserve">
+    <value>Appels IPC disponibles</value>
+  </data>
+  <data name="S03C9B82737C0DF5D" xml:space="preserve">
+    <value>Actualiser les données en direct + enregistrer l’instantané dans la base de données</value>
+  </data>
+  <data name="S04143C88F08C8755" xml:space="preserve">
+    <value>Actualisez les données une fois connecté et hors d’un écran de chargement pour relever les accès de ce personnage.</value>
+  </data>
+  <data name="S0447FE78FFB9F4B1" xml:space="preserve">
+    <value>Extension</value>
+  </data>
+  <data name="S06A1AD637E7F4FBA" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="S07A4EA593AC57300" xml:space="preserve">
+    <value>Servants ({0})</value>
+  </data>
+  <data name="S07D88BC00368A01D" xml:space="preserve">
+    <value>Ouvrir le plugin au chargement</value>
+  </data>
+  <data name="S083BEEC45F76779E" xml:space="preserve">
+    <value>Version du plugin (par ex. "{0}")</value>
+  </data>
+  <data name="S091F53012D432DF3" xml:space="preserve">
+    <value>Sauvegarde de l’instantané ignorée, car le nouvel instantané était plus ancien ou de qualité inférieure à l’instantané enregistré.</value>
+  </data>
+  <data name="S0965D75E592D495F" xml:space="preserve">
+    <value>Accepte ulong contentId, uint aetheryteId (contentId 0 = actuel) ; true si cet ID figure dans la dernière liste connue</value>
+  </data>
+  <data name="S096B73624B092BDC" xml:space="preserve">
+    <value>Sauvegarde en cours</value>
+  </data>
+  <data name="S09B7BF035BBDCCC6" xml:space="preserve">
+    <value>Logement personnel</value>
+  </data>
+  <data name="S0A00CA8D368C83D2" xml:space="preserve">
+    <value>Échec de la collecte du servant actif lors d’une modification d’inventaire.</value>
+  </data>
+  <data name="S0A5DCFE0C0A63629" xml:space="preserve">
+    <value>Localisation d’objets</value>
+  </data>
+  <data name="S0A879412C6448035" xml:space="preserve">
+    <value>Nombre maximal de personnages dans l’infobulle</value>
+  </data>
+  <data name="S0ACC30AEC7D696BD" xml:space="preserve">
+    <value>Quêtes en cours ({0})</value>
+  </data>
+  <data name="S0B38EAC7037C64FE" xml:space="preserve">
+    <value>vide confirmé</value>
+  </data>
+  <data name="S0C0EF40217B87CF5" xml:space="preserve">
+    <value>Cristaux des servants</value>
+  </data>
+  <data name="S0C7823E8C759AF7D" xml:space="preserve">
+    <value>Conteneur</value>
+  </data>
+  <data name="S0CE1CBF9464231D9" xml:space="preserve">
+    <value>Contrôle de la base ignoré : une transaction est en cours.</value>
+  </data>
+  <data name="S0CE2743388FBD34E" xml:space="preserve">
+    <value>Données JSON structurées décrivant le résultat de la dernière sauvegarde</value>
+  </data>
+  <data name="S0D1A96DC3ED9A35C" xml:space="preserve">
+    <value>Gils du coffre de compagnie</value>
+  </data>
+  <data name="S0D21BD52022CA7F7" xml:space="preserve">
+    <value>En ligne</value>
+  </data>
+  <data name="S0D575EB6C04BD07B" xml:space="preserve">
+    <value>Vitesse</value>
+  </data>
+  <data name="S0D83E35074B3D840" xml:space="preserve">
+    <value>  Non enregistré. Ouvrez ce rangement en jeu, puis enregistrez.</value>
+  </data>
+  <data name="S0DF9565AAC93AF7A" xml:space="preserve">
+    <value>Montures</value>
+  </data>
+  <data name="S0E66373F45DCF3DD" xml:space="preserve">
+    <value>Libellé</value>
+  </data>
+  <data name="S0EF264FA9E6F08BB" xml:space="preserve">
+    <value> [Tâche terminée]</value>
+  </data>
+  <data name="S1044A4C056D0D685" xml:space="preserve">
+    <value>Membres</value>
+  </data>
+  <data name="S10B089FB5D57BE1E" xml:space="preserve">
+    <value>Afficher les éléments non obtenus</value>
+  </data>
+  <data name="S10E656210459117A" xml:space="preserve">
+    <value>Aucune donnée d’escouade disponible.</value>
+  </data>
+  <data name="S112B3DAF205126AC" xml:space="preserve">
+    <value>les données d’escouade ne sont pas chargées</value>
+  </data>
+  <data name="S11A6767D5674C7E4" xml:space="preserve">
+    <value>Terminé</value>
+  </data>
+  <data name="S1257AC04471DB97B" xml:space="preserve">
+    <value>Plafond</value>
+  </data>
+  <data name="S12EED28D13D514EF" xml:space="preserve">
+    <value>{0}/{1} éthérites du catalogue relevées ; {2} destinations observées, logements compris.</value>
+  </data>
+  <data name="S135F5F742AD0DE08" xml:space="preserve">
+    <value>Filtrer par ID, destination ou zone</value>
+  </data>
+  <data name="S13D41EA5C48B57AC" xml:space="preserve">
+    <value>Enregistrement de l’instantané non mis en attente : le suivi du personnage est bloqué.</value>
+  </data>
+  <data name="S1405A63E8A78B85C" xml:space="preserve">
+    <value>Personnage</value>
+  </data>
+  <data name="S143B270A32602D41" xml:space="preserve">
+    <value>Terminé</value>
+  </data>
+  <data name="S1445831ADEAE3599" xml:space="preserve">
+    <value>Échec de la collecte à la fermeture du journal ; les autorisations de mandat précédentes ont été conservées.</value>
+  </data>
+  <data name="S14574D3F46BA2C9A" xml:space="preserve">
+    <value>Un enregistrement est déjà en cours. Réessayez une fois terminé.</value>
+  </data>
+  <data name="S14F6248D714CA9C7" xml:space="preserve">
+    <value>Prix unitaire</value>
+  </data>
+  <data name="S1503916A2AB2B0FD" xml:space="preserve">
+    <value>Sigle</value>
+  </data>
+  <data name="S1533D367E933E4C2" xml:space="preserve">
+    <value>Collecté</value>
+  </data>
+  <data name="S15B61974B2707A7B" xml:space="preserve">
+    <value>Emplacement</value>
+  </data>
+  <data name="S15FC384ACE23D4D9" xml:space="preserve">
+    <value>Désactivé par défaut. XA Database conserve les 50 derniers résultats d’enregistrement en mémoire uniquement pour cette session du plugin.</value>
+  </data>
+  <data name="S16DCAA923F16B449" xml:space="preserve">
+    <value>Renvoie</value>
+  </data>
+  <data name="S1709305C9FA966D1" xml:space="preserve">
+    <value>Niveau</value>
+  </data>
+  <data name="S1746B763AC4CF9AE" xml:space="preserve">
+    <value>Inventaire des servants</value>
+  </data>
+  <data name="S17A9D4874CD22875" xml:space="preserve">
+    <value>Membres de CL ({0} en ligne / {1} au total)</value>
+  </data>
+  <data name="S17ECC6C15565FAF4" xml:space="preserve">
+    <value>Inventaire 3</value>
+  </data>
+  <data name="S180888143EFE0354" xml:space="preserve">
+    <value>Sauvegarde en attente</value>
+  </data>
+  <data name="S183888021889E822" xml:space="preserve">
+    <value>Portée</value>
+  </data>
+  <data name="S1946586C33C10399" xml:space="preserve">
+    <value>Suppression multiple</value>
+  </data>
+  <data name="S197C6DC814E75B70" xml:space="preserve">
+    <value>L’instantané existant a été conservé sans modification.</value>
+  </data>
+  <data name="S19CC8D6CD6407CBC" xml:space="preserve">
+    <value>le gestionnaire d’inventaire n’est pas prêt</value>
+  </data>
+  <data name="S1A1C75E2DECC063E" xml:space="preserve">
+    <value>Les données de compagnie libre ne sont disponibles que sur votre Monde d’origine.</value>
+  </data>
+  <data name="S1B0337AFAE9C42F4" xml:space="preserve">
+    <value>L’occupation de l’inventaire principal n’a pas été relevée pour les quatre sacs.</value>
+  </data>
+  <data name="S1B18EBBC3F490C84" xml:space="preserve">
+    <value>Combat</value>
+  </data>
+  <data name="S1B367B9AE12589A0" xml:space="preserve">
+    <value>Arsenal - Bracelet</value>
+  </data>
+  <data name="S1B4E5599FCA6BAD6" xml:space="preserve">
+    <value>L’instantané en attente a été abandonné, car la session du personnage a changé ou son suivi a été bloqué.</value>
+  </data>
+  <data name="S1C41C2A178AA300D" xml:space="preserve">
+    <value>Gils</value>
+  </data>
+  <data name="S1C460C24A8D12A85" xml:space="preserve">
+    <value>[XA.DB TASK] Enregistrement de l’instantané mis en attente via {0} : {1}</value>
+  </data>
+  <data name="S1C4C09864D40CE96" xml:space="preserve">
+    <value>{0}
+Le cristal d’âme de {1} est introuvable dans les sacs, l’arsenal de cristaux ou l’équipement porté par ce personnage.</value>
+  </data>
+  <data name="S1CA35476452FA3E7" xml:space="preserve">
+    <value>Non connecté — sélectionnez un personnage ci-dessus pour afficher ses données.</value>
+  </data>
+  <data name="S1CFD321B2044FF88" xml:space="preserve">
+    <value>[XA.DB TASK] Importation refusée : la sauvegarde préalable a échoué.</value>
+  </data>
+  <data name="S1D661D937F8F3E63" xml:space="preserve">
+    <value>Exporter tous les personnages en CSV</value>
+  </data>
+  <data name="S1DC73B9111CCDC2F" xml:space="preserve">
+    <value>Rang {0}</value>
+  </data>
+  <data name="S1E199471B45D7087" xml:space="preserve">
+    <value>Inventaire principal : {0} emplacements occupés, {1} libres, {2} au total. Instantané enregistré.</value>
+  </data>
+  <data name="S1F1B978E67A807DE" xml:space="preserve">
+    <value>Expéditions</value>
+  </data>
+  <data name="S209974C6B8500116" xml:space="preserve">
+    <value>Aucune donnée de job collectée. Cliquez sur Actualiser.</value>
+  </data>
+  <data name="S21DC5B0E7959DE56" xml:space="preserve">
+    <value>Toujours chargés ({0}) : {1}</value>
+  </data>
+  <data name="S2238EE2471F1F695" xml:space="preserve">
+    <value>Un personnage enregistré dont la compagnie libre est identifiée est requis.</value>
+  </data>
+  <data name="S22BE006BC3C8BD90" xml:space="preserve">
+    <value>Effacer le journal des tâches</value>
+  </data>
+  <data name="S2324AD42E677AE15" xml:space="preserve">
+    <value>Servant {0}</value>
+  </data>
+  <data name="S233259128DB1F0C0" xml:space="preserve">
+    <value>Quête</value>
+  </data>
+  <data name="S234E89CCC59A9EEF" xml:space="preserve">
+    <value>Surveillance des fenêtres</value>
+  </data>
+  <data name="S236E146971493EEB" xml:space="preserve">
+    <value>Déclencheur d’interface : {0} / {1}</value>
+  </data>
+  <data name="S23965A5DDD25912D" xml:space="preserve">
+    <value>  Inventaire ({0} objets distincts, {1} au total)</value>
+  </data>
+  <data name="S23C1CB78A3B43747" xml:space="preserve">
+    <value>ID de contenu</value>
+  </data>
+  <data name="S23E2B385F87CB62C" xml:space="preserve">
+    <value>Cette langue est indisponible, car ses ressources de traduction sont incomplètes.</value>
+  </data>
+  <data name="S23FB9F94432922B6" xml:space="preserve">
+    <value>les autorisations de mandat n’ont pas pu être lues dans le journal chargé</value>
+  </data>
+  <data name="S24FF89F3339695A5" xml:space="preserve">
+    <value>Liste de personnages en JSON structuré, fusionnée à partir de tous les instantanés de personnages enregistrés et des anciennes lignes</value>
+  </data>
+  <data name="S25A954C7EFFB5B84" xml:space="preserve">
+    <value>Arsenal - Accessoires</value>
+  </data>
+  <data name="S264A44A9F4606627" xml:space="preserve">
+    <value>la fenêtre du journal n’est pas chargée</value>
+  </data>
+  <data name="S26667B9A51BE83FC" xml:space="preserve">
+    <value>[XA.DB TASK] Toutes les tables de XA Database ont été vidées.</value>
+  </data>
+  <data name="S2676BF381EE13782" xml:space="preserve">
+    <value>Chaîne de l’appartement uniquement</value>
+  </data>
+  <data name="S26FA09C5108A37FF" xml:space="preserve">
+    <value>Copier le journal des tâches</value>
+  </data>
+  <data name="S27BBA7ADED27CBD4" xml:space="preserve">
+    <value>Revenez à Personnage actuel (en direct) avant de sauvegarder.</value>
+  </data>
+  <data name="S280E3D53BE822605" xml:space="preserve">
+    <value>Maîtrise</value>
+  </data>
+  <data name="S28F67D29F2E71463" xml:space="preserve">
+    <value>Arsenal - Torse</value>
+  </data>
+  <data name="S292C06F0045A45D0" xml:space="preserve">
+    <value>Catégorie</value>
+  </data>
+  <data name="S292F1C2B0A0BC634" xml:space="preserve">
+    <value>Arsenal - Jambes</value>
+  </data>
+  <data name="S293D404A500F5F9A" xml:space="preserve">
+    <value>Destination</value>
+  </data>
+  <data name="S29FF9B45C696DA94" xml:space="preserve">
+    <value>Addons ouverts ({0}) :</value>
+  </data>
+  <data name="S2A4DA715AE8664CC" xml:space="preserve">
+    <value>Affiche "[XA] Base de données enregistrée." dans le chat à chaque sauvegarde des données.</value>
+  </data>
+  <data name="S2ACA7648EC1E46C1" xml:space="preserve">
+    <value>Inventaire (toujours chargé)</value>
+  </data>
+  <data name="S2B8F7592D572F3B1" xml:space="preserve">
+    <value>Escouade</value>
+  </data>
+  <data name="S2BA69E0B0AC87D99" xml:space="preserve">
+    <value>Avertissements ({0}) :</value>
+  </data>
+  <data name="S2BD7A28650E52CD8" xml:space="preserve">
+    <value>l’identité de la compagnie libre n’est pas fiable dans le contexte actuel du personnage</value>
+  </data>
+  <data name="S2CD16D2BC96F4097" xml:space="preserve">
+    <value>Supprimer {0} et bloquer tout suivi ultérieur jusqu’au déblocage ci-dessous.</value>
+  </data>
+  <data name="S2D5A77C1DFF5F639" xml:space="preserve">
+    <value>Historique des sauvegardes</value>
+  </data>
+  <data name="S2D9C014A222DB12A" xml:space="preserve">
+    <value>MAX</value>
+  </data>
+  <data name="S2DEB1D151652B7C4" xml:space="preserve">
+    <value>CL / Logements</value>
+  </data>
+  <data name="S2E5FFE2CA6851003" xml:space="preserve">
+    <value>ID d’objet</value>
+  </data>
+  <data name="S2E758749DACA0A50" xml:space="preserve">
+    <value>{0} - Niveau {1}</value>
+  </data>
+  <data name="S2E8FBF12FC672358" xml:space="preserve">
+    <value>les limites de la liste de téléportation sont invalides</value>
+  </data>
+  <data name="S2ED9321D0C105731" xml:space="preserve">
+    <value>Gils des servants</value>
+  </data>
+  <data name="S2F17A0F8D518E491" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="S304A3AC2354ED715" xml:space="preserve">
+    <value>Échec du déblocage : {0}</value>
+  </data>
+  <data name="S309955E00850B8AF" xml:space="preserve">
+    <value>Général</value>
+  </data>
+  <data name="S30F815D2D6D15DB9" xml:space="preserve">
+    <value>Personnages des anciennes données : {0} | xa_characters : {1}</value>
+  </data>
+  <data name="S31E2BD9B8155F0BB" xml:space="preserve">
+    <value>Aucune section d’inventaire correspondante pour ce personnage.</value>
+  </data>
+  <data name="S3229D16CA643CB86" xml:space="preserve">
+    <value>Non confirmé</value>
+  </data>
+  <data name="S32470734FF20AB91" xml:space="preserve">
+    <value>Sauvegarde de l’instantané ignorée, car l’inventaire en cache appartient à un autre personnage.</value>
+  </data>
+  <data name="S33071635FE9E72F7" xml:space="preserve">
+    <value>Dernier résultat : {0} • {1} • {2}</value>
+  </data>
+  <data name="S3461785631C7B0C7" xml:space="preserve">
+    <value>le propriétaire du journal a changé pendant la collecte</value>
+  </data>
+  <data name="S346FF810352DD2CB" xml:space="preserve">
+    <value>(Instantané de la base)</value>
+  </data>
+  <data name="S34C59B4CADD6ADD7" xml:space="preserve">
+    <value>Compagnie libre</value>
+  </data>
+  <data name="S3506578D2291738A" xml:space="preserve">
+    <value>Sélectionnez des personnages, puis maintenez Ctrl et cliquez sur Supprimer. Les personnages supprimés ne sont plus suivis.</value>
+  </data>
+  <data name="S356FF930B82A167B" xml:space="preserve">
+    <value>Arsenal - Boucles d’oreilles</value>
+  </data>
+  <data name="S358FD9EED262500E" xml:space="preserve">
+    <value>Sous-marins</value>
+  </data>
+  <data name="S3610231FDCABED6D" xml:space="preserve">
+    <value>De retour</value>
+  </data>
+  <data name="S3664895579F0A7E6" xml:space="preserve">
+    <value>Exporter</value>
+  </data>
+  <data name="S36B6CA1886195C93" xml:space="preserve">
+    <value>Suivi</value>
+  </data>
+  <data name="S375FFF2A00EE036D" xml:space="preserve">
+    <value>Résumé JSON structuré de l’instantané du personnage actuel</value>
+  </data>
+  <data name="S376F5847F2D588D5" xml:space="preserve">
+    <value>Maintenez Ctrl+Shift pour activer la suppression.</value>
+  </data>
+  <data name="S37A314894DBC05AA" xml:space="preserve">
+    <value>Importation des anciennes tables</value>
+  </data>
+  <data name="S37E79233BBF51010" xml:space="preserve">
+    <value>Accepte du JSON avec contentId (0 = actuel), itemIds et les champs facultatifs sources/isHq ; renvoie les sections armoire et glamourDresser séparément</value>
+  </data>
+  <data name="S37E9D404C73CC84F" xml:space="preserve">
+    <value>Le catalogue complet des destinations n’est pas disponible. Les destinations déjà observées restent affichées.</value>
+  </data>
+  <data name="S3843971DCFDEE508" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="S38A186BB32684C56" xml:space="preserve">
+    <value>{0} mis à jour</value>
+  </data>
+  <data name="S38C294AF3A56473B" xml:space="preserve">
+    <value>Personnage actuel (en direct)</value>
+  </data>
+  <data name="S3908E53269831440" xml:space="preserve">
+    <value>Gils de CL</value>
+  </data>
+  <data name="S390F25134BA04A8E" xml:space="preserve">
+    <value>Ville</value>
+  </data>
+  <data name="S396DFC1BDC5A725F" xml:space="preserve">
+    <value>{0}  (Non relevé)</value>
+  </data>
+  <data name="S3973FEE211193180" xml:space="preserve">
+    <value>Page de servant {0}</value>
+  </data>
+  <data name="S39A23112317B3E7E" xml:space="preserve">
+    <value>Disponible — les infobulles d’objets en jeu peuvent afficher les récapitulatifs de possession XA.</value>
+  </data>
+  <data name="S39B3F230AB71BEF4" xml:space="preserve">
+    <value>Impossible de lire la liste de blocage : {0}</value>
+  </data>
+  <data name="S3A16CAFE081E6899" xml:space="preserve">
+    <value>Ajoute le numéro de version actuel au titre de la fenêtre principale de XA Database.</value>
+  </data>
+  <data name="S3A1F6A1F95EC7BB9" xml:space="preserve">
+    <value>Enregistrement IPC après déconnexion</value>
+  </data>
+  <data name="S3A30B2D3A311DF69" xml:space="preserve">
+    <value>Arsenal</value>
+  </data>
+  <data name="S3A62725216BF064A" xml:space="preserve">
+    <value>Jetons de tâche</value>
+  </data>
+  <data name="S3AC1A9EC4FA7A9FA" xml:space="preserve">
+    <value>Monnaie</value>
+  </data>
+  <data name="S3ACDD8B3420DB663" xml:space="preserve">
+    <value>    {0} (chargé)</value>
+  </data>
+  <data name="S3B1FE138209B296C" xml:space="preserve">
+    <value>Inventaire principal</value>
+  </data>
+  <data name="S3B3743EC6C83E553" xml:space="preserve">
+    <value>Inventaire 2</value>
+  </data>
+  <data name="S3B8A17895496EECD" xml:space="preserve">
+    <value>{0} résultat(s)</value>
+  </data>
+  <data name="S3B8D3AEEFFD977D0" xml:space="preserve">
+    <value>Libéré</value>
+  </data>
+  <data name="S3BD72F47EFD04A92" xml:space="preserve">
+    <value>Importation des anciennes données refusée : la sauvegarde préalable de la base a échoué.</value>
+  </data>
+  <data name="S3BD7B0C830B9C17A" xml:space="preserve">
+    <value>Échec de la remise à zéro des gils du coffre de compagnie. Aucune modification appliquée ; consultez le journal et réessayez.</value>
+  </data>
+  <data name="S3E285014A42B0382" xml:space="preserve">
+    <value>Affichage des dernières quêtes enregistrées pour ce personnage.</value>
+  </data>
+  <data name="S3E54DB194EC53E8F" xml:space="preserve">
+    <value>Exporter l’instantané JSON</value>
+  </data>
+  <data name="S3F91391122918036" xml:space="preserve">
+    <value>Servants</value>
+  </data>
+  <data name="S3FC028FFBB163293" xml:space="preserve">
+    <value>Appartement</value>
+  </data>
+  <data name="S405A683A7FD2F2C1" xml:space="preserve">
+    <value>Servant : {0}</value>
+  </data>
+  <data name="S40C9E59C5E152B0A" xml:space="preserve">
+    <value>Obsolète</value>
+  </data>
+  <data name="S40DE32B4B252D6EC" xml:space="preserve">
+    <value>État de l’instantané : {0}</value>
+  </data>
+  <data name="S4135FDA45CA8361C" xml:space="preserve">
+    <value>le personnage actuel n’est pas prêt ou change de zone</value>
+  </data>
+  <data name="S41498B44BAAD02FF" xml:space="preserve">
+    <value>Appelez chaque servant à une sonnette pour relever son inventaire.</value>
+  </data>
+  <data name="S4169F30DF13B9BC3" xml:space="preserve">
+    <value>Sauvegarde de l’instantané ignorée.</value>
+  </data>
+  <data name="S418A747504BD0569" xml:space="preserve">
+    <value>Cliquez sur 'Importer les anciennes tables' pour reconstruire xa_characters et supprimer l’ancienne structure, ou sur 'Vider toutes les tables et recommencer'. Maintenez le bouton 3 secondes pour chaque action.</value>
+  </data>
+  <data name="S422D450805E4CCBB" xml:space="preserve">
+    <value>Correspondance exacte de clés d’objet (reçoit des clés itemId:isHq séparées par des virgules ou retours à la ligne et renvoie des lignes Character@World)</value>
+  </data>
+  <data name="S434D23BB463022E3" xml:space="preserve">
+    <value>Éthérites débloquées</value>
+  </data>
+  <data name="S435A25C28C64A044" xml:space="preserve">
+    <value>les données des véhicules de l’atelier ne sont pas chargées</value>
+  </data>
+  <data name="S43B7C75D56F02A88" xml:space="preserve">
+    <value>Journal</value>
+  </data>
+  <data name="S43E22D414D10FF31" xml:space="preserve">
+    <value>Minuterie d’enregistrement automatique</value>
+  </data>
+  <data name="S445D87360CB85067" xml:space="preserve">
+    <value>Actualiser + Enregistrer</value>
+  </data>
+  <data name="S447D874CC591CFF2" xml:space="preserve">
+    <value>Progression de l’épopée</value>
+  </data>
+  <data name="S448BF3E5DF1F6CF5" xml:space="preserve">
+    <value>En visite sur {0} — affichage des données de compagnie libre enregistrées sur {1}.</value>
+  </data>
+  <data name="S44BC32C787166B66" xml:space="preserve">
+    <value>Aucune donnée de monnaie collectée. Cliquez sur Actualiser.</value>
+  </data>
+  <data name="S45940AC335FC57E7" xml:space="preserve">
+    <value>Nom du personnage actuel</value>
+  </data>
+  <data name="S4664827F8E890192" xml:space="preserve">
+    <value>Progression</value>
+  </data>
+  <data name="S4703FD70DFD54415" xml:space="preserve">
+    <value>Arrivée</value>
+  </data>
+  <data name="S47113583760F1AD1" xml:space="preserve">
+    <value>La surveillance des fenêtres n’a pas pu collecter les données d’expédition alors que l’atelier était ouvert.</value>
+  </data>
+  <data name="S47A1FF3DF354DFEC" xml:space="preserve">
+    <value>  Ventes au marché ({0}) — Valeur totale : {1:N0} gils</value>
+  </data>
+  <data name="S48562ECDA3E4EFD0" xml:space="preserve">
+    <value>Sigle de la compagnie libre actuelle</value>
+  </data>
+  <data name="S4871794EF5B3AFB7" xml:space="preserve">
+    <value>Recherche d’objets JSON limitée au personnage actuel pour les outils d’automatisation</value>
+  </data>
+  <data name="S48E9FC2874B297FF" xml:space="preserve">
+    <value>Maison personnelle</value>
+  </data>
+  <data name="S49B82D6448C20053" xml:space="preserve">
+    <value>Les données de compagnie libre sont indisponibles dans les anciennes tables.</value>
+  </data>
+  <data name="S49C266BAAAA70981" xml:space="preserve">
+    <value>Recherche</value>
+  </data>
+  <data name="S49E96D7CDF58069C" xml:space="preserve">
+    <value>Quantité</value>
+  </data>
+  <data name="S4A00629C1DFC0C81" xml:space="preserve">
+    <value>Aucune donnée sur les membres de la CL disponible.</value>
+  </data>
+  <data name="S4A01B8185EA4577F" xml:space="preserve">
+    <value>Addons suivis</value>
+  </data>
+  <data name="S4A165D637D80B8B6" xml:space="preserve">
+    <value>Supprimer le personnage actuel</value>
+  </data>
+  <data name="S4A46E0B800579CFE" xml:space="preserve">
+    <value>Enregistrement IPC</value>
+  </data>
+  <data name="S4A9B23D374CE9E81" xml:space="preserve">
+    <value>Les autres plugins peuvent appeler ces canaux IPC pour interagir avec XA Database.</value>
+  </data>
+  <data name="S4AF86BA8F580244E" xml:space="preserve">
+    <value>Aéronefs</value>
+  </data>
+  <data name="S4B242C61777D1764" xml:space="preserve">
+    <value>Arsenal - Tête</value>
+  </data>
+  <data name="S4B68AB3847FEDA7D" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="S4B9176AD7E36C8B6" xml:space="preserve">
+    <value>le gestionnaire de quêtes n’est pas prêt</value>
+  </data>
+  <data name="S4BAD2B4E3A4E9DAC" xml:space="preserve">
+    <value>Erreur d’exportation : {0}</value>
+  </data>
+  <data name="S4C8A829502398E99" xml:space="preserve">
+    <value>Actualiser les données en direct en mémoire (sans écriture dans la base de données)</value>
+  </data>
+  <data name="S4D4BEB05CB06CB8A" xml:space="preserve">
+    <value>Servant</value>
+  </data>
+  <data name="S4DA2492FA9719447" xml:space="preserve">
+    <value>Gils du personnage actuel</value>
+  </data>
+  <data name="S4DABE7A9FB24BE68" xml:space="preserve">
+    <value>Non obtenus</value>
+  </data>
+  <data name="S4ECF199A726B8C02" xml:space="preserve">
+    <value>{0}
+La possession du cristal d’âme n’est pas confirmée par un relevé complet de l’inventaire. Actualisez les données en étant connecté avec ce personnage.</value>
+  </data>
+  <data name="S5009238DBA6B31D6" xml:space="preserve">
+    <value>Offres en vente</value>
+  </data>
+  <data name="S507AB8B48C587489" xml:space="preserve">
+    <value>Les requêtes de stockage lisent les contenus relevés sans ouvrir de fenêtre ni sauvegarder. Filtrez par itemIds pour éviter les réponses volumineuses. Chaque section armoire/glamourDresser possède les indicateurs requested et recorded : une liste items vide ne prouve l’absence que si les deux indicateurs et success valent true. Les relevés de la session actuelle sont disponibles avant la sauvegarde ; les contenus enregistrés sont utilisés pour les autres personnages.</value>
+  </data>
+  <data name="S51810D062D449400" xml:space="preserve">
+    <value>Résultat du contrôle d’intégrité de la base : {0}</value>
+  </data>
+  <data name="S51CC35F461DF8E5D" xml:space="preserve">
+    <value>Disciples de la main</value>
+  </data>
+  <data name="S5238D9BD03D543E6" xml:space="preserve">
+    <value>Marché</value>
+  </data>
+  <data name="S526E0087CC3F254D" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="S530273ED78BF860C" xml:space="preserve">
+    <value>Traduction pas encore disponible</value>
+  </data>
+  <data name="S531C7B28ABF27600" xml:space="preserve">
+    <value>Débloqué</value>
+  </data>
+  <data name="S53AADE77CD69A77B" xml:space="preserve">
+    <value>Colonnes</value>
+  </data>
+  <data name="S53AD6F999B1F062F" xml:space="preserve">
+    <value>Échec de la sauvegarde</value>
+  </data>
+  <data name="S54E8726E32A86885" xml:space="preserve">
+    <value>{0} a été supprimé et son suivi bloqué. Débloquez-le dans les paramètres pour reprendre le suivi.</value>
+  </data>
+  <data name="S5524E59B92D9ADCD" xml:space="preserve">
+    <value>Choisissez la langue de XA Database. Les données du jeu et des personnages conservent leurs noms d’origine.</value>
+  </data>
+  <data name="S55988E28A4E8720A" xml:space="preserve">
+    <value>Tout réduire</value>
+  </data>
+  <data name="S5755F23F674BD5DA" xml:space="preserve">
+    <value>Maître de compagnie</value>
+  </data>
+  <data name="S5891F2684B4BF803" xml:space="preserve">
+    <value>Ajoute une recherche d’objet XA aux menus contextuels d’inventaire compatibles et recherche l’objet exact dans XA Database.</value>
+  </data>
+  <data name="S58E7D7F6E1662598" xml:space="preserve">
+    <value>Arsenal - Main secondaire</value>
+  </data>
+  <data name="S58EB9032E3BB83F0" xml:space="preserve">
+    <value>Gauche</value>
+  </data>
+  <data name="S5A33F8409E586D79" xml:space="preserve">
+    <value>Enregistre à la fermeture des fenêtres prises en charge. Les changements d’inventaire actualisent toujours la mémoire ; ce réglage contrôle les sauvegardes sur disque déclenchées par la fermeture.</value>
+  </data>
+  <data name="S5B4C12FBF94BF1C1" xml:space="preserve">
+    <value>ID de CL</value>
+  </data>
+  <data name="S5B74691D55D47B39" xml:space="preserve">
+    <value>L’EXP du niveau actuel est indisponible dans cet instantané. Actualisez et enregistrez en étant connecté à ce personnage.</value>
+  </data>
+  <data name="S5C2018499FDF1500" xml:space="preserve">
+    <value>{0} a été supprimé et bloqué.</value>
+  </data>
+  <data name="S5D28A90F4498A814" xml:space="preserve">
+    <value>en échec</value>
+  </data>
+  <data name="S5D8CF52C1C4EC7CA" xml:space="preserve">
+    <value>Exemple d’utilisation (C#)</value>
+  </data>
+  <data name="S5DED1555FAF8F9E5" xml:space="preserve">
+    <value>quick_check n’a renvoyé aucune ligne.</value>
+  </data>
+  <data name="S5E43BDA04CBE18C9" xml:space="preserve">
+    <value>Notification Echo</value>
+  </data>
+  <data name="S5E5F27DEE7512C5E" xml:space="preserve">
+    <value>[XA.DB TASK] Fenêtre ouverte : {0} / {1}</value>
+  </data>
+  <data name="S5EB0FC10F3E55510" xml:space="preserve">
+    <value>Sacoche chocobo 1</value>
+  </data>
+  <data name="S5F4A69C07975E1AA" xml:space="preserve">
+    <value>{0:F1}%</value>
+  </data>
+  <data name="S5FDA232AA9376960" xml:space="preserve">
+    <value>Sacoche chocobo supplémentaire 1</value>
+  </data>
+  <data name="S605C668DF84BCCAE" xml:space="preserve">
+    <value>la liste des membres appartient à une compagnie libre inconnue ou différente</value>
+  </data>
+  <data name="S62212484A010D609" xml:space="preserve">
+    <value>l’actualisation de la liste de téléportation n’est pas prête</value>
+  </data>
+  <data name="S62DA74D0E1AC5A15" xml:space="preserve">
+    <value>Échec du contrôle</value>
+  </data>
+  <data name="S63309DFF733861CB" xml:space="preserve">
+    <value>Désactivé par défaut. XA Database conserve les 50 dernières lignes du journal des tâches en mémoire uniquement pour cette session du plugin.</value>
+  </data>
+  <data name="S643B875F91589E9B" xml:space="preserve">
+    <value>Activer l’historique d’enregistrement pour cette session</value>
+  </data>
+  <data name="S648120E50128CE4B" xml:space="preserve">
+    <value>L’identité de CL enregistrée a changé ou est incomplète. Actualisez le tableau de bord et réessayez.</value>
+  </data>
+  <data name="S6483AFB893DF7A10" xml:space="preserve">
+    <value>Tous les canaux utilisent le préfixe "XA.Database.".</value>
+  </data>
+  <data name="S64DC43DBD268266C" xml:space="preserve">
+    <value>Immeuble d’appartements</value>
+  </data>
+  <data name="S64F9F54E398A68A7" xml:space="preserve">
+    <value>Aucune donnée de collection. Cliquez sur Actualiser + Enregistrer pour lancer le relevé.</value>
+  </data>
+  <data name="S652BCC3A47842889" xml:space="preserve">
+    <value>Objet</value>
+  </data>
+  <data name="S65A44DF709DACDDA" xml:space="preserve">
+    <value>{0}  ({1}/{2} — {3:F0}%)</value>
+  </data>
+  <data name="S65FBA0E4E7988077" xml:space="preserve">
+    <value>Sauvegarde manuelle</value>
+  </data>
+  <data name="S66165E484B3957E6" xml:space="preserve">
+    <value>L’enregistrement automatique est actif.</value>
+  </data>
+  <data name="S668BE2B6F9F431AC" xml:space="preserve">
+    <value>Indisponible sur cette version du jeu ou de Dalamud - les résumés au survol restent disponibles dans l’onglet Recherche.</value>
+  </data>
+  <data name="S671F419BF85C14C4" xml:space="preserve">
+    <value>Contrat IPC v{0} — les données JSON structurées contiennent leurs propres champs de version.</value>
+  </data>
+  <data name="S672772570FB3B9BD" xml:space="preserve">
+    <value>Effacer l’historique d’enregistrement</value>
+  </data>
+  <data name="S67B696468610B879" xml:space="preserve">
+    <value>Tableau de bord</value>
+  </data>
+  <data name="S67BCB5484E24045A" xml:space="preserve">
+    <value>Bonus</value>
+  </data>
+  <data name="S682FF08C1DD91C29" xml:space="preserve">
+    <value>Sacoche chocobo supplémentaire 2</value>
+  </data>
+  <data name="S686CE436123F0622" xml:space="preserve">
+    <value>Intervalle de {0} min</value>
+  </data>
+  <data name="S68A4FB04C92888AA" xml:space="preserve">
+    <value>Copier l’historique d’enregistrement</value>
+  </data>
+  <data name="S68B3F4BFF6DE90AE" xml:space="preserve">
+    <value>Ouvrir le dossier</value>
+  </data>
+  <data name="S68FA606EF31A34A9" xml:space="preserve">
+    <value>{0}
+Cristal d’âme observé dans l’inventaire ou l’équipement porté par ce personnage.</value>
+  </data>
+  <data name="S6B632DECB6D981B6" xml:space="preserve">
+    <value>CID</value>
+  </data>
+  <data name="S6BE1E8701C26E2E1" xml:space="preserve">
+    <value>Désactivé — tous les personnages de XA Database sont visibles.</value>
+  </data>
+  <data name="S6CAC174B20EED633" xml:space="preserve">
+    <value>La progression d’EXP est affichée pour les classes et jobs disponibles.</value>
+  </data>
+  <data name="S6D4037A75F32C071" xml:space="preserve">
+    <value>Les requêtes d’éthérites lisent la dernière observation, sans actualisation ni téléportation. False peut aussi signifier inconnu, non collecté, masqué ou sans propriétaire actif. Consultez known/capturedUtc dans le JSON pour distinguer des données indisponibles d’une liste connue sans cette destination. Les accès enregistrés peuvent être périmés ; un ID d’éthérite de logement partagé correspond à toute destination portant cet ID.</value>
+  </data>
+  <data name="S6E0CA8814D4969C9" xml:space="preserve">
+    <value>Aucune donnée de compagnie libre trouvée pour ce personnage.</value>
+  </data>
+  <data name="S6E2BE98D70C994BC" xml:space="preserve">
+    <value>Ventes des servants</value>
+  </data>
+  <data name="S6E7E3FC8E8CA98FE" xml:space="preserve">
+    <value>Instantané enregistré pour {0} @ {1}</value>
+  </data>
+  <data name="S6EDC6879BEB0F393" xml:space="preserve">
+    <value>Respecter les exclusions d’AutoRetainer</value>
+  </data>
+  <data name="S6EFCB202E938457F" xml:space="preserve">
+    <value>Le personnage enregistré ou la CL sélectionnés ont changé. Actualisez le tableau de bord et réessayez.</value>
+  </data>
+  <data name="S6FEE88179FD7274A" xml:space="preserve">
+    <value>La sauvegarde à la déconnexion a utilisé le dernier cache collecté, car le personnage actuel était déjà déchargé ; la date de fraîcheur de l’instantané n’a pas été renouvelée.</value>
+  </data>
+  <data name="S702A2F55C4A6B92A" xml:space="preserve">
+    <value>Occupés / Total</value>
+  </data>
+  <data name="S70627669605E0A26" xml:space="preserve">
+    <value>Recherche d’objets</value>
+  </data>
+  <data name="S70D5B5EA9CA0A258" xml:space="preserve">
+    <value>Récolte</value>
+  </data>
+  <data name="S712DA63171E0C9DE" xml:space="preserve">
+    <value>Débloquer</value>
+  </data>
+  <data name="S7143F82330DF04E4" xml:space="preserve">
+    <value>Points de CL</value>
+  </data>
+  <data name="S71AE0714161A9498" xml:space="preserve">
+    <value>le gestionnaire de la fenêtre du journal n’est pas prêt</value>
+  </data>
+  <data name="S71B1C74C486A5DCF" xml:space="preserve">
+    <value>Sacoche chocobo</value>
+  </data>
+  <data name="S71EEEA390FA8E110" xml:space="preserve">
+    <value>Sacs</value>
+  </data>
+  <data name="S72FA4473E6BE82AC" xml:space="preserve">
+    <value>Sacoche chocobo supplémentaire</value>
+  </data>
+  <data name="S739E9786026D87D7" xml:space="preserve">
+    <value>Liste des personnages exclus du suivi</value>
+  </data>
+  <data name="S74A883A037BC227F" xml:space="preserve">
+    <value>Paramètres</value>
+  </data>
+  <data name="S74E5736F593F1F7C" xml:space="preserve">
+    <value>le conteneur de monnaies n’est pas chargé</value>
+  </data>
+  <data name="S75081B593D15CF6E" xml:space="preserve">
+    <value>Désactivé</value>
+  </data>
+  <data name="S758F487FE8E9FCC5" xml:space="preserve">
+    <value>Inventaire</value>
+  </data>
+  <data name="S76757A198361CD6F" xml:space="preserve">
+    <value>Dernière vérification : {0} UTC</value>
+  </data>
+  <data name="S76988DD53306012C" xml:space="preserve">
+    <value>Mission actuelle</value>
+  </data>
+  <data name="S76F5AD6722C4FC79" xml:space="preserve">
+    <value>Logements</value>
+  </data>
+  <data name="S77C25F89EDB3A236" xml:space="preserve">
+    <value>Le suivi de ce personnage est bloqué. Retirez-le de la liste de blocage dans les paramètres pour le reprendre.</value>
+  </data>
+  <data name="S785FF7072D776EF4" xml:space="preserve">
+    <value>Aucune donnée de servant disponible.</value>
+  </data>
+  <data name="S78AE647DC5544D22" xml:space="preserve">
+    <value>Monde</value>
+  </data>
+  <data name="S78B72E20746EB54D" xml:space="preserve">
+    <value>Journal des tâches XA DB</value>
+  </data>
+  <data name="S78DFD091DE30566A" xml:space="preserve">
+    <value>Aut. mandats</value>
+  </data>
+  <data name="S7936FC49B928F73E" xml:space="preserve">
+    <value>(Vue d’ensemble)</value>
+  </data>
+  <data name="S7949B58313E57F0C" xml:space="preserve">
+    <value>Tous les résultats correspondants</value>
+  </data>
+  <data name="S795415C55BAF7FF2" xml:space="preserve">
+    <value>XA Database v{0} — {1} canaux IPC enregistrés</value>
+  </data>
+  <data name="S79689782061DEC13" xml:space="preserve">
+    <value>Emplacement</value>
+  </data>
+  <data name="S797CEA614A74E8AE" xml:space="preserve">
+    <value>x{0:N0}</value>
+  </data>
+  <data name="S7A33CB497CA4B0CD" xml:space="preserve">
+    <value>Aucune ancienne ligne de personnage trouvée à importer.</value>
+  </data>
+  <data name="S7A9ED8ABF1F3B65C" xml:space="preserve">
+    <value>Enregistrement automatique</value>
+  </data>
+  <data name="S7AFBCC671BB57FC7" xml:space="preserve">
+    <value>Phys. {0}  Mental {1}  Tact. {2}</value>
+  </data>
+  <data name="S7C6DD5071A2AB51B" xml:space="preserve">
+    <value>DPS magique à distance</value>
+  </data>
+  <data name="S7DDB44D8A533A753" xml:space="preserve">
+    <value>à l’instant</value>
+  </data>
+  <data name="S7E172801E508DA80" xml:space="preserve">
+    <value>Chemin absolu de xa.db</value>
+  </data>
+  <data name="S7E2026FB03F67459" xml:space="preserve">
+    <value>Vous utilisez une ancienne base de données.</value>
+  </data>
+  <data name="S7E78D0A004E26AC9" xml:space="preserve">
+    <value>Ouvre XA Database au chargement du plugin et à la connexion du personnage.</value>
+  </data>
+  <data name="S7E7E49EADBB41ADC" xml:space="preserve">
+    <value>Supprimer ({0})</value>
+  </data>
+  <data name="S7ECDBFEE6D1CE285" xml:space="preserve">
+    <value>Aucun résultat n’a été trouvé.</value>
+  </data>
+  <data name="S7F149C0A3434A1BC" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S7F1E323B6272C620" xml:space="preserve">
+    <value>Saine</value>
+  </data>
+  <data name="S7F36639E6C55C0E4" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S803B341E8F8F1C12" xml:space="preserve">
+    <value>A:{0} O:{1} D:{2} E:{3}</value>
+  </data>
+  <data name="S80642E10D85E4D7C" xml:space="preserve">
+    <value>Nom de la compagnie libre actuelle</value>
+  </data>
+  <data name="S806A92F7904E36C4" xml:space="preserve">
+    <value>Contrôle de lecture/écriture de la base réussi.</value>
+  </data>
+  <data name="S80D2E18C7DA9F0BE" xml:space="preserve">
+    <value>Requêtes</value>
+  </data>
+  <data name="S80E8BFB2C2E94921" xml:space="preserve">
+    <value>il y a {0}m</value>
+  </data>
+  <data name="S820A3236DFFB92C2" xml:space="preserve">
+    <value>Afficher la version dans le titre de la fenêtre</value>
+  </data>
+  <data name="S826EE60777A292CF" xml:space="preserve">
+    <value>XA Database v{0}</value>
+  </data>
+  <data name="S836571F23070C0C3" xml:space="preserve">
+    <value>Compagnie libre</value>
+  </data>
+  <data name="S83663FDFBBED7D6A" xml:space="preserve">
+    <value>Les données de CL enregistrées contiennent des identités contradictoires. La réinitialisation a été annulée.</value>
+  </data>
+  <data name="S83C59C259ABE3D4D" xml:space="preserve">
+    <value>Maintenez Ctrl+Shift et cliquez pour supprimer {0} @ {1} et bloquer son suivi.
+CID: {2}
+Débloquez-le dans les paramètres pour reprendre le suivi.</value>
+  </data>
+  <data name="S83F0E02D70F1FEF0" xml:space="preserve">
+    <value>Ouvrez puis fermez une sonnette pour charger les données des servants.</value>
+  </data>
+  <data name="S84B52E6E0DC000ED" xml:space="preserve">
+    <value>[XA.DB TASK] {0} personnages importés depuis les anciennes tables et {1} instantanés existants plus sûrs conservés avant leur suppression.</value>
+  </data>
+  <data name="S852DB814C30CACC0" xml:space="preserve">
+    <value>{0} personnage(s) supprimé(s) et leur suivi bloqué. Débloquez-les dans les paramètres pour reprendre le suivi.</value>
+  </data>
+  <data name="S852ED02F998DD412" xml:space="preserve">
+    <value>Le suivi de ce personnage est bloqué. Retirez-le de la liste de blocage dans les paramètres pour le reprendre.</value>
+  </data>
+  <data name="S853F339DF46F0A58" xml:space="preserve">
+    <value>Suppression refusée : impossible de créer une sauvegarde de la base.</value>
+  </data>
+  <data name="S855A3FA6112332ED" xml:space="preserve">
+    <value>Gils du coffre de compagnie remis à 0 pour {0} personnage(s) enregistré(s). Ouvrez le coffre pour les collecter à nouveau.</value>
+  </data>
+  <data name="S85E27073CA94E136" xml:space="preserve">
+    <value>Accepte uint aetheryteId ; vérifie la dernière liste connue du propriétaire actuellement connecté, indépendamment du personnage sélectionné dans l’interface</value>
+  </data>
+  <data name="S85EC36BE2B0206C2" xml:space="preserve">
+    <value>Progression de l’épopée ({0}/{1})</value>
+  </data>
+  <data name="S86DB9BC63F5AFA74" xml:space="preserve">
+    <value>Aucune donnée de vaisseau ou de sous-marin disponible.</value>
+  </data>
+  <data name="S883361D5D682A157" xml:space="preserve">
+    <value>Droite</value>
+  </data>
+  <data name="S88FACAB79F71E893" xml:space="preserve">
+    <value>Aéronefs / Sous-marins</value>
+  </data>
+  <data name="S8945C2A3FCA746A8" xml:space="preserve">
+    <value>Récolteur</value>
+  </data>
+  <data name="S8A3C304DD1C2381A" xml:space="preserve">
+    <value>Autres personnages :</value>
+  </data>
+  <data name="S8AF956F9FD6030F7" xml:space="preserve">
+    <value>Échec du contrôle de la base : {0}</value>
+  </data>
+  <data name="S8B37596097474CAB" xml:space="preserve">
+    <value>Rechercher des objets chez tous les personnages...</value>
+  </data>
+  <data name="S8C390FC9B9A05E4D" xml:space="preserve">
+    <value>Grande compagnie</value>
+  </data>
+  <data name="S8C957B615C000EC7" xml:space="preserve">
+    <value>Dernière observation : {0} UTC. L’accès aux logements peut changer.</value>
+  </data>
+  <data name="S8CA602145D13993B" xml:space="preserve">
+    <value>Emplacements :</value>
+  </data>
+  <data name="S8CD8E0AEC1823106" xml:space="preserve">
+    <value>Activer le journal des tâches pour cette session</value>
+  </data>
+  <data name="S8D12B702F0536B92" xml:space="preserve">
+    <value>Échec de la sauvegarde de l’instantané : {0}</value>
+  </data>
+  <data name="S8DACF2E422965C3D" xml:space="preserve">
+    <value>En visite sur {0} (Monde d’origine : {1}).</value>
+  </data>
+  <data name="S8E37953D23DACA5F" xml:space="preserve">
+    <value>Valeur</value>
+  </data>
+  <data name="S8E6A6CCA7AAE1D1E" xml:space="preserve">
+    <value>Étape</value>
+  </data>
+  <data name="S8E720885AEEB6B2D" xml:space="preserve">
+    <value>Instantané de la base : {0}</value>
+  </data>
+  <data name="S8E80C529A5DB2577" xml:space="preserve">
+    <value>Anciennes données de CL au format Name|Tag|Points|Rank pour la compatibilité</value>
+  </data>
+  <data name="S8F49852F940E97B4" xml:space="preserve">
+    <value>Renvoie les dernières données d’éthérites en JSON pour tous les personnages enregistrés visibles et le propriétaire actuellement connecté</value>
+  </data>
+  <data name="S8F5DE833433F41F2" xml:space="preserve">
+    <value>Orchestrion</value>
+  </data>
+  <data name="S8F7B9CFDBEE1E0A3" xml:space="preserve">
+    <value>Rechercher un objet</value>
+  </data>
+  <data name="S8F8D97D96A8ED13B" xml:space="preserve">
+    <value>CSV global exporté pour {0} personnages</value>
+  </data>
+  <data name="S9118F978E38C3A8A" xml:space="preserve">
+    <value>DPS magique à distance</value>
+  </data>
+  <data name="S916D58222506FD4C" xml:space="preserve">
+    <value>Coiffeuse mirage</value>
+  </data>
+  <data name="S91DA9626894C82DD" xml:space="preserve">
+    <value>Stocké</value>
+  </data>
+  <data name="S920E413C7D411B61" xml:space="preserve">
+    <value>État</value>
+  </data>
+  <data name="S92340695899BD2D8" xml:space="preserve">
+    <value>Actif</value>
+  </data>
+  <data name="S93601368FCC03824" xml:space="preserve">
+    <value>Sauvegarde de l’instantané ignorée, car la vue d’un personnage enregistré est active.</value>
+  </data>
+  <data name="S9364D6EDC9C8CDB1" xml:space="preserve">
+    <value>Aucun personnage n’est bloqué.</value>
+  </data>
+  <data name="S9450D833FA7707C7" xml:space="preserve">
+    <value>Utilitaires</value>
+  </data>
+  <data name="S9489390AF58BFDD4" xml:space="preserve">
+    <value>Faveur</value>
+  </data>
+  <data name="S9498B8226C134D15" xml:space="preserve">
+    <value>la liste des membres de compagnie libre n’est pas chargée</value>
+  </data>
+  <data name="S9509D8DE0EED2389" xml:space="preserve">
+    <value>le gestionnaire de servants n’est pas prêt</value>
+  </data>
+  <data name="S955BF878F88C8B2F" xml:space="preserve">
+    <value>Actualisation manuelle</value>
+  </data>
+  <data name="S96276AF7B2E4B197" xml:space="preserve">
+    <value>Indisponible - tous les personnages sont affichés jusqu’à ce que l’IPC AutoRetainer soit prêt.</value>
+  </data>
+  <data name="S96C413A437B0EF16" xml:space="preserve">
+    <value>Tableau de bord interpersonnages</value>
+  </data>
+  <data name="S96E38E17EB18192D" xml:space="preserve">
+    <value>Saisissez au moins 2 caractères pour rechercher.</value>
+  </data>
+  <data name="S9713A19874F0AEDA" xml:space="preserve">
+    <value>Sigle de CL</value>
+  </data>
+  <data name="S971BC2700A186A8C" xml:space="preserve">
+    <value>Avertissements : {0}</value>
+  </data>
+  <data name="S97217056314E4E3D" xml:space="preserve">
+    <value>Total des gils de tous les servants</value>
+  </data>
+  <data name="S97948DFAFA91968A" xml:space="preserve">
+    <value>Mascottes</value>
+  </data>
+  <data name="S97E55078F6B87EFC" xml:space="preserve">
+    <value>Inventaire 4</value>
+  </data>
+  <data name="S97F1848D17CB68CE" xml:space="preserve">
+    <value>CSV exporté pour {0}</value>
+  </data>
+  <data name="S9834A14AB9BCAA0F" xml:space="preserve">
+    <value>partiel</value>
+  </data>
+  <data name="S987A1C5A0E17C80D" xml:space="preserve">
+    <value>le contexte du joueur pour la liste de téléportation n’est pas prêt</value>
+  </data>
+  <data name="S98F7D5C0A10E1ED4" xml:space="preserve">
+    <value>Effacer la recherche exacte</value>
+  </data>
+  <data name="S997922DD3C5AA112" xml:space="preserve">
+    <value>Instantané non enregistré : le suivi du personnage est bloqué.</value>
+  </data>
+  <data name="S99AF6606FF9D6CD5" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="S99C577EE1073B92F" xml:space="preserve">
+    <value>Ouvrir la fenêtre XA Database (alias)</value>
+  </data>
+  <data name="S9A1392EA28AA061D" xml:space="preserve">
+    <value>Sacoche chocobo 2</value>
+  </data>
+  <data name="S9A1AE78E1DAE970C" xml:space="preserve">
+    <value>les données de job du joueur ne sont pas chargées</value>
+  </data>
+  <data name="S9A6E12C4DEC2A93D" xml:space="preserve">
+    <value>Disciples de la terre</value>
+  </data>
+  <data name="S9BB0DFCBD9579255" xml:space="preserve">
+    <value>Ouvert : {0}</value>
+  </data>
+  <data name="S9D58D099BBDD310C" xml:space="preserve">
+    <value>x{0}</value>
+  </data>
+  <data name="S9D6322C1F4D9D3F3" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="S9D76144A3E2642B6" xml:space="preserve">
+    <value>(en ligne / total)</value>
+  </data>
+  <data name="S9E6B716D97B704E2" xml:space="preserve">
+    <value>Masque les personnages absents ou exclus dans AutoRetainer dans les vues interpersonnages, les totaux, les recherches, l’IPC et les exports globaux. Les données XA enregistrées ne sont pas supprimées.</value>
+  </data>
+  <data name="S9E86248CF2351E38" xml:space="preserve">
+    <value>Jalon</value>
+  </data>
+  <data name="S9EC602358BBD02A3" xml:space="preserve">
+    <value>Aucune vérification de l’état de la base de données n’a encore été enregistrée.</value>
+  </data>
+  <data name="S9F51D4A665936F28" xml:space="preserve">
+    <value>Arsenal - Collier</value>
+  </data>
+  <data name="S9F5B023A413A7D07" xml:space="preserve">
+    <value>Tout développer</value>
+  </data>
+  <data name="S9F9FEADE761D22F3" xml:space="preserve">
+    <value>Collections</value>
+  </data>
+  <data name="SA0F7892F5D452CA2" xml:space="preserve">
+    <value>Dernière observation</value>
+  </data>
+  <data name="SA1794783AAB72D20" xml:space="preserve">
+    <value>Hors ligne</value>
+  </data>
+  <data name="SA1868771C2BB703D" xml:space="preserve">
+    <value>[XA.DB TASK] Échec de l’importation des anciennes données : {0}</value>
+  </data>
+  <data name="SA2121F16853860BC" xml:space="preserve">
+    <value>La sauvegarde de l’instantané n’a pas été mise en attente, car la demande n’appartient à aucun personnage connecté.</value>
+  </data>
+  <data name="SA28C0B434AC17106" xml:space="preserve">
+    <value>Sélectionner {0} @ {1}
+CID : {2}</value>
+  </data>
+  <data name="SA2BB34780AF80CF9" xml:space="preserve">
+    <value>Maître</value>
+  </data>
+  <data name="SA2F0DB545036B94D" xml:space="preserve">
+    <value>XASlave</value>
+  </data>
+  <data name="SA3E5F172F82C2317" xml:space="preserve">
+    <value>Définit le nombre de personnages affichés dans l’infobulle. Les instantanés les plus récents de `xa.db` sont affichés en premier.</value>
+  </data>
+  <data name="SA3F34A20146A0680" xml:space="preserve">
+    <value>Occupation de l’inventaire</value>
+  </data>
+  <data name="SA4130D7D2C3A137F" xml:space="preserve">
+    <value>Rang</value>
+  </data>
+  <data name="SA424E33D90931D1E" xml:space="preserve">
+    <value>Verrouillé</value>
+  </data>
+  <data name="SA491A33C72CD4D18" xml:space="preserve">
+    <value>Soigneur</value>
+  </data>
+  <data name="SA4D50FB854036548" xml:space="preserve">
+    <value>Partiel</value>
+  </data>
+  <data name="SA4FE65264EF7DBB3" xml:space="preserve">
+    <value>Langue</value>
+  </data>
+  <data name="SA574AACE826263DE" xml:space="preserve">
+    <value>Jalons de l’épopée</value>
+  </data>
+  <data name="SA5B0296939B206E1" xml:space="preserve">
+    <value>Affiche les quantités d’objets possédés relevées par XA et leurs emplacements récents chez les personnages dans les infobulles du jeu. Le même résumé apparaît au survol dans l’onglet Recherche.</value>
+  </data>
+  <data name="SA5F35A892DF946EC" xml:space="preserve">
+    <value>les gestionnaires de collection du joueur ne sont pas prêts</value>
+  </data>
+  <data name="SA61A3CABF1C81876" xml:space="preserve">
+    <value>Arsenal - Pieds</value>
+  </data>
+  <data name="SA6694466BC38DF28" xml:space="preserve">
+    <value>Aucune identité de CL enregistrée disponible.</value>
+  </data>
+  <data name="SA688D83AE8586526" xml:space="preserve">
+    <value>HQ</value>
+  </data>
+  <data name="SA8494C12F2243903" xml:space="preserve">
+    <value>Dégradé</value>
+  </data>
+  <data name="SA862C65B8647E545" xml:space="preserve">
+    <value>Sauvegarde de l’instantané ignorée, car les données de déconnexion en cache n’ont pas de date d’actualisation en direct fiable.</value>
+  </data>
+  <data name="SA8A06E4A5695553C" xml:space="preserve">
+    <value>Zone</value>
+  </data>
+  <data name="SA8AAFEAEFEBEBFEB" xml:space="preserve">
+    <value>Le suivi du personnage est bloqué. Retirez-le de la liste de blocage du suivi pour l’enregistrer à nouveau.</value>
+  </data>
+  <data name="SA8E05CD7F798AF14" xml:space="preserve">
+    <value>Entrez dans l’atelier de compagnie libre en jeu, puis cliquez sur Actualiser + Enregistrer.</value>
+  </data>
+  <data name="SA959E6F6ECA81D04" xml:space="preserve">
+    <value>Arsenal - Mains</value>
+  </data>
+  <data name="SA988B37F49A349A0" xml:space="preserve">
+    <value>Arsenal - Bague</value>
+  </data>
+  <data name="SA9BE9C3E9AB66E18" xml:space="preserve">
+    <value>Qté</value>
+  </data>
+  <data name="SA9D5371006FE45F8" xml:space="preserve">
+    <value>Aucune entrée dans l’historique des sauvegardes.</value>
+  </data>
+  <data name="SA9F1E35C9FE5517A" xml:space="preserve">
+    <value>Ajouter la recherche d’objet au menu contextuel de l’inventaire</value>
+  </data>
+  <data name="SAA3F5DEBF5EB6E68" xml:space="preserve">
+    <value>Afficher le personnage :</value>
+  </data>
+  <data name="SAB0171CA0494D441" xml:space="preserve">
+    <value>Inactif</value>
+  </data>
+  <data name="SAB2882C86465B1DA" xml:space="preserve">
+    <value>TOTAL</value>
+  </data>
+  <data name="SAB3AF211E9EEBBEC" xml:space="preserve">
+    <value>Membres de CL</value>
+  </data>
+  <data name="SAB6378F0885BFB60" xml:space="preserve">
+    <value>Nv</value>
+  </data>
+  <data name="SABB200F25D1FB014" xml:space="preserve">
+    <value>Récapitulatifs d’inventaire</value>
+  </data>
+  <data name="SABB2E54884775F3C" xml:space="preserve">
+    <value>Détail : {0}</value>
+  </data>
+  <data name="SAC7A6A60D24F99F6" xml:space="preserve">
+    <value>  Aucune vente au marché.</value>
+  </data>
+  <data name="SACA1325D67104EA6" xml:space="preserve">
+    <value>Activer l’infobulle de localisation des objets</value>
+  </data>
+  <data name="SAD617A0FDD57E3F4" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="SAD8B5B29358AFA5A" xml:space="preserve">
+    <value>Tâche</value>
+  </data>
+  <data name="SADDD098B139F1CFF" xml:space="preserve">
+    <value>Chargement initial</value>
+  </data>
+  <data name="SADEDC646019442F1" xml:space="preserve">
+    <value>Artisan</value>
+  </data>
+  <data name="SAE5F833FA701EC8D" xml:space="preserve">
+    <value>[XA.DB TASK] Échec de la suppression globale : {0}</value>
+  </data>
+  <data name="SAEB5A6A9785A3CC1" xml:space="preserve">
+    <value>{0} a été relevé avec un avertissement : {1}.</value>
+  </data>
+  <data name="SAEF7DE28D52977F1" xml:space="preserve">
+    <value>Serveur</value>
+  </data>
+  <data name="SAF888094231C6561" xml:space="preserve">
+    <value>Maintenez Ctrl+Shift pour autoriser la suppression de {0}.</value>
+  </data>
+  <data name="SB0B9FE24FFA96291" xml:space="preserve">
+    <value>Manuel</value>
+  </data>
+  <data name="SB0F730C3E78A1EB2" xml:space="preserve">
+    <value>Éthérites</value>
+  </data>
+  <data name="SB12E2712E9E99A3B" xml:space="preserve">
+    <value>Emplacement de la propriété de CL</value>
+  </data>
+  <data name="SB1F76909EFB5D36B" xml:space="preserve">
+    <value>Aucun addon suivi n’est actuellement ouvert.</value>
+  </data>
+  <data name="SB2800D263D727654" xml:space="preserve">
+    <value>  L’occupation compte les emplacements physiques ; les pièces de tenues stockées apparaissent comme des objets distincts.</value>
+  </data>
+  <data name="SB2BFEB1B9ADA2E3D" xml:space="preserve">
+    <value>Échec de la suppression : {0}</value>
+  </data>
+  <data name="SB318E37E09357EB7" xml:space="preserve">
+    <value>Quêtes en cours</value>
+  </data>
+  <data name="SB34D7B18C0DBEE86" xml:space="preserve">
+    <value>Annuler la suppression multiple</value>
+  </data>
+  <data name="SB39E4A4790298D90" xml:space="preserve">
+    <value>[XA.DB TASK] Déclenchement à la fermeture : {0} / {1}</value>
+  </data>
+  <data name="SB3C01D8CCBED5270" xml:space="preserve">
+    <value>aucun conteneur d’inventaire cohérent n’est lisible</value>
+  </data>
+  <data name="SB3F76A175A725BD3" xml:space="preserve">
+    <value>{0} éthérites dans le catalogue ; état de collecte inconnu.</value>
+  </data>
+  <data name="SB4777CCC172FB07E" xml:space="preserve">
+    <value>CL</value>
+  </data>
+  <data name="SB502B407719D0563" xml:space="preserve">
+    <value>Cristaux</value>
+  </data>
+  <data name="SB552B02D742811C9" xml:space="preserve">
+    <value>Vider toutes les tables et recommencer</value>
+  </data>
+  <data name="SB59019D8F40E7908" xml:space="preserve">
+    <value>DPS à distance</value>
+  </data>
+  <data name="SB613C01692CF23F5" xml:space="preserve">
+    <value>Sociétés alliées</value>
+  </data>
+  <data name="SB764CDC0EAB71374" xml:space="preserve">
+    <value>Inconnu</value>
+  </data>
+  <data name="SB78B07226640BD2E" xml:space="preserve">
+    <value>Ouvrez la liste des ventes d’un servant pour relever ses offres du marché.</value>
+  </data>
+  <data name="SB80380DD3DDB3EC1" xml:space="preserve">
+    <value>Échec de la suppression globale : {0}</value>
+  </data>
+  <data name="SB867DAB544C4E5F7" xml:space="preserve">
+    <value>  Enregistré comme vide.</value>
+  </data>
+  <data name="SB8DE8E60AD9E726A" xml:space="preserve">
+    <value>Intervalle (minutes)</value>
+  </data>
+  <data name="SB9D80D581212AD1A" xml:space="preserve">
+    <value>Ouvrir la fenêtre XA Database</value>
+  </data>
+  <data name="SBA45470FE0E22ABC" xml:space="preserve">
+    <value>La surveillance des fenêtres n’a pas pu collecter les données à la fermeture de {0}.</value>
+  </data>
+  <data name="SBA691BA042BCEDD9" xml:space="preserve">
+    <value>indisponible</value>
+  </data>
+  <data name="SBAADDF70FB5D432B" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="SBAE22B4F08D82B59" xml:space="preserve">
+    <value>Recherche d’objet exacte : {0}</value>
+  </data>
+  <data name="SBB18B95A3B1F6A33" xml:space="preserve">
+    <value>Recherche dans les inventaires, les servants, les sacoches, le bahut et la coiffeuse mirage de tous les personnages enregistrés.</value>
+  </data>
+  <data name="SBB5153D6568D6F9E" xml:space="preserve">
+    <value>Aucune donnée d’épopée. Cliquez sur Actualiser + Enregistrer pour lancer le relevé.</value>
+  </data>
+  <data name="SBBE5A18AE4D74103" xml:space="preserve">
+    <value>{0} personnages importés depuis les anciennes données, {1} instantanés existants plus sûrs conservés et anciennes tables supprimées.</value>
+  </data>
+  <data name="SBC8C83215FD632BB" xml:space="preserve">
+    <value>DPS physique à distance</value>
+  </data>
+  <data name="SBD07E6A93FEEC1A8" xml:space="preserve">
+    <value>Propriété</value>
+  </data>
+  <data name="SBDD254B65BAAC169" xml:space="preserve">
+    <value>Composition</value>
+  </data>
+  <data name="SBE302FBE8D2665C1" xml:space="preserve">
+    <value>{0} @ {1}
+CID : {2}</value>
+  </data>
+  <data name="SBEE96D7D9CC73E10" xml:space="preserve">
+    <value>Membres de CL</value>
+  </data>
+  <data name="SC0086F23DCDDCDDA" xml:space="preserve">
+    <value>Atelier</value>
+  </data>
+  <data name="SC00A0EC37FE95916" xml:space="preserve">
+    <value>Arsenal</value>
+  </data>
+  <data name="SC03A80AD728B58F9" xml:space="preserve">
+    <value>Objets des inventaires des servants ({0} distincts, {1} au total)</value>
+  </data>
+  <data name="SC0B21FB164DEEFC9" xml:space="preserve">
+    <value>Tank</value>
+  </data>
+  <data name="SC107EB2D7191EEAC" xml:space="preserve">
+    <value>le gestionnaire de téléportation n’est pas prêt</value>
+  </data>
+  <data name="SC208ED8EADE47B2E" xml:space="preserve">
+    <value>{0}
+La classe n’est pas débloquée.</value>
+  </data>
+  <data name="SC25F85967D4C3D73" xml:space="preserve">
+    <value>il y a {0}h {1}m</value>
+  </data>
+  <data name="SC2E11723919F5E0E" xml:space="preserve">
+    <value>Niveau {0} : {1:N0} / {2:N0} EXP
+Relevé : {3}</value>
+  </data>
+  <data name="SC4DC8A3877A429EB" xml:space="preserve">
+    <value>Équipé</value>
+  </data>
+  <data name="SC52FF5EA803D5775" xml:space="preserve">
+    <value>Effacer la sélection</value>
+  </data>
+  <data name="SC65D265A9C88ECAC" xml:space="preserve">
+    <value>Vérifier l’état de la base de données</value>
+  </data>
+  <data name="SC6E26D849FA4605D" xml:space="preserve">
+    <value>{0}
+Cristal d’âme introuvable. Le job n’est pas débloqué.</value>
+  </data>
+  <data name="SC73044BDFF3114B3" xml:space="preserve">
+    <value>Aucune entrée dans le journal des tâches.</value>
+  </data>
+  <data name="SC73223506E8427EB" xml:space="preserve">
+    <value>  Aucune donnée d’inventaire — appelez ce servant à une sonnette.</value>
+  </data>
+  <data name="SC7B8066B8698C156" xml:space="preserve">
+    <value>Échec de l’importation des anciennes données : {0}</value>
+  </data>
+  <data name="SC7D6D84ECF8CAA8E" xml:space="preserve">
+    <value>Sélectionnez au moins un personnage valide à supprimer.</value>
+  </data>
+  <data name="SC86898B4947C86AC" xml:space="preserve">
+    <value>Personnage débloqué. Reconnectez-vous ou utilisez Actualiser + Enregistrer pour reprendre le suivi.</value>
+  </data>
+  <data name="SC89A0B1587027C5F" xml:space="preserve">
+    <value>Explor.</value>
+  </data>
+  <data name="SC8E0A64665C94C76" xml:space="preserve">
+    <value>Maison partagée - Secteur {0}, terrain {1}</value>
+  </data>
+  <data name="SC9B3C38247F744E1" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="SCA24FB4A2E279918" xml:space="preserve">
+    <value>{0} : x{1:N0}</value>
+  </data>
+  <data name="SCB1AB2421A96749A" xml:space="preserve">
+    <value>Aucun personnage ne peut être supprimé actuellement.</value>
+  </data>
+  <data name="SCC905D20E65F493B" xml:space="preserve">
+    <value>Enregistré</value>
+  </data>
+  <data name="SCE415759F2178383" xml:space="preserve">
+    <value>Cartes Triple Triade</value>
+  </data>
+  <data name="SCE4683E7013A18CD" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="SCEA4D2E010B8FD52" xml:space="preserve">
+    <value>Effacer la sélection</value>
+  </data>
+  <data name="SCEE6B4FDFF8FDABD" xml:space="preserve">
+    <value>Déconnexion du client</value>
+  </data>
+  <data name="SCEFAADD2A645EFF3" xml:space="preserve">
+    <value>Propriété de CL</value>
+  </data>
+  <data name="SCF16C931E55C065E" xml:space="preserve">
+    <value>Exporter le personnage actuel en CSV</value>
+  </data>
+  <data name="SCF831580BA2855D7" xml:space="preserve">
+    <value>Sauvegarde de l’instantané en attente : {0}</value>
+  </data>
+  <data name="SCFCF56BCF7B01E33" xml:space="preserve">
+    <value>{0} autres personnages.</value>
+  </data>
+  <data name="SD011043D0E341B67" xml:space="preserve">
+    <value>Région / Serveur / Monde</value>
+  </data>
+  <data name="SD0527E4B3D658351" xml:space="preserve">
+    <value>Déconnexion</value>
+  </data>
+  <data name="SD079EE92C1CB3559" xml:space="preserve">
+    <value>Monnaies</value>
+  </data>
+  <data name="SD12264858FCA986B" xml:space="preserve">
+    <value>{0} Nv.{1}</value>
+  </data>
+  <data name="SD1EC69E64B9609D0" xml:space="preserve">
+    <value>Tout sélectionner</value>
+  </data>
+  <data name="SD2F0D818AF8ED861" xml:space="preserve">
+    <value>Ouvrez la liste des membres de la CL dans le jeu, puis cliquez sur Actualiser + Enregistrer.</value>
+  </data>
+  <data name="SD307EB2C321B2036" xml:space="preserve">
+    <value>Activé — les menus contextuels d’inventaire peuvent rechercher l’objet exact dans XA Database.</value>
+  </data>
+  <data name="SD320934FCE8B9E7E" xml:space="preserve">
+    <value>Points de la compagnie libre actuelle</value>
+  </data>
+  <data name="SD330614BD85EA7A2" xml:space="preserve">
+    <value>[XA.DB TASK] Instantané de {0} @ {1} enregistré via {2} ({3}).</value>
+  </data>
+  <data name="SD3A008EF1335692D" xml:space="preserve">
+    <value>Région</value>
+  </data>
+  <data name="SD426CE3B64412927" xml:space="preserve">
+    <value>{0}h {1}m</value>
+  </data>
+  <data name="SD4B1EA5708DD5329" xml:space="preserve">
+    <value>Vue d’ensemble</value>
+  </data>
+  <data name="SD55645A6E1EA8A64" xml:space="preserve">
+    <value>[XA.DB TASK] Échec de l’enregistrement : {0}</value>
+  </data>
+  <data name="SD8D42034D6422720" xml:space="preserve">
+    <value>JSON exporté pour {0}</value>
+  </data>
+  <data name="SD9D4CE98764A7DBA" xml:space="preserve">
+    <value>Aucune quête active détectée. Cliquez sur Actualiser + Enregistrer pour lancer le relevé.</value>
+  </data>
+  <data name="SDAA770F1592059A7" xml:space="preserve">
+    <value>Indisponible - le hook des infobulles d’objets n’a pas été résolu.</value>
+  </data>
+  <data name="SDB3532CBED9597AF" xml:space="preserve">
+    <value>Enregistrement automatique</value>
+  </data>
+  <data name="SDB3BB14865C18617" xml:space="preserve">
+    <value>{0:N0}</value>
+  </data>
+  <data name="SDB9FBD6554DCB8D4" xml:space="preserve">
+    <value>Coffre de compagnie</value>
+  </data>
+  <data name="SDBA11490683A59BB" xml:space="preserve">
+    <value>Maintenez Ctrl et cliquez pour supprimer les personnages visibles sélectionnés et bloquer leur suivi. Débloquez-les dans les paramètres.</value>
+  </data>
+  <data name="SDC524BD73DB451F0" xml:space="preserve">
+    <value>Sauvegarde de l’instantané ignorée, car les données de personnage en direct ou en cache ne sont pas prêtes.</value>
+  </data>
+  <data name="SDC547787116B1A2A" xml:space="preserve">
+    <value>Afficher uniquement les résultats</value>
+  </data>
+  <data name="SDC937B59892604F5" xml:space="preserve">
+    <value>Aucun</value>
+  </data>
+  <data name="SDCD1D5223F73B3A9" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="SDCD82030EF28EC51" xml:space="preserve">
+    <value>Sélectionnez un personnage...</value>
+  </data>
+  <data name="SDD2CCFB954BF5236" xml:space="preserve">
+    <value>Afficher tous les servants (inventaire + marché)</value>
+  </data>
+  <data name="SDD658E234182F543" xml:space="preserve">
+    <value>Maison partagée</value>
+  </data>
+  <data name="SDDD1F007BB41D9A7" xml:space="preserve">
+    <value>Un personnage sélectionné n’existe plus. Actualisez la liste avant de supprimer.</value>
+  </data>
+  <data name="SDDD9818ABACFDE7A" xml:space="preserve">
+    <value>disponible</value>
+  </data>
+  <data name="SDDF63F9862028E8F" xml:space="preserve">
+    <value>l’identité du logement n’est pas fiable dans le contexte actuel du personnage</value>
+  </data>
+  <data name="SDE303D9350FD81D1" xml:space="preserve">
+    <value>[XA] Base de données enregistrée.</value>
+  </data>
+  <data name="SDEA3CB92C7E4A0C5" xml:space="preserve">
+    <value>Arsenal - Main principale</value>
+  </data>
+  <data name="SDEB3B90A8780B039" xml:space="preserve">
+    <value>{0} était {1} ; la valeur précédente a été conservée{2}.</value>
+  </data>
+  <data name="SDF27398427D31589" xml:space="preserve">
+    <value>Inventaire 1</value>
+  </data>
+  <data name="SDF6D1C33CD03C59D" xml:space="preserve">
+    <value>Importer les anciennes tables</value>
+  </data>
+  <data name="SE04C2DDD2A5361F4" xml:space="preserve">
+    <value>Recherche d’objets entre personnages (reçoit une chaîne de recherche et renvoie des résultats séparés par des barres verticales)</value>
+  </data>
+  <data name="SE2002A0014557FF5" xml:space="preserve">
+    <value>Réglez sur 0 pour désactiver. Les données sont toujours enregistrées à la connexion, à la déconnexion et lors d’un clic manuel sur Actualiser + Enregistrer.</value>
+  </data>
+  <data name="SE35DC648BBCD2B96" xml:space="preserve">
+    <value>EXP non enregistrée</value>
+  </data>
+  <data name="SE42E8D06685543A4" xml:space="preserve">
+    <value>Personal Estate|Apartment (séparés par |)</value>
+  </data>
+  <data name="SE437ADAA5C9E502E" xml:space="preserve">
+    <value>true lorsque le joueur est chargé</value>
+  </data>
+  <data name="SE4418F9CA9F6B472" xml:space="preserve">
+    <value>Importation des anciennes données</value>
+  </data>
+  <data name="SE45EED6A3DFD03A0" xml:space="preserve">
+    <value>La suppression de personnages nécessite sa propre transaction.</value>
+  </data>
+  <data name="SE5B321D75386340D" xml:space="preserve">
+    <value>DPS de mêlée</value>
+  </data>
+  <data name="SE61D3A1625505269" xml:space="preserve">
+    <value>Les personnages supprimés restent bloqués après un redémarrage ou une connexion. Débloquez un personnage pour reprendre son suivi à la prochaine connexion ou avec Actualiser + Enregistrer ; les données supprimées ne sont pas restaurées.</value>
+  </data>
+  <data name="SE685A07AD757F3C4" xml:space="preserve">
+    <value>Les données des personnages ont été effacées. Les blocages du suivi ont été conservés. Utilisez Actualiser + Enregistrer pour recommencer.</value>
+  </data>
+  <data name="SE6AB252C08D28979" xml:space="preserve">
+    <value>le propriétaire ou l’état de préparation de la liste de téléportation a changé</value>
+  </data>
+  <data name="SE6CC224ED3E58C4F" xml:space="preserve">
+    <value>Aucune donnée de logement personnel. Cliquez sur Actualiser + Enregistrer pour lancer le relevé.</value>
+  </data>
+  <data name="SE6E7D5ED3AAA1051" xml:space="preserve">
+    <value>{0} (HQ)</value>
+  </data>
+  <data name="SE7E0204D2A5B7E0F" xml:space="preserve">
+    <value>Possédés : {0:N0}</value>
+  </data>
+  <data name="SE80688389CF0B99B" xml:space="preserve">
+    <value>Ce personnage ne fait peut-être pas partie d’une compagnie libre.</value>
+  </data>
+  <data name="SE82F4ACA307BB935" xml:space="preserve">
+    <value>Personnage actuel</value>
+  </data>
+  <data name="SE8B89A4B72C1832E" xml:space="preserve">
+    <value>Pourcentage terminé</value>
+  </data>
+  <data name="SE938945C6BB292AC" xml:space="preserve">
+    <value>Total des gils des servants :</value>
+  </data>
+  <data name="SE93901090AB95988" xml:space="preserve">
+    <value>Comparaison des collections</value>
+  </data>
+  <data name="SEA7289B581086653" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="SEA8B9668F931444F" xml:space="preserve">
+    <value>le propriétaire du journal n’est pas chargé</value>
+  </data>
+  <data name="SEC46D9C8A33336BE" xml:space="preserve">
+    <value>Accepte ulong contentId (0 = personnage actuellement connecté) ; renvoie les dernières données d’éthérites en JSON avec known/capturedUtc</value>
+  </data>
+  <data name="SED6CFB97F27724B6" xml:space="preserve">
+    <value>Afficher un message dans le chat à la sauvegarde</value>
+  </data>
+  <data name="SEE55294545B15231" xml:space="preserve">
+    <value>Détails : {0}</value>
+  </data>
+  <data name="SEF1E91348DADBE69" xml:space="preserve">
+    <value>Comparaison de la progression de l’épopée</value>
+  </data>
+  <data name="SEFA8C4D583534C3D" xml:space="preserve">
+    <value>{0} personnage(s) sélectionné(s) sont masqués et ne seront pas supprimés.</value>
+  </data>
+  <data name="SF09E3D9BA4EFD3E8" xml:space="preserve">
+    <value>Retournez dans votre Monde d’origine et cliquez sur Actualiser + Enregistrer pour relever les informations de la CL.</value>
+  </data>
+  <data name="SF0A2142C1820F81D" xml:space="preserve">
+    <value>Le suivi du personnage a été bloqué avant l’enregistrement de l’instantané.</value>
+  </data>
+  <data name="SF0C2BAF16F0410E5" xml:space="preserve">
+    <value>Surveillance des fenêtres (enregistrer à la fermeture)</value>
+  </data>
+  <data name="SF0D747B84631FC18" xml:space="preserve">
+    <value>Schéma v{0} | Instantané v{1}</value>
+  </data>
+  <data name="SF0F47832EB42A20B" xml:space="preserve">
+    <value>  Aucun objet.</value>
+  </data>
+  <data name="SF1878A5BD2C9D20B" xml:space="preserve">
+    <value>Maison personnelle</value>
+  </data>
+  <data name="SF24884EE8565D312" xml:space="preserve">
+    <value>/xadb pour afficher/masquer</value>
+  </data>
+  <data name="SF2D1DAB083102E34" xml:space="preserve">
+    <value>PNJ</value>
+  </data>
+  <data name="SF2E8E71245A07260" xml:space="preserve">
+    <value>Entrez dans la caserne de votre grande compagnie dans le jeu, puis cliquez sur Actualiser + Enregistrer.</value>
+  </data>
+  <data name="SF34A19D89FD8CB67" xml:space="preserve">
+    <value>[{0}] {1} • {2} • {3}</value>
+  </data>
+  <data name="SF4501F9C69B92A4C" xml:space="preserve">
+    <value>Rechercher des objets par nom (2 caractères minimum)...</value>
+  </data>
+  <data name="SF516BD9A92A2DE05" xml:space="preserve">
+    <value>Aucun personnage enregistré à comparer. Actualisez un personnage non bloqué ou débloquez-en un dans les paramètres.</value>
+  </data>
+  <data name="SF5617F8C9B05F622" xml:space="preserve">
+    <value>{0}  (Nv{1} — {2:N0} gils — {3} objets — {4} offres){5}</value>
+  </data>
+  <data name="SF5B7D7E61AF50E53" xml:space="preserve">
+    <value>{0:P1}</value>
+  </data>
+  <data name="SF5C315AC19B52DE9" xml:space="preserve">
+    <value>Arsenal - Cristal d’âme</value>
+  </data>
+  <data name="SF61D94609DC79860" xml:space="preserve">
+    <value>Actif — {0} visibles, {1} exclus par AutoRetainer.</value>
+  </data>
+  <data name="SF62AB4CE4380C1B9" xml:space="preserve">
+    <value>Rechercher un nom ou un Monde…</value>
+  </data>
+  <data name="SF6D138F3CF697C27" xml:space="preserve">
+    <value>Niveau maximal atteint ({0}).</value>
+  </data>
+  <data name="SF6D971AC4FC827FF" xml:space="preserve">
+    <value>Possédés : {0}</value>
+  </data>
+  <data name="SF70265942B7EE22A" xml:space="preserve">
+    <value>Remet les gils enregistrés du coffre à 0 pour les personnages de cette CL. Ouvrez le coffre de compagnie pour les relever à nouveau.</value>
+  </data>
+  <data name="SF810B66877419CE9" xml:space="preserve">
+    <value>À jour</value>
+  </data>
+  <data name="SF9130E467E662842" xml:space="preserve">
+    <value>Nom de CL</value>
+  </data>
+  <data name="SF965BCF31BC65565" xml:space="preserve">
+    <value>Offres du marché ({0})</value>
+  </data>
+  <data name="SF97E9DA0E3B879F0" xml:space="preserve">
+    <value>Autre</value>
+  </data>
+  <data name="SFA7FE67124E94375" xml:space="preserve">
+    <value>Base de données</value>
+  </data>
+  <data name="SFAA84857F907DE9E" xml:space="preserve">
+    <value>Suppression globale refusée : impossible de créer une sauvegarde de la base.</value>
+  </data>
+  <data name="SFACEC2FA18C36E6B" xml:space="preserve">
+    <value>Chargement initial</value>
+  </data>
+  <data name="SFB320BF05EEC7E4E" xml:space="preserve">
+    <value>PNJ#{0}</value>
+  </data>
+  <data name="SFB688F3BD39F2E80" xml:space="preserve">
+    <value>    {0} (ouvert)</value>
+  </data>
+  <data name="SFB8E7A1A3CB7B25D" xml:space="preserve">
+    <value>Objets</value>
+  </data>
+  <data name="SFBB2A6DF2066E08D" xml:space="preserve">
+    <value>La migration du schéma a été refusée, car une sauvegarde de la base de données n’a pas pu être créée.</value>
+  </data>
+  <data name="SFC35544112753F37" xml:space="preserve">
+    <value>Activer la surveillance des fenêtres</value>
+  </data>
+  <data name="SFC601080C7F26A25" xml:space="preserve">
+    <value>Afficher toutes les colonnes</value>
+  </data>
+  <data name="SFC7DF7A9A99E7B6D" xml:space="preserve">
+    <value>Chambre individuelle</value>
+  </data>
+  <data name="SFD6A7F1D82E0E1E6" xml:space="preserve">
+    <value>Le journal était {0} ; la valeur précédente a été conservée ({1}).</value>
+  </data>
+  <data name="SFE73C632DA735661" xml:space="preserve">
+    <value>Jetons de tâche :</value>
+  </data>
+  <data name="SFEDEB3DD3D6CBEC3" xml:space="preserve">
+    <value>(Les modifications d’inventaire mettent à jour la mémoire ; la fermeture des fenêtres peut déclencher un enregistrement si cette option est activée.)</value>
+  </data>
+  <data name="SFF8059DC6752AFDD" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+</root>

@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using Dalamud.Game.Gui.ContextMenu;
 using Dalamud.Game.Text.SeStringHandling;
@@ -25,7 +26,9 @@ public sealed class ItemSearchContextMenuService : IDisposable
         this.openSearchForItem = openSearchForItem;
     }
 
-    public string StatusText { get; private set; } = "Disabled";
+    private UiMessage statusMessage = UiMessage.Key("S75081B593D15CF6E");
+    public string StatusText => statusMessage.Original;
+    public string StatusDisplay => statusMessage.Display;
 
     public bool SetEnabled(bool value)
     {
@@ -36,13 +39,13 @@ public sealed class ItemSearchContextMenuService : IDisposable
         {
             enabled = false;
             Unsubscribe();
-            StatusText = "Disabled";
+            statusMessage = UiMessage.Key("S75081B593D15CF6E");
             return false;
         }
 
         Subscribe();
         enabled = true;
-        StatusText = "Enabled - inventory context menus can route exact items into XA Database search.";
+        statusMessage = UiMessage.Key("SD307EB2C321B2036");
         return true;
     }
 
@@ -80,7 +83,7 @@ public sealed class ItemSearchContextMenuService : IDisposable
 
         args.AddMenuItem(new MenuItem
         {
-            Name = new SeString(new TextPayload("Search For Item")),
+            Name = new SeString(new TextPayload(UiLocale.Get("S8F7B9CFDBEE1E0A3"))),
             PrefixChar = 'X',
             PrefixColor = 539,
             UseDefaultPrefix = false,

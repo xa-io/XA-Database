@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -110,7 +111,7 @@ public static class FreeCompanyCollector
             {
                 return canProveAuthoritativeEmpty && liveTag == string.Empty
                     ? SectionResult<FreeCompanyEntry?>.AuthoritativeEmpty(null)
-                    : SectionResult<FreeCompanyEntry?>.Unavailable(null, "free-company identity is not authoritative in the current character context");
+                    : SectionResult<FreeCompanyEntry?>.Unavailable(null, UiMessage.Retain(UiMessage.Key("S2BD7A28650E52CD8")));
             }
 
             return SectionResult<FreeCompanyEntry?>.Available(value);
@@ -118,7 +119,7 @@ public static class FreeCompanyCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Free-company collection failed.");
-            return SectionResult<FreeCompanyEntry?>.Failed(null, ex.Message);
+            return SectionResult<FreeCompanyEntry?>.Failed(null, UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

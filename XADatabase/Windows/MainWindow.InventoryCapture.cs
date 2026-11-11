@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Linq;
 using XADatabase.Collectors;
@@ -45,7 +46,8 @@ public partial class MainWindow
 
     public void CaptureLiveInventory(bool saddlebagClosing = false, bool glamourDresserClosing = false)
     {
-        if (!InventoryReadiness.CanCapture(plugin.Services))
+        if (!InventoryReadiness.CanCapture(plugin.Services)
+            || plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId))
             return;
 
         var owner = plugin.Services.PlayerState.ContentId;
@@ -75,7 +77,7 @@ public partial class MainWindow
             catch (Exception ex)
             {
                 plugin.Services.Log.Warning(ex, "[XA] Active retainer capture failed; readable character bags were still captured.");
-                QueueCollectorWarning("Active retainer capture failed during an inventory change.");
+                QueueCollectorWarning(RememberUiMessage(UiMessage.Key("S0A00CA8D368C83D2")));
             }
             lastRefreshTime = DateTime.UtcNow;
             retainedLiveCharacterCache = CaptureCharacterCacheState();
@@ -89,7 +91,8 @@ public partial class MainWindow
 
     public void QueueInventoryCapture(bool storageOpened = false)
     {
-        if (!plugin.Services.ClientState.IsLoggedIn)
+        if (!plugin.Services.ClientState.IsLoggedIn
+            || plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId))
             return;
         inventoryCaptureOwner = plugin.Services.PlayerState.ContentId;
         inventoryCaptureAttempts = inventoryCaptureOwner != 0
@@ -101,7 +104,8 @@ public partial class MainWindow
     {
         if (inventoryCaptureAttempts == 0 || DateTime.UtcNow < nextInventoryCaptureUtc)
             return;
-        if (!InventoryCapturePolicy.IsSameOwner(inventoryCaptureOwner, plugin.Services.PlayerState.ContentId))
+        if (!InventoryCapturePolicy.IsSameOwner(inventoryCaptureOwner, plugin.Services.PlayerState.ContentId)
+            || plugin.DatabaseService.IsCharacterTrackingBlocked(inventoryCaptureOwner))
         {
             inventoryCaptureAttempts = 0;
             return;

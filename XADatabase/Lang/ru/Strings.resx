@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- XA Database UI text. Keep resource keys, numbered placeholders and protocol tokens stable. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="S0238F78295F749C2" xml:space="preserve">
+    <value>Не удалось открыть папку: {0}</value>
+  </data>
+  <data name="S032AE6EFD99CE8CC" xml:space="preserve">
+    <value>Шкаф</value>
+  </data>
+  <data name="S03BD054B237A0FA2" xml:space="preserve">
+    <value>Доступные вызовы IPC</value>
+  </data>
+  <data name="S03C9B82737C0DF5D" xml:space="preserve">
+    <value>Обновить текущие данные + сохранить снимок в базу данных</value>
+  </data>
+  <data name="S04143C88F08C8755" xml:space="preserve">
+    <value>Выполните обновление, войдя в игру и дождавшись окончания загрузки, чтобы собрать сведения о доступе этого персонажа.</value>
+  </data>
+  <data name="S0447FE78FFB9F4B1" xml:space="preserve">
+    <value>Дополнение</value>
+  </data>
+  <data name="S06A1AD637E7F4FBA" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="S07A4EA593AC57300" xml:space="preserve">
+    <value>Слуги ({0})</value>
+  </data>
+  <data name="S07D88BC00368A01D" xml:space="preserve">
+    <value>Открывать плагин при загрузке</value>
+  </data>
+  <data name="S083BEEC45F76779E" xml:space="preserve">
+    <value>Версия плагина (например, «{0}»)</value>
+  </data>
+  <data name="S091F53012D432DF3" xml:space="preserve">
+    <value>Сохранение снимка пропущено: новый снимок старее или хуже по качеству, чем уже сохранённый.</value>
+  </data>
+  <data name="S0965D75E592D495F" xml:space="preserve">
+    <value>Принимает ulong contentId, uint aetheryteId (contentId 0 = текущий); возвращает true, если этот ID есть в последнем известном списке</value>
+  </data>
+  <data name="S096B73624B092BDC" xml:space="preserve">
+    <value>Сохранение</value>
+  </data>
+  <data name="S09B7BF035BBDCCC6" xml:space="preserve">
+    <value>Личное жильё</value>
+  </data>
+  <data name="S0A00CA8D368C83D2" xml:space="preserve">
+    <value>Не удалось считать данные активного слуги при изменении инвентаря.</value>
+  </data>
+  <data name="S0A5DCFE0C0A63629" xml:space="preserve">
+    <value>Поиск мест хранения</value>
+  </data>
+  <data name="S0A879412C6448035" xml:space="preserve">
+    <value>Максимум персонажей в подсказке</value>
+  </data>
+  <data name="S0ACC30AEC7D696BD" xml:space="preserve">
+    <value>Текущие задания ({0})</value>
+  </data>
+  <data name="S0B38EAC7037C64FE" xml:space="preserve">
+    <value>подтверждено отсутствие данных</value>
+  </data>
+  <data name="S0C0EF40217B87CF5" xml:space="preserve">
+    <value>Кристаллы слуг</value>
+  </data>
+  <data name="S0C7823E8C759AF7D" xml:space="preserve">
+    <value>Хранилище</value>
+  </data>
+  <data name="S0CE1CBF9464231D9" xml:space="preserve">
+    <value>Проверка состояния базы данных пропущена: выполняется транзакция.</value>
+  </data>
+  <data name="S0CE2743388FBD34E" xml:space="preserve">
+    <value>Структурированные данные JSON с описанием результата последнего сохранения</value>
+  </data>
+  <data name="S0D1A96DC3ED9A35C" xml:space="preserve">
+    <value>Гил в сундуке FC</value>
+  </data>
+  <data name="S0D21BD52022CA7F7" xml:space="preserve">
+    <value>В сети</value>
+  </data>
+  <data name="S0D575EB6C04BD07B" xml:space="preserve">
+    <value>Скор.</value>
+  </data>
+  <data name="S0D83E35074B3D840" xml:space="preserve">
+    <value>  Не записано. Откройте это хранилище в игре, затем сохраните данные.</value>
+  </data>
+  <data name="S0DF9565AAC93AF7A" xml:space="preserve">
+    <value>Ездовые животные</value>
+  </data>
+  <data name="S0E66373F45DCF3DD" xml:space="preserve">
+    <value>Подпись</value>
+  </data>
+  <data name="S0EF264FA9E6F08BB" xml:space="preserve">
+    <value> [Поручение завершено]</value>
+  </data>
+  <data name="S1044A4C056D0D685" xml:space="preserve">
+    <value>Участники</value>
+  </data>
+  <data name="S10B089FB5D57BE1E" xml:space="preserve">
+    <value>Показывать неполученное</value>
+  </data>
+  <data name="S10E656210459117A" xml:space="preserve">
+    <value>Нет данных об эскадроне.</value>
+  </data>
+  <data name="S112B3DAF205126AC" xml:space="preserve">
+    <value>Данные эскадрона не загружены</value>
+  </data>
+  <data name="S11A6767D5674C7E4" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="S1257AC04471DB97B" xml:space="preserve">
+    <value>Лимит</value>
+  </data>
+  <data name="S12EED28D13D514EF" xml:space="preserve">
+    <value>Собрано эфиритов из каталога: {0}/{1}; обнаружено мест назначения с учётом жилья: {2}.</value>
+  </data>
+  <data name="S135F5F742AD0DE08" xml:space="preserve">
+    <value>Фильтр по ID, пункту назначения или зоне</value>
+  </data>
+  <data name="S13D41EA5C48B57AC" xml:space="preserve">
+    <value>Сохранение снимка не поставлено в очередь: отслеживание персонажа заблокировано.</value>
+  </data>
+  <data name="S1405A63E8A78B85C" xml:space="preserve">
+    <value>Персонаж</value>
+  </data>
+  <data name="S143B270A32602D41" xml:space="preserve">
+    <value>Завершено</value>
+  </data>
+  <data name="S1445831ADEAE3599" xml:space="preserve">
+    <value>Не удалось считать данные при закрытии журнала заданий; прежний запас допусков сохранён.</value>
+  </data>
+  <data name="S14574D3F46BA2C9A" xml:space="preserve">
+    <value>Сохранение базы данных уже выполняется. Повторите попытку после его завершения.</value>
+  </data>
+  <data name="S14F6248D714CA9C7" xml:space="preserve">
+    <value>Цена за единицу</value>
+  </data>
+  <data name="S1503916A2AB2B0FD" xml:space="preserve">
+    <value>Тег</value>
+  </data>
+  <data name="S1533D367E933E4C2" xml:space="preserve">
+    <value>Собрано</value>
+  </data>
+  <data name="S15B61974B2707A7B" xml:space="preserve">
+    <value>Место</value>
+  </data>
+  <data name="S15FC384ACE23D4D9" xml:space="preserve">
+    <value>По умолчанию отключено. XA Database хранит в памяти последние 50 результатов сохранения только в текущем сеансе плагина.</value>
+  </data>
+  <data name="S16DCAA923F16B449" xml:space="preserve">
+    <value>Возвращаемое значение</value>
+  </data>
+  <data name="S1709305C9FA966D1" xml:space="preserve">
+    <value>Уровень</value>
+  </data>
+  <data name="S1746B763AC4CF9AE" xml:space="preserve">
+    <value>Инвентарь слуг</value>
+  </data>
+  <data name="S17A9D4874CD22875" xml:space="preserve">
+    <value>Участники FC (в сети: {0} / всего: {1})</value>
+  </data>
+  <data name="S17ECC6C15565FAF4" xml:space="preserve">
+    <value>Инвентарь 3</value>
+  </data>
+  <data name="S180888143EFE0354" xml:space="preserve">
+    <value>Сохранение в очереди</value>
+  </data>
+  <data name="S183888021889E822" xml:space="preserve">
+    <value>Дальн.</value>
+  </data>
+  <data name="S1946586C33C10399" xml:space="preserve">
+    <value>Удалить несколько</value>
+  </data>
+  <data name="S197C6DC814E75B70" xml:space="preserve">
+    <value>Существующий снимок сохранён без изменений.</value>
+  </data>
+  <data name="S19CC8D6CD6407CBC" xml:space="preserve">
+    <value>Менеджер инвентаря не готов</value>
+  </data>
+  <data name="S1A1C75E2DECC063E" xml:space="preserve">
+    <value>Данные FC доступны только в вашем родном мире.</value>
+  </data>
+  <data name="S1B0337AFAE9C42F4" xml:space="preserve">
+    <value>Нет полных данных о занятости всех четырёх сумок основного инвентаря.</value>
+  </data>
+  <data name="S1B18EBBC3F490C84" xml:space="preserve">
+    <value>Боевые</value>
+  </data>
+  <data name="S1B367B9AE12589A0" xml:space="preserve">
+    <value>Оружейный сундук - Браслет</value>
+  </data>
+  <data name="S1B4E5599FCA6BAD6" xml:space="preserve">
+    <value>Снимок в очереди отброшен, так как сеанс персонажа сменился или отслеживание было заблокировано.</value>
+  </data>
+  <data name="S1C41C2A178AA300D" xml:space="preserve">
+    <value>Гил</value>
+  </data>
+  <data name="S1C460C24A8D12A85" xml:space="preserve">
+    <value>[XA.DB TASK] Сохранение снимка поставлено в очередь через {0}: {1}</value>
+  </data>
+  <data name="S1C4C09864D40CE96" xml:space="preserve">
+    <value>{0}
+Кристалл души {1} не найден в сумках, разделе кристаллов оружейного сундука или экипировке этого персонажа.</value>
+  </data>
+  <data name="S1CA35476452FA3E7" xml:space="preserve">
+    <value>Вход не выполнен — выберите персонажа выше для просмотра данных.</value>
+  </data>
+  <data name="S1CFD321B2044FF88" xml:space="preserve">
+    <value>[XA.DB TASK] Импорт старых данных отклонён: не удалось создать резервную копию перед импортом.</value>
+  </data>
+  <data name="S1D661D937F8F3E63" xml:space="preserve">
+    <value>Экспорт CSV всех персонажей</value>
+  </data>
+  <data name="S1DC73B9111CCDC2F" xml:space="preserve">
+    <value>Ранг {0}</value>
+  </data>
+  <data name="S1E199471B45D7087" xml:space="preserve">
+    <value>Основной инвентарь: занято {0}, свободно {1}, всего {2} ячеек. Сохранённый снимок.</value>
+  </data>
+  <data name="S1F1B978E67A807DE" xml:space="preserve">
+    <value>Экспедиции</value>
+  </data>
+  <data name="S209974C6B8500116" xml:space="preserve">
+    <value>Данные о профессиях ещё не собраны. Нажмите «Обновить».</value>
+  </data>
+  <data name="S21DC5B0E7959DE56" xml:space="preserve">
+    <value>Всегда загружены ({0}): {1}</value>
+  </data>
+  <data name="S2238EE2471F1F695" xml:space="preserve">
+    <value>Требуется сохранённый персонаж с известным идентификатором FC.</value>
+  </data>
+  <data name="S22BE006BC3C8BD90" xml:space="preserve">
+    <value>Очистить журнал задач</value>
+  </data>
+  <data name="S2324AD42E677AE15" xml:space="preserve">
+    <value>Слуга {0}</value>
+  </data>
+  <data name="S233259128DB1F0C0" xml:space="preserve">
+    <value>Задание</value>
+  </data>
+  <data name="S234E89CCC59A9EEF" xml:space="preserve">
+    <value>Наблюдение за окнами</value>
+  </data>
+  <data name="S236E146971493EEB" xml:space="preserve">
+    <value>Событие интерфейса: {0} / {1}</value>
+  </data>
+  <data name="S23965A5DDD25912D" xml:space="preserve">
+    <value>  Инвентарь (видов предметов: {0}, всего: {1})</value>
+  </data>
+  <data name="S23C1CB78A3B43747" xml:space="preserve">
+    <value>Content ID</value>
+  </data>
+  <data name="S23E2B385F87CB62C" xml:space="preserve">
+    <value>Этот язык недоступен, поскольку его ресурсы перевода неполные.</value>
+  </data>
+  <data name="S23FB9F94432922B6" xml:space="preserve">
+    <value>Не удалось прочитать число допусков к левам из загруженного журнала</value>
+  </data>
+  <data name="S24FF89F3339695A5" xml:space="preserve">
+    <value>Структурированный список JSON, объединяющий все сохранённые снимки персонажей и старые записи</value>
+  </data>
+  <data name="S25A954C7EFFB5B84" xml:space="preserve">
+    <value>Оружейный сундук - Аксессуары</value>
+  </data>
+  <data name="S264A44A9F4606627" xml:space="preserve">
+    <value>Окно журнала не загружено</value>
+  </data>
+  <data name="S26667B9A51BE83FC" xml:space="preserve">
+    <value>[XA.DB TASK] Все таблицы XA Database очищены.</value>
+  </data>
+  <data name="S2676BF381EE13782" xml:space="preserve">
+    <value>Только строка адреса квартиры</value>
+  </data>
+  <data name="S26FA09C5108A37FF" xml:space="preserve">
+    <value>Копировать журнал задач</value>
+  </data>
+  <data name="S27BBA7ADED27CBD4" xml:space="preserve">
+    <value>Перед сохранением переключитесь на «Текущий персонаж (актуальные данные)».</value>
+  </data>
+  <data name="S280E3D53BE822605" xml:space="preserve">
+    <value>Мастерство</value>
+  </data>
+  <data name="S28F67D29F2E71463" xml:space="preserve">
+    <value>Оружейный сундук - Тело</value>
+  </data>
+  <data name="S292C06F0045A45D0" xml:space="preserve">
+    <value>Категория</value>
+  </data>
+  <data name="S292F1C2B0A0BC634" xml:space="preserve">
+    <value>Оружейный сундук - Ноги</value>
+  </data>
+  <data name="S293D404A500F5F9A" xml:space="preserve">
+    <value>Пункт назначения</value>
+  </data>
+  <data name="S29FF9B45C696DA94" xml:space="preserve">
+    <value>Открытые окна игры ({0}):</value>
+  </data>
+  <data name="S2A4DA715AE8664CC" xml:space="preserve">
+    <value>При каждом сохранении данных выводит в чат сообщение «[XA] База данных сохранена.».</value>
+  </data>
+  <data name="S2ACA7648EC1E46C1" xml:space="preserve">
+    <value>Инвентарь (всегда загружен)</value>
+  </data>
+  <data name="S2B8F7592D572F3B1" xml:space="preserve">
+    <value>Эскадрон</value>
+  </data>
+  <data name="S2BA69E0B0AC87D99" xml:space="preserve">
+    <value>Предупреждения ({0}):</value>
+  </data>
+  <data name="S2BD7A28650E52CD8" xml:space="preserve">
+    <value>Идентификационные данные Свободной компании не подтверждены в контексте текущего персонажа</value>
+  </data>
+  <data name="S2CD16D2BC96F4097" xml:space="preserve">
+    <value>Удалить {0} и запретить дальнейшее отслеживание до разблокировки ниже.</value>
+  </data>
+  <data name="S2D5A77C1DFF5F639" xml:space="preserve">
+    <value>История сохранений</value>
+  </data>
+  <data name="S2D9C014A222DB12A" xml:space="preserve">
+    <value>MAX</value>
+  </data>
+  <data name="S2DEB1D151652B7C4" xml:space="preserve">
+    <value>FC / Жильё</value>
+  </data>
+  <data name="S2E5FFE2CA6851003" xml:space="preserve">
+    <value>ID предмета</value>
+  </data>
+  <data name="S2E758749DACA0A50" xml:space="preserve">
+    <value>{0} — уровень {1}</value>
+  </data>
+  <data name="S2E8FBF12FC672358" xml:space="preserve">
+    <value>Границы списка телепортации некорректны</value>
+  </data>
+  <data name="S2ED9321D0C105731" xml:space="preserve">
+    <value>Гилы слуг</value>
+  </data>
+  <data name="S2F17A0F8D518E491" xml:space="preserve">
+    <value>Профессии</value>
+  </data>
+  <data name="S304A3AC2354ED715" xml:space="preserve">
+    <value>Не удалось разблокировать: {0}</value>
+  </data>
+  <data name="S309955E00850B8AF" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="S30F815D2D6D15DB9" xml:space="preserve">
+    <value>Старых персонажей: {0} | xa_characters: {1}</value>
+  </data>
+  <data name="S31E2BD9B8155F0BB" xml:space="preserve">
+    <value>Для этого персонажа нет подходящих разделов инвентаря.</value>
+  </data>
+  <data name="S3229D16CA643CB86" xml:space="preserve">
+    <value>Не подтверждено</value>
+  </data>
+  <data name="S32470734FF20AB91" xml:space="preserve">
+    <value>Сохранение снимка пропущено: кэшированный инвентарь принадлежит другому персонажу.</value>
+  </data>
+  <data name="S33071635FE9E72F7" xml:space="preserve">
+    <value>Последний результат: {0} • {1} • {2}</value>
+  </data>
+  <data name="S3461785631C7B0C7" xml:space="preserve">
+    <value>Во время сбора данных владелец журнала изменился</value>
+  </data>
+  <data name="S346FF810352DD2CB" xml:space="preserve">
+    <value>(Снимок базы данных)</value>
+  </data>
+  <data name="S34C59B4CADD6ADD7" xml:space="preserve">
+    <value>Свободная компания</value>
+  </data>
+  <data name="S3506578D2291738A" xml:space="preserve">
+    <value>Выберите персонажей, затем удерживайте Ctrl и нажмите «Удалить». Отслеживание удалённых персонажей прекращается.</value>
+  </data>
+  <data name="S356FF930B82A167B" xml:space="preserve">
+    <value>Оружейный сундук - Серьга</value>
+  </data>
+  <data name="S358FD9EED262500E" xml:space="preserve">
+    <value>Подлодки</value>
+  </data>
+  <data name="S3610231FDCABED6D" xml:space="preserve">
+    <value>Вернулся</value>
+  </data>
+  <data name="S3664895579F0A7E6" xml:space="preserve">
+    <value>Экспорт</value>
+  </data>
+  <data name="S36B6CA1886195C93" xml:space="preserve">
+    <value>Отслеживание</value>
+  </data>
+  <data name="S375FFF2A00EE036D" xml:space="preserve">
+    <value>Структурированная сводка JSON текущего снимка персонажа</value>
+  </data>
+  <data name="S376F5847F2D588D5" xml:space="preserve">
+    <value>Удерживайте Ctrl+Shift, чтобы разрешить удаление.</value>
+  </data>
+  <data name="S37A314894DBC05AA" xml:space="preserve">
+    <value>Импорт старых таблиц</value>
+  </data>
+  <data name="S37E79233BBF51010" xml:space="preserve">
+    <value>Принимает JSON с contentId (0 = текущий), itemIds и необязательными sources/isHq; возвращает отдельные разделы armoire и glamourDresser</value>
+  </data>
+  <data name="S37E9D404C73CC84F" xml:space="preserve">
+    <value>Полный каталог мест назначения недоступен. Ранее обнаруженные места по-прежнему отображаются.</value>
+  </data>
+  <data name="S3843971DCFDEE508" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="S38A186BB32684C56" xml:space="preserve">
+    <value>Обновлено {0}</value>
+  </data>
+  <data name="S38C294AF3A56473B" xml:space="preserve">
+    <value>Текущий персонаж (актуальные данные)</value>
+  </data>
+  <data name="S3908E53269831440" xml:space="preserve">
+    <value>Гил FC</value>
+  </data>
+  <data name="S390F25134BA04A8E" xml:space="preserve">
+    <value>Город</value>
+  </data>
+  <data name="S396DFC1BDC5A725F" xml:space="preserve">
+    <value>{0}  (Не записано)</value>
+  </data>
+  <data name="S3973FEE211193180" xml:space="preserve">
+    <value>Слуга: страница {0}</value>
+  </data>
+  <data name="S39A23112317B3E7E" xml:space="preserve">
+    <value>Доступно — подсказки предметов в игре могут показывать сведения XA о наличии предметов.</value>
+  </data>
+  <data name="S39B3F230AB71BEF4" xml:space="preserve">
+    <value>Не удалось прочитать список блокировки: {0}</value>
+  </data>
+  <data name="S3A16CAFE081E6899" xml:space="preserve">
+    <value>Добавляет номер текущей версии в заголовок главного окна XA Database.</value>
+  </data>
+  <data name="S3A1F6A1F95EC7BB9" xml:space="preserve">
+    <value>Сохранение через IPC после выхода</value>
+  </data>
+  <data name="S3A30B2D3A311DF69" xml:space="preserve">
+    <value>Оружейный сундук</value>
+  </data>
+  <data name="S3A62725216BF064A" xml:space="preserve">
+    <value>Жетоны поручений</value>
+  </data>
+  <data name="S3AC1A9EC4FA7A9FA" xml:space="preserve">
+    <value>Валюта</value>
+  </data>
+  <data name="S3ACDD8B3420DB663" xml:space="preserve">
+    <value>    {0} (загружено)</value>
+  </data>
+  <data name="S3B1FE138209B296C" xml:space="preserve">
+    <value>Основной инвентарь</value>
+  </data>
+  <data name="S3B3743EC6C83E553" xml:space="preserve">
+    <value>Инвентарь 2</value>
+  </data>
+  <data name="S3B8A17895496EECD" xml:space="preserve">
+    <value>Результатов: {0}</value>
+  </data>
+  <data name="S3B8D3AEEFFD977D0" xml:space="preserve">
+    <value>Освобождено</value>
+  </data>
+  <data name="S3BD72F47EFD04A92" xml:space="preserve">
+    <value>Импорт старых данных отменён: не удалось создать резервную копию перед импортом.</value>
+  </data>
+  <data name="S3BD7B0C830B9C17A" xml:space="preserve">
+    <value>Не удалось обнулить гил сундука FC. Изменения не применены; проверьте журнал и повторите попытку.</value>
+  </data>
+  <data name="S3E285014A42B0382" xml:space="preserve">
+    <value>Показаны последние сохранённые задания этого персонажа.</value>
+  </data>
+  <data name="S3E54DB194EC53E8F" xml:space="preserve">
+    <value>Экспорт снимка JSON</value>
+  </data>
+  <data name="S3F91391122918036" xml:space="preserve">
+    <value>Слуги</value>
+  </data>
+  <data name="S3FC028FFBB163293" xml:space="preserve">
+    <value>Квартира</value>
+  </data>
+  <data name="S405A683A7FD2F2C1" xml:space="preserve">
+    <value>Слуга: {0}</value>
+  </data>
+  <data name="S40C9E59C5E152B0A" xml:space="preserve">
+    <value>Устарело</value>
+  </data>
+  <data name="S40DE32B4B252D6EC" xml:space="preserve">
+    <value>Состояние снимка: {0}</value>
+  </data>
+  <data name="S4135FDA45CA8361C" xml:space="preserve">
+    <value>Текущий персонаж не готов или находится в процессе смены зоны</value>
+  </data>
+  <data name="S41498B44BAAD02FF" xml:space="preserve">
+    <value>Вызовите каждого слугу у колокольчика призыва, чтобы просканировать его инвентарь.</value>
+  </data>
+  <data name="S4169F30DF13B9BC3" xml:space="preserve">
+    <value>Сохранение снимка пропущено.</value>
+  </data>
+  <data name="S418A747504BD0569" xml:space="preserve">
+    <value>Нажмите «Импортировать старые таблицы», чтобы заново создать xa_characters и удалить старую структуру таблиц, либо «Очистить все таблицы и начать заново». Для каждого действия требуется удержание кнопки 3 секунды.</value>
+  </data>
+  <data name="S422D450805E4CCBB" xml:space="preserve">
+    <value>Точное совпадение ключей предметов (принимает ключи itemId:isHq через запятую или новую строку; возвращает строки Character@World)</value>
+  </data>
+  <data name="S434D23BB463022E3" xml:space="preserve">
+    <value>Открытые эфириты</value>
+  </data>
+  <data name="S435A25C28C64A044" xml:space="preserve">
+    <value>Данные кораблей мастерской не загружены</value>
+  </data>
+  <data name="S43B7C75D56F02A88" xml:space="preserve">
+    <value>Журнал заданий</value>
+  </data>
+  <data name="S43E22D414D10FF31" xml:space="preserve">
+    <value>Таймер автосохранения</value>
+  </data>
+  <data name="S445D87360CB85067" xml:space="preserve">
+    <value>Обновить + Сохранить</value>
+  </data>
+  <data name="S447D874CC591CFF2" xml:space="preserve">
+    <value>Прогресс MSQ</value>
+  </data>
+  <data name="S448BF3E5DF1F6CF5" xml:space="preserve">
+    <value>Сейчас посещается {0} — показаны сохранённые данные FC из {1}.</value>
+  </data>
+  <data name="S44BC32C787166B66" xml:space="preserve">
+    <value>Данные о валютах ещё не собраны. Нажмите «Обновить».</value>
+  </data>
+  <data name="S45940AC335FC57E7" xml:space="preserve">
+    <value>Имя текущего персонажа</value>
+  </data>
+  <data name="S4664827F8E890192" xml:space="preserve">
+    <value>Прогресс</value>
+  </data>
+  <data name="S4703FD70DFD54415" xml:space="preserve">
+    <value>ETA</value>
+  </data>
+  <data name="S47113583760F1AD1" xml:space="preserve">
+    <value>Не удалось собрать данные экспедиций, пока окно мастерской было открыто.</value>
+  </data>
+  <data name="S47A1FF3DF354DFEC" xml:space="preserve">
+    <value>  Продажа на рынке ({0}) — общая стоимость: {1:N0} гил</value>
+  </data>
+  <data name="S48562ECDA3E4EFD0" xml:space="preserve">
+    <value>Тег текущей свободной компании</value>
+  </data>
+  <data name="S4871794EF5B3AFB7" xml:space="preserve">
+    <value>Поиск предметов текущего персонажа в формате JSON для плагинов автоматизации</value>
+  </data>
+  <data name="S48E9FC2874B297FF" xml:space="preserve">
+    <value>Личное поместье</value>
+  </data>
+  <data name="S49B82D6448C20053" xml:space="preserve">
+    <value>Данные свободной компании недоступны в старых таблицах.</value>
+  </data>
+  <data name="S49C266BAAAA70981" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="S49E96D7CDF58069C" xml:space="preserve">
+    <value>Количество</value>
+  </data>
+  <data name="S4A00629C1DFC0C81" xml:space="preserve">
+    <value>Нет данных об участниках FC.</value>
+  </data>
+  <data name="S4A01B8185EA4577F" xml:space="preserve">
+    <value>Отслеживаемые окна игры</value>
+  </data>
+  <data name="S4A165D637D80B8B6" xml:space="preserve">
+    <value>Удалить текущего персонажа</value>
+  </data>
+  <data name="S4A46E0B800579CFE" xml:space="preserve">
+    <value>Сохранение IPC</value>
+  </data>
+  <data name="S4A9B23D374CE9E81" xml:space="preserve">
+    <value>Другие плагины могут вызывать эти каналы IPC для взаимодействия с XA Database.</value>
+  </data>
+  <data name="S4AF86BA8F580244E" xml:space="preserve">
+    <value>Воздушные корабли</value>
+  </data>
+  <data name="S4B242C61777D1764" xml:space="preserve">
+    <value>Оружейный сундук - Голова</value>
+  </data>
+  <data name="S4B68AB3847FEDA7D" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="S4B9176AD7E36C8B6" xml:space="preserve">
+    <value>Менеджер заданий не готов</value>
+  </data>
+  <data name="S4BAD2B4E3A4E9DAC" xml:space="preserve">
+    <value>Ошибка экспорта: {0}</value>
+  </data>
+  <data name="S4C8A829502398E99" xml:space="preserve">
+    <value>Обновить текущие данные в памяти (без записи в DB)</value>
+  </data>
+  <data name="S4D4BEB05CB06CB8A" xml:space="preserve">
+    <value>Слуга</value>
+  </data>
+  <data name="S4DA2492FA9719447" xml:space="preserve">
+    <value>Гил текущего персонажа</value>
+  </data>
+  <data name="S4DABE7A9FB24BE68" xml:space="preserve">
+    <value>Не получено</value>
+  </data>
+  <data name="S4ECF199A726B8C02" xml:space="preserve">
+    <value>{0}
+Полное сканирование инвентаря не подтвердило наличие кристалла души. Выполните обновление, войдя в игру этим персонажем.</value>
+  </data>
+  <data name="S5009238DBA6B31D6" xml:space="preserve">
+    <value>Лоты</value>
+  </data>
+  <data name="S507AB8B48C587489" xml:space="preserve">
+    <value>Запросы хранилища читают записанное содержимое, не открывая окна и не выполняя сохранение. Фильтруйте по itemIds, чтобы избежать больших ответов. В каждом разделе armoire/glamourDresser есть флаги requested и recorded: пустой список items подтверждает отсутствие предметов только при значениях true у обоих флагов и у success. Данные текущего сеанса доступны до сохранения; для других персонажей используется сохранённое содержимое.</value>
+  </data>
+  <data name="S51810D062D449400" xml:space="preserve">
+    <value>Результат проверки целостности базы данных: {0}</value>
+  </data>
+  <data name="S51CC35F461DF8E5D" xml:space="preserve">
+    <value>Ремесленник</value>
+  </data>
+  <data name="S5238D9BD03D543E6" xml:space="preserve">
+    <value>Рынок</value>
+  </data>
+  <data name="S526E0087CC3F254D" xml:space="preserve">
+    <value>Описание</value>
+  </data>
+  <data name="S530273ED78BF860C" xml:space="preserve">
+    <value>Перевод пока недоступен</value>
+  </data>
+  <data name="S531C7B28ABF27600" xml:space="preserve">
+    <value>Открыто</value>
+  </data>
+  <data name="S53AADE77CD69A77B" xml:space="preserve">
+    <value>Столбцы</value>
+  </data>
+  <data name="S53AD6F999B1F062F" xml:space="preserve">
+    <value>Не удалось сохранить</value>
+  </data>
+  <data name="S54E8726E32A86885" xml:space="preserve">
+    <value>{0} удалён, отслеживание заблокировано. Для возобновления разблокируйте персонажа в настройках.</value>
+  </data>
+  <data name="S5524E59B92D9ADCD" xml:space="preserve">
+    <value>Выберите язык интерфейса XA Database. Названия игровых объектов и имена персонажей останутся исходными.</value>
+  </data>
+  <data name="S55988E28A4E8720A" xml:space="preserve">
+    <value>Свернуть всё</value>
+  </data>
+  <data name="S5755F23F674BD5DA" xml:space="preserve">
+    <value>Глава FC</value>
+  </data>
+  <data name="S5891F2684B4BF803" xml:space="preserve">
+    <value>Добавляет действие XA «Поиск предмета» в поддерживаемые контекстные меню инвентаря и ищет этот конкретный предмет в XA Database.</value>
+  </data>
+  <data name="S58E7D7F6E1662598" xml:space="preserve">
+    <value>Оружейный сундук — левая рука</value>
+  </data>
+  <data name="S58EB9032E3BB83F0" xml:space="preserve">
+    <value>Слева</value>
+  </data>
+  <data name="S5A33F8409E586D79" xml:space="preserve">
+    <value>Сохранять при закрытии поддерживаемых окон. Изменения инвентаря всегда обновляют данные в памяти; эта настройка управляет записью на диск при закрытии окон.</value>
+  </data>
+  <data name="S5B4C12FBF94BF1C1" xml:space="preserve">
+    <value>ID FC</value>
+  </data>
+  <data name="S5B74691D55D47B39" xml:space="preserve">
+    <value>В этом снимке нет EXP текущего уровня. Войдите этим персонажем, обновите и сохраните данные.</value>
+  </data>
+  <data name="S5C2018499FDF1500" xml:space="preserve">
+    <value>{0}: персонаж удалён и заблокирован.</value>
+  </data>
+  <data name="S5D28A90F4498A814" xml:space="preserve">
+    <value>ошибка</value>
+  </data>
+  <data name="S5D8CF52C1C4EC7CA" xml:space="preserve">
+    <value>Пример использования (C#)</value>
+  </data>
+  <data name="S5DED1555FAF8F9E5" xml:space="preserve">
+    <value>quick_check не вернул ни одной строки.</value>
+  </data>
+  <data name="S5E43BDA04CBE18C9" xml:space="preserve">
+    <value>Уведомление в чате</value>
+  </data>
+  <data name="S5E5F27DEE7512C5E" xml:space="preserve">
+    <value>[XA.DB TASK] Открыто окно игры: {0} / {1}</value>
+  </data>
+  <data name="S5EB0FC10F3E55510" xml:space="preserve">
+    <value>Сумка чокобо 1</value>
+  </data>
+  <data name="S5F4A69C07975E1AA" xml:space="preserve">
+    <value>{0:F1}%</value>
+  </data>
+  <data name="S5FDA232AA9376960" xml:space="preserve">
+    <value>Дополнительная сумка чокобо 1</value>
+  </data>
+  <data name="S605C668DF84BCCAE" xml:space="preserve">
+    <value>Список участников FC относится к неизвестной или другой свободной компании</value>
+  </data>
+  <data name="S62212484A010D609" xml:space="preserve">
+    <value>Обновление списка телепортации не готово</value>
+  </data>
+  <data name="S62DA74D0E1AC5A15" xml:space="preserve">
+    <value>Проверка не пройдена</value>
+  </data>
+  <data name="S63309DFF733861CB" xml:space="preserve">
+    <value>По умолчанию отключено. XA Database хранит в памяти последние 50 строк журнала задач только в текущем сеансе плагина.</value>
+  </data>
+  <data name="S643B875F91589E9B" xml:space="preserve">
+    <value>Включить историю сохранений на текущий сеанс</value>
+  </data>
+  <data name="S648120E50128CE4B" xml:space="preserve">
+    <value>Сохранённые идентификационные данные FC изменились или неполны. Обновите панель обзора и повторите попытку.</value>
+  </data>
+  <data name="S6483AFB893DF7A10" xml:space="preserve">
+    <value>Все каналы используют префикс "XA.Database.".</value>
+  </data>
+  <data name="S64DC43DBD268266C" xml:space="preserve">
+    <value>Многоквартирный дом</value>
+  </data>
+  <data name="S64F9F54E398A68A7" xml:space="preserve">
+    <value>Нет данных о коллекциях. Нажмите «Обновить + Сохранить» для сканирования.</value>
+  </data>
+  <data name="S652BCC3A47842889" xml:space="preserve">
+    <value>Предмет</value>
+  </data>
+  <data name="S65A44DF709DACDDA" xml:space="preserve">
+    <value>{0}  ({1}/{2} — {3:F0}%)</value>
+  </data>
+  <data name="S65FBA0E4E7988077" xml:space="preserve">
+    <value>Ручное сохранение</value>
+  </data>
+  <data name="S66165E484B3957E6" xml:space="preserve">
+    <value>Автосохранение включено.</value>
+  </data>
+  <data name="S668BE2B6F9F431AC" xml:space="preserve">
+    <value>Недоступно в этой версии игры/Dalamud — сводки при наведении на вкладке «Поиск» по-прежнему доступны.</value>
+  </data>
+  <data name="S671F419BF85C14C4" xml:space="preserve">
+    <value>Контракт IPC v{0} — структурированные данные JSON содержат собственные поля версии.</value>
+  </data>
+  <data name="S672772570FB3B9BD" xml:space="preserve">
+    <value>Очистить историю сохранений</value>
+  </data>
+  <data name="S67B696468610B879" xml:space="preserve">
+    <value>Сводка</value>
+  </data>
+  <data name="S67BCB5484E24045A" xml:space="preserve">
+    <value>Бонусы</value>
+  </data>
+  <data name="S682FF08C1DD91C29" xml:space="preserve">
+    <value>Дополнительная сумка чокобо 2</value>
+  </data>
+  <data name="S686CE436123F0622" xml:space="preserve">
+    <value>Интервал {0} мин</value>
+  </data>
+  <data name="S68A4FB04C92888AA" xml:space="preserve">
+    <value>Копировать историю сохранений</value>
+  </data>
+  <data name="S68B3F4BFF6DE90AE" xml:space="preserve">
+    <value>Открыть папку</value>
+  </data>
+  <data name="S68FA606EF31A34A9" xml:space="preserve">
+    <value>{0}
+Кристалл души обнаружен в инвентаре или экипировке этого персонажа.</value>
+  </data>
+  <data name="S6B632DECB6D981B6" xml:space="preserve">
+    <value>CID</value>
+  </data>
+  <data name="S6BE1E8701C26E2E1" xml:space="preserve">
+    <value>Отключено — видны все персонажи XA Database.</value>
+  </data>
+  <data name="S6CAC174B20EED633" xml:space="preserve">
+    <value>Прогресс EXP отображается для доступных классов и профессий.</value>
+  </data>
+  <data name="S6D4037A75F32C071" xml:space="preserve">
+    <value>Запросы эфиритов читают последние наблюдения; они не обновляют данные и не выполняют телепортацию. False также может означать неизвестные, не собранные или скрытые данные либо отсутствие активного владельца. Проверяйте поля JSON known/capturedUtc, чтобы отличить недоступные данные от известного списка без нужной точки. Сохранённые права доступа могут устареть; ID эфирита общего дома совпадает с любой точкой с этим ID.</value>
+  </data>
+  <data name="S6E0CA8814D4969C9" xml:space="preserve">
+    <value>Для этого персонажа нет данных о Свободной компании.</value>
+  </data>
+  <data name="S6E2BE98D70C994BC" xml:space="preserve">
+    <value>Предметы слуг на рынке</value>
+  </data>
+  <data name="S6E7E3FC8E8CA98FE" xml:space="preserve">
+    <value>Сохранён снимок для {0} @ {1}</value>
+  </data>
+  <data name="S6EDC6879BEB0F393" xml:space="preserve">
+    <value>Учитывать исключения AutoRetainer</value>
+  </data>
+  <data name="S6EFCB202E938457F" xml:space="preserve">
+    <value>Выбранный сохранённый персонаж или FC изменились. Обновите панель обзора и повторите попытку.</value>
+  </data>
+  <data name="S6FEE88179FD7274A" xml:space="preserve">
+    <value>При выходе использован последний собранный кэш, поскольку персонаж уже выгружен; время актуальности снимка не обновлено.</value>
+  </data>
+  <data name="S702A2F55C4A6B92A" xml:space="preserve">
+    <value>Занято / Всего</value>
+  </data>
+  <data name="S70627669605E0A26" xml:space="preserve">
+    <value>Поиск предметов</value>
+  </data>
+  <data name="S70D5B5EA9CA0A258" xml:space="preserve">
+    <value>Сбор</value>
+  </data>
+  <data name="S712DA63171E0C9DE" xml:space="preserve">
+    <value>Разблокировать</value>
+  </data>
+  <data name="S7143F82330DF04E4" xml:space="preserve">
+    <value>Очки FC</value>
+  </data>
+  <data name="S71AE0714161A9498" xml:space="preserve">
+    <value>Менеджер окна журнала не готов</value>
+  </data>
+  <data name="S71B1C74C486A5DCF" xml:space="preserve">
+    <value>Сумка чокобо</value>
+  </data>
+  <data name="S71EEEA390FA8E110" xml:space="preserve">
+    <value>Сумки</value>
+  </data>
+  <data name="S72FA4473E6BE82AC" xml:space="preserve">
+    <value>Дополнительная сумка чокобо</value>
+  </data>
+  <data name="S739E9786026D87D7" xml:space="preserve">
+    <value>Список блокировки отслеживания персонажей</value>
+  </data>
+  <data name="S74A883A037BC227F" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="S74E5736F593F1F7C" xml:space="preserve">
+    <value>Контейнер валют не загружен</value>
+  </data>
+  <data name="S75081B593D15CF6E" xml:space="preserve">
+    <value>Выключено</value>
+  </data>
+  <data name="S758F487FE8E9FCC5" xml:space="preserve">
+    <value>Инвентарь</value>
+  </data>
+  <data name="S76757A198361CD6F" xml:space="preserve">
+    <value>Последняя проверка: {0} UTC</value>
+  </data>
+  <data name="S76988DD53306012C" xml:space="preserve">
+    <value>Текущее задание</value>
+  </data>
+  <data name="S76F5AD6722C4FC79" xml:space="preserve">
+    <value>Жильё</value>
+  </data>
+  <data name="S77C25F89EDB3A236" xml:space="preserve">
+    <value>Отслеживание этого персонажа заблокировано. Для возобновления удалите его из списка блокировки в настройках.</value>
+  </data>
+  <data name="S785FF7072D776EF4" xml:space="preserve">
+    <value>Нет данных о слугах.</value>
+  </data>
+  <data name="S78AE647DC5544D22" xml:space="preserve">
+    <value>Мир</value>
+  </data>
+  <data name="S78B72E20746EB54D" xml:space="preserve">
+    <value>Журнал задач XA DB</value>
+  </data>
+  <data name="S78DFD091DE30566A" xml:space="preserve">
+    <value>Допуски к левам</value>
+  </data>
+  <data name="S7936FC49B928F73E" xml:space="preserve">
+    <value>(Обзор)</value>
+  </data>
+  <data name="S7949B58313E57F0C" xml:space="preserve">
+    <value>Все совпадения</value>
+  </data>
+  <data name="S795415C55BAF7FF2" xml:space="preserve">
+    <value>XA Database v{0} — зарегистрировано каналов IPC: {1}</value>
+  </data>
+  <data name="S79689782061DEC13" xml:space="preserve">
+    <value>Ячейка</value>
+  </data>
+  <data name="S797CEA614A74E8AE" xml:space="preserve">
+    <value>x{0:N0}</value>
+  </data>
+  <data name="S7A33CB497CA4B0CD" xml:space="preserve">
+    <value>Старые записи персонажей для импорта не найдены.</value>
+  </data>
+  <data name="S7A9ED8ABF1F3B65C" xml:space="preserve">
+    <value>Автосохранение</value>
+  </data>
+  <data name="S7AFBCC671BB57FC7" xml:space="preserve">
+    <value>Физ. {0}  Ум. {1}  Такт. {2}</value>
+  </data>
+  <data name="S7C6DD5071A2AB51B" xml:space="preserve">
+    <value>Дальний магический DPS</value>
+  </data>
+  <data name="S7DDB44D8A533A753" xml:space="preserve">
+    <value>только что</value>
+  </data>
+  <data name="S7E172801E508DA80" xml:space="preserve">
+    <value>Абсолютный путь к xa.db</value>
+  </data>
+  <data name="S7E2026FB03F67459" xml:space="preserve">
+    <value>Вы используете старую базу данных.</value>
+  </data>
+  <data name="S7E78D0A004E26AC9" xml:space="preserve">
+    <value>Открывает XA Database при загрузке плагина и входе персонажа в игру.</value>
+  </data>
+  <data name="S7E7E49EADBB41ADC" xml:space="preserve">
+    <value>Удалить ({0})</value>
+  </data>
+  <data name="S7ECDBFEE6D1CE285" xml:space="preserve">
+    <value>Результаты не найдены.</value>
+  </data>
+  <data name="S7F149C0A3434A1BC" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S7F1E323B6272C620" xml:space="preserve">
+    <value>Исправно</value>
+  </data>
+  <data name="S7F36639E6C55C0E4" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S803B341E8F8F1C12" xml:space="preserve">
+    <value>I:{0} O:{1} D:{2} B:{3}</value>
+  </data>
+  <data name="S80642E10D85E4D7C" xml:space="preserve">
+    <value>Название текущей свободной компании</value>
+  </data>
+  <data name="S806A92F7904E36C4" xml:space="preserve">
+    <value>Проверка чтения и записи базы данных пройдена.</value>
+  </data>
+  <data name="S80D2E18C7DA9F0BE" xml:space="preserve">
+    <value>Запросы</value>
+  </data>
+  <data name="S80E8BFB2C2E94921" xml:space="preserve">
+    <value>{0} мин. назад</value>
+  </data>
+  <data name="S820A3236DFFB92C2" xml:space="preserve">
+    <value>Показывать версию в заголовке окна</value>
+  </data>
+  <data name="S826EE60777A292CF" xml:space="preserve">
+    <value>XA Database v{0}</value>
+  </data>
+  <data name="S836571F23070C0C3" xml:space="preserve">
+    <value>Свободная компания</value>
+  </data>
+  <data name="S83663FDFBBED7D6A" xml:space="preserve">
+    <value>Сохранённые данные FC содержат противоречивые идентификаторы. Сброс отменён.</value>
+  </data>
+  <data name="S83C59C259ABE3D4D" xml:space="preserve">
+    <value>Удерживайте Ctrl+Shift и нажмите, чтобы удалить {0} @ {1} и заблокировать отслеживание.
+CID: {2}
+Для возобновления разблокируйте персонажа в настройках.</value>
+  </data>
+  <data name="S83F0E02D70F1FEF0" xml:space="preserve">
+    <value>Откройте и закройте колокольчик призыва, чтобы загрузить данные слуг.</value>
+  </data>
+  <data name="S84B52E6E0DC000ED" xml:space="preserve">
+    <value>[XA.DB TASK] Импортировано старых персонажей: {0}; сохранено более надёжных существующих снимков: {1}. Затем старые таблицы были удалены.</value>
+  </data>
+  <data name="S852DB814C30CACC0" xml:space="preserve">
+    <value>Удалено персонажей: {0}. Их отслеживание заблокировано. Для возобновления разблокируйте их в настройках.</value>
+  </data>
+  <data name="S852ED02F998DD412" xml:space="preserve">
+    <value>Отслеживание этого персонажа заблокировано. Для возобновления удалите его из списка блокировки в настройках.</value>
+  </data>
+  <data name="S853F339DF46F0A58" xml:space="preserve">
+    <value>Удаление персонажей отменено: не удалось создать резервную копию базы данных.</value>
+  </data>
+  <data name="S855A3FA6112332ED" xml:space="preserve">
+    <value>Гил сундука FC обнулён у {0} сохранённых персонажей. Откройте сундук FC, чтобы считать сумму заново.</value>
+  </data>
+  <data name="S85E27073CA94E136" xml:space="preserve">
+    <value>Принимает uint aetheryteId; проверяет последний известный список текущего активного владельца независимо от персонажа, выбранного в интерфейсе</value>
+  </data>
+  <data name="S85EC36BE2B0206C2" xml:space="preserve">
+    <value>Прогресс MSQ ({0}/{1})</value>
+  </data>
+  <data name="S86DB9BC63F5AFA74" xml:space="preserve">
+    <value>Нет данных о воздушных кораблях или подводных лодках.</value>
+  </data>
+  <data name="S883361D5D682A157" xml:space="preserve">
+    <value>Справа</value>
+  </data>
+  <data name="S88FACAB79F71E893" xml:space="preserve">
+    <value>Воздушные корабли / подводные лодки</value>
+  </data>
+  <data name="S8945C2A3FCA746A8" xml:space="preserve">
+    <value>Собиратель</value>
+  </data>
+  <data name="S8A3C304DD1C2381A" xml:space="preserve">
+    <value>Другие персонажи:</value>
+  </data>
+  <data name="S8AF956F9FD6030F7" xml:space="preserve">
+    <value>Проверка состояния базы данных не пройдена: {0}</value>
+  </data>
+  <data name="S8B37596097474CAB" xml:space="preserve">
+    <value>Поиск предметов по всем персонажам...</value>
+  </data>
+  <data name="S8C390FC9B9A05E4D" xml:space="preserve">
+    <value>Великая компания</value>
+  </data>
+  <data name="S8C957B615C000EC7" xml:space="preserve">
+    <value>Последнее наблюдение: {0} UTC. Доступ к жилью может измениться.</value>
+  </data>
+  <data name="S8CA602145D13993B" xml:space="preserve">
+    <value>Места хранения:</value>
+  </data>
+  <data name="S8CD8E0AEC1823106" xml:space="preserve">
+    <value>Включить журнал задач на текущий сеанс</value>
+  </data>
+  <data name="S8D12B702F0536B92" xml:space="preserve">
+    <value>Не удалось сохранить снимок: {0}</value>
+  </data>
+  <data name="S8DACF2E422965C3D" xml:space="preserve">
+    <value>Сейчас посещается {0} (родной мир: {1}).</value>
+  </data>
+  <data name="S8E37953D23DACA5F" xml:space="preserve">
+    <value>Значение</value>
+  </data>
+  <data name="S8E6A6CCA7AAE1D1E" xml:space="preserve">
+    <value>Шаг</value>
+  </data>
+  <data name="S8E720885AEEB6B2D" xml:space="preserve">
+    <value>Снимок БД: {0}</value>
+  </data>
+  <data name="S8E80C529A5DB2577" xml:space="preserve">
+    <value>Данные совместимости старого формата FC Name|Tag|Points|Rank</value>
+  </data>
+  <data name="S8F49852F940E97B4" xml:space="preserve">
+    <value>Возвращает последний JSON с данными эфиритов для всех видимых сохранённых персонажей и текущего активного владельца</value>
+  </data>
+  <data name="S8F5DE833433F41F2" xml:space="preserve">
+    <value>Оркестрион</value>
+  </data>
+  <data name="S8F7B9CFDBEE1E0A3" xml:space="preserve">
+    <value>Поиск предмета</value>
+  </data>
+  <data name="S8F8D97D96A8ED13B" xml:space="preserve">
+    <value>Общий CSV экспортирован для {0} персонажей</value>
+  </data>
+  <data name="S9118F978E38C3A8A" xml:space="preserve">
+    <value>Дальний магический DPS</value>
+  </data>
+  <data name="S916D58222506FD4C" xml:space="preserve">
+    <value>Комод проекций</value>
+  </data>
+  <data name="S91DA9626894C82DD" xml:space="preserve">
+    <value>Сохранено</value>
+  </data>
+  <data name="S920E413C7D411B61" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="S92340695899BD2D8" xml:space="preserve">
+    <value>Активно</value>
+  </data>
+  <data name="S93601368FCC03824" xml:space="preserve">
+    <value>Сохранение снимка пропущено: открыт просмотр сохранённого персонажа.</value>
+  </data>
+  <data name="S9364D6EDC9C8CDB1" xml:space="preserve">
+    <value>Нет заблокированных персонажей.</value>
+  </data>
+  <data name="S9450D833FA7707C7" xml:space="preserve">
+    <value>Общие настройки</value>
+  </data>
+  <data name="S9489390AF58BFDD4" xml:space="preserve">
+    <value>Удача</value>
+  </data>
+  <data name="S9498B8226C134D15" xml:space="preserve">
+    <value>Список участников FC не загружен</value>
+  </data>
+  <data name="S9509D8DE0EED2389" xml:space="preserve">
+    <value>Менеджер слуг не готов</value>
+  </data>
+  <data name="S955BF878F88C8B2F" xml:space="preserve">
+    <value>Ручное обновление</value>
+  </data>
+  <data name="S96276AF7B2E4B197" xml:space="preserve">
+    <value>Недоступно — все персонажи будут показаны, пока IPC AutoRetainer не будет готов.</value>
+  </data>
+  <data name="S96C413A437B0EF16" xml:space="preserve">
+    <value>Сводка по персонажам</value>
+  </data>
+  <data name="S96E38E17EB18192D" xml:space="preserve">
+    <value>Введите не менее 2 символов для поиска.</value>
+  </data>
+  <data name="S9713A19874F0AEDA" xml:space="preserve">
+    <value>Тег FC</value>
+  </data>
+  <data name="S971BC2700A186A8C" xml:space="preserve">
+    <value>Предупреждения: {0}</value>
+  </data>
+  <data name="S97217056314E4E3D" xml:space="preserve">
+    <value>Общее количество гилов у всех слуг</value>
+  </data>
+  <data name="S97948DFAFA91968A" xml:space="preserve">
+    <value>Спутники</value>
+  </data>
+  <data name="S97E55078F6B87EFC" xml:space="preserve">
+    <value>Инвентарь 4</value>
+  </data>
+  <data name="S97F1848D17CB68CE" xml:space="preserve">
+    <value>CSV экспортирован для {0}</value>
+  </data>
+  <data name="S9834A14AB9BCAA0F" xml:space="preserve">
+    <value>частично</value>
+  </data>
+  <data name="S987A1C5A0E17C80D" xml:space="preserve">
+    <value>Контекст персонажа для списка телепортации не готов</value>
+  </data>
+  <data name="S98F7D5C0A10E1ED4" xml:space="preserve">
+    <value>Сбросить точный поиск</value>
+  </data>
+  <data name="S997922DD3C5AA112" xml:space="preserve">
+    <value>Снимок не сохранён: отслеживание персонажа заблокировано.</value>
+  </data>
+  <data name="S99AF6606FF9D6CD5" xml:space="preserve">
+    <value>Меню</value>
+  </data>
+  <data name="S99C577EE1073B92F" xml:space="preserve">
+    <value>Открыть окно XA Database (псевдоним)</value>
+  </data>
+  <data name="S9A1392EA28AA061D" xml:space="preserve">
+    <value>Сумка чокобо 2</value>
+  </data>
+  <data name="S9A1AE78E1DAE970C" xml:space="preserve">
+    <value>Данные профессий персонажа не загружены</value>
+  </data>
+  <data name="S9A6E12C4DEC2A93D" xml:space="preserve">
+    <value>Собиратель</value>
+  </data>
+  <data name="S9BB0DFCBD9579255" xml:space="preserve">
+    <value>Открыто: {0}</value>
+  </data>
+  <data name="S9D58D099BBDD310C" xml:space="preserve">
+    <value>x{0}</value>
+  </data>
+  <data name="S9D6322C1F4D9D3F3" xml:space="preserve">
+    <value>Вход</value>
+  </data>
+  <data name="S9D76144A3E2642B6" xml:space="preserve">
+    <value>(в сети / всего)</value>
+  </data>
+  <data name="S9E6B716D97B704E2" xml:space="preserve">
+    <value>Скрывает отсутствующих или исключённых в AutoRetainer персонажей из общих списков, итогов, поиска, IPC и экспорта всех персонажей. Сохранённые данные XA не удаляются.</value>
+  </data>
+  <data name="S9E86248CF2351E38" xml:space="preserve">
+    <value>Этап</value>
+  </data>
+  <data name="S9EC602358BBD02A3" xml:space="preserve">
+    <value>Проверка состояния базы данных ещё не выполнялась.</value>
+  </data>
+  <data name="S9F51D4A665936F28" xml:space="preserve">
+    <value>Оружейный сундук - Ожерелье</value>
+  </data>
+  <data name="S9F5B023A413A7D07" xml:space="preserve">
+    <value>Развернуть всё</value>
+  </data>
+  <data name="S9F9FEADE761D22F3" xml:space="preserve">
+    <value>Коллекции</value>
+  </data>
+  <data name="SA0F7892F5D452CA2" xml:space="preserve">
+    <value>Последнее наблюдение</value>
+  </data>
+  <data name="SA1794783AAB72D20" xml:space="preserve">
+    <value>Не в сети</value>
+  </data>
+  <data name="SA1868771C2BB703D" xml:space="preserve">
+    <value>[XA.DB TASK] Не удалось импортировать старые данные: {0}</value>
+  </data>
+  <data name="SA2121F16853860BC" xml:space="preserve">
+    <value>Сохранение снимка не поставлено в очередь: запрос не принадлежит ни одному вошедшему в игру персонажу.</value>
+  </data>
+  <data name="SA28C0B434AC17106" xml:space="preserve">
+    <value>Выбрать {0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SA2BB34780AF80CF9" xml:space="preserve">
+    <value>Глава</value>
+  </data>
+  <data name="SA2F0DB545036B94D" xml:space="preserve">
+    <value>XASlave</value>
+  </data>
+  <data name="SA3E5F172F82C2317" xml:space="preserve">
+    <value>Количество персонажей в сводке подсказки. Первыми показываются самые новые снимки из `xa.db`.</value>
+  </data>
+  <data name="SA3F34A20146A0680" xml:space="preserve">
+    <value>Занятость инвентаря</value>
+  </data>
+  <data name="SA4130D7D2C3A137F" xml:space="preserve">
+    <value>Ранг</value>
+  </data>
+  <data name="SA424E33D90931D1E" xml:space="preserve">
+    <value>Не открыто</value>
+  </data>
+  <data name="SA491A33C72CD4D18" xml:space="preserve">
+    <value>Целитель</value>
+  </data>
+  <data name="SA4D50FB854036548" xml:space="preserve">
+    <value>Частично</value>
+  </data>
+  <data name="SA4FE65264EF7DBB3" xml:space="preserve">
+    <value>Язык</value>
+  </data>
+  <data name="SA574AACE826263DE" xml:space="preserve">
+    <value>Этапы MSQ</value>
+  </data>
+  <data name="SA5B0296939B206E1" xml:space="preserve">
+    <value>Показывает общее количество предметов по данным XA и последние места их хранения у персонажей во всплывающих подсказках игры. Та же сводка появляется при наведении на вкладке «Поиск».</value>
+  </data>
+  <data name="SA5F35A892DF946EC" xml:space="preserve">
+    <value>Менеджеры коллекций персонажа не готовы</value>
+  </data>
+  <data name="SA61A3CABF1C81876" xml:space="preserve">
+    <value>Оружейный сундук - Ступни</value>
+  </data>
+  <data name="SA6694466BC38DF28" xml:space="preserve">
+    <value>Нет сохранённых идентификационных данных FC.</value>
+  </data>
+  <data name="SA688D83AE8586526" xml:space="preserve">
+    <value>HQ</value>
+  </data>
+  <data name="SA8494C12F2243903" xml:space="preserve">
+    <value>Нарушения</value>
+  </data>
+  <data name="SA862C65B8647E545" xml:space="preserve">
+    <value>Сохранение снимка пропущено: у кэшированных данных при выходе нет достоверного времени обновления из игры.</value>
+  </data>
+  <data name="SA8A06E4A5695553C" xml:space="preserve">
+    <value>Зона</value>
+  </data>
+  <data name="SA8AAFEAEFEBEBFEB" xml:space="preserve">
+    <value>Отслеживание персонажа заблокировано. Уберите его из списка блокировки отслеживания, чтобы снова сохранять данные.</value>
+  </data>
+  <data name="SA8E05CD7F798AF14" xml:space="preserve">
+    <value>Войдите в мастерскую FC в игре, затем нажмите «Обновить + Сохранить».</value>
+  </data>
+  <data name="SA959E6F6ECA81D04" xml:space="preserve">
+    <value>Оружейный сундук - Руки</value>
+  </data>
+  <data name="SA988B37F49A349A0" xml:space="preserve">
+    <value>Оружейный сундук - Кольцо</value>
+  </data>
+  <data name="SA9BE9C3E9AB66E18" xml:space="preserve">
+    <value>Кол-во</value>
+  </data>
+  <data name="SA9D5371006FE45F8" xml:space="preserve">
+    <value>История сохранений пока пуста.</value>
+  </data>
+  <data name="SA9F1E35C9FE5517A" xml:space="preserve">
+    <value>Добавить поиск предмета в контекстное меню инвентаря</value>
+  </data>
+  <data name="SAA3F5DEBF5EB6E68" xml:space="preserve">
+    <value>Просмотр персонажа:</value>
+  </data>
+  <data name="SAB0171CA0494D441" xml:space="preserve">
+    <value>Ожидание</value>
+  </data>
+  <data name="SAB2882C86465B1DA" xml:space="preserve">
+    <value>ИТОГО</value>
+  </data>
+  <data name="SAB3AF211E9EEBBEC" xml:space="preserve">
+    <value>Участники FC</value>
+  </data>
+  <data name="SAB6378F0885BFB60" xml:space="preserve">
+    <value>Ур.</value>
+  </data>
+  <data name="SABB200F25D1FB014" xml:space="preserve">
+    <value>Сводки инвентаря</value>
+  </data>
+  <data name="SABB2E54884775F3C" xml:space="preserve">
+    <value>Подробность: {0}</value>
+  </data>
+  <data name="SAC7A6A60D24F99F6" xml:space="preserve">
+    <value>  Нет выставленных на рынок предметов.</value>
+  </data>
+  <data name="SACA1325D67104EA6" xml:space="preserve">
+    <value>Показывать места хранения в подсказках предметов</value>
+  </data>
+  <data name="SAD617A0FDD57E3F4" xml:space="preserve">
+    <value>Профессия</value>
+  </data>
+  <data name="SAD8B5B29358AFA5A" xml:space="preserve">
+    <value>Поручение</value>
+  </data>
+  <data name="SADDD098B139F1CFF" xml:space="preserve">
+    <value>Первичная загрузка</value>
+  </data>
+  <data name="SADEDC646019442F1" xml:space="preserve">
+    <value>Ремесленник</value>
+  </data>
+  <data name="SAE5F833FA701EC8D" xml:space="preserve">
+    <value>[XA.DB TASK] Не удалось очистить всё: {0}</value>
+  </data>
+  <data name="SAEB5A6A9785A3CC1" xml:space="preserve">
+    <value>{0}: данные собраны с предупреждением: {1}.</value>
+  </data>
+  <data name="SAEF7DE28D52977F1" xml:space="preserve">
+    <value>Сервер</value>
+  </data>
+  <data name="SAF888094231C6561" xml:space="preserve">
+    <value>Удерживайте Ctrl+Shift, чтобы разрешить удаление {0}.</value>
+  </data>
+  <data name="SB0B9FE24FFA96291" xml:space="preserve">
+    <value>Вручную</value>
+  </data>
+  <data name="SB0F730C3E78A1EB2" xml:space="preserve">
+    <value>Эфириты</value>
+  </data>
+  <data name="SB12E2712E9E99A3B" xml:space="preserve">
+    <value>Местоположение поместья FC</value>
+  </data>
+  <data name="SB1F76909EFB5D36B" xml:space="preserve">
+    <value>Отслеживаемые окна игры сейчас не открыты.</value>
+  </data>
+  <data name="SB2800D263D727654" xml:space="preserve">
+    <value>  Занятость считается по ячейкам; части сохранённых комплектов отображаются отдельно.</value>
+  </data>
+  <data name="SB2BFEB1B9ADA2E3D" xml:space="preserve">
+    <value>Не удалось удалить: {0}</value>
+  </data>
+  <data name="SB318E37E09357EB7" xml:space="preserve">
+    <value>Текущие задания</value>
+  </data>
+  <data name="SB34D7B18C0DBEE86" xml:space="preserve">
+    <value>Отменить массовое удаление</value>
+  </data>
+  <data name="SB39E4A4790298D90" xml:space="preserve">
+    <value>[XA.DB TASK] Событие закрытия окна: {0} / {1}</value>
+  </data>
+  <data name="SB3C01D8CCBED5270" xml:space="preserve">
+    <value>Невозможно прочитать ни один согласованный набор контейнеров инвентаря</value>
+  </data>
+  <data name="SB3F76A175A725BD3" xml:space="preserve">
+    <value>Эфиритов в каталоге: {0}; состояние сбора неизвестно.</value>
+  </data>
+  <data name="SB4777CCC172FB07E" xml:space="preserve">
+    <value>FC</value>
+  </data>
+  <data name="SB502B407719D0563" xml:space="preserve">
+    <value>Кристаллы</value>
+  </data>
+  <data name="SB552B02D742811C9" xml:space="preserve">
+    <value>Очистить все таблицы и начать заново</value>
+  </data>
+  <data name="SB59019D8F40E7908" xml:space="preserve">
+    <value>Дальний физический DPS</value>
+  </data>
+  <data name="SB613C01692CF23F5" xml:space="preserve">
+    <value>Союзные племена</value>
+  </data>
+  <data name="SB764CDC0EAB71374" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="SB78B07226640BD2E" xml:space="preserve">
+    <value>Откройте список продаж слуги для сканирования выставленных предметов.</value>
+  </data>
+  <data name="SB80380DD3DDB3EC1" xml:space="preserve">
+    <value>Не удалось очистить всё: {0}</value>
+  </data>
+  <data name="SB867DAB544C4E5F7" xml:space="preserve">
+    <value>  Записано: пусто.</value>
+  </data>
+  <data name="SB8DE8E60AD9E726A" xml:space="preserve">
+    <value>Интервал (минуты)</value>
+  </data>
+  <data name="SB9D80D581212AD1A" xml:space="preserve">
+    <value>Открыть окно XA Database</value>
+  </data>
+  <data name="SBA45470FE0E22ABC" xml:space="preserve">
+    <value>Не удалось собрать данные при закрытии окна {0}.</value>
+  </data>
+  <data name="SBA691BA042BCEDD9" xml:space="preserve">
+    <value>недоступно</value>
+  </data>
+  <data name="SBAADDF70FB5D432B" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="SBAE22B4F08D82B59" xml:space="preserve">
+    <value>Точный поиск предмета: {0}</value>
+  </data>
+  <data name="SBB18B95A3B1F6A33" xml:space="preserve">
+    <value>Искать предметы всех сохранённых персонажей в инвентаре, у слуг, в сумках чокобо, шкафу и комоде проекций.</value>
+  </data>
+  <data name="SBB5153D6568D6F9E" xml:space="preserve">
+    <value>Нет данных MSQ. Нажмите «Обновить + Сохранить» для сканирования.</value>
+  </data>
+  <data name="SBBE5A18AE4D74103" xml:space="preserve">
+    <value>Импортировано старых персонажей: {0}, сохранено более надёжных существующих снимков: {1}. Старые таблицы удалены.</value>
+  </data>
+  <data name="SBC8C83215FD632BB" xml:space="preserve">
+    <value>Дальний физический DPS</value>
+  </data>
+  <data name="SBD07E6A93FEEC1A8" xml:space="preserve">
+    <value>Поместье</value>
+  </data>
+  <data name="SBDD254B65BAAC169" xml:space="preserve">
+    <value>Конфигурация</value>
+  </data>
+  <data name="SBE302FBE8D2665C1" xml:space="preserve">
+    <value>{0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SBEE96D7D9CC73E10" xml:space="preserve">
+    <value>Участники FC</value>
+  </data>
+  <data name="SC0086F23DCDDCDDA" xml:space="preserve">
+    <value>Мастерская</value>
+  </data>
+  <data name="SC00A0EC37FE95916" xml:space="preserve">
+    <value>Оружейный сундук</value>
+  </data>
+  <data name="SC03A80AD728B58F9" xml:space="preserve">
+    <value>Предметы слуг (разных: {0}, всего: {1})</value>
+  </data>
+  <data name="SC0B21FB164DEEFC9" xml:space="preserve">
+    <value>Танк</value>
+  </data>
+  <data name="SC107EB2D7191EEAC" xml:space="preserve">
+    <value>Менеджер телепортации не готов</value>
+  </data>
+  <data name="SC208ED8EADE47B2E" xml:space="preserve">
+    <value>{0}
+Класс не открыт.</value>
+  </data>
+  <data name="SC25F85967D4C3D73" xml:space="preserve">
+    <value>{0}ч {1}м назад</value>
+  </data>
+  <data name="SC2E11723919F5E0E" xml:space="preserve">
+    <value>Уровень {0}: {1:N0} / {2:N0} EXP
+Записано: {3}</value>
+  </data>
+  <data name="SC4DC8A3877A429EB" xml:space="preserve">
+    <value>Надето</value>
+  </data>
+  <data name="SC52FF5EA803D5775" xml:space="preserve">
+    <value>Очистить выбор</value>
+  </data>
+  <data name="SC65D265A9C88ECAC" xml:space="preserve">
+    <value>Проверить состояние базы данных</value>
+  </data>
+  <data name="SC6E26D849FA4605D" xml:space="preserve">
+    <value>{0}
+Кристалл души не найден. Профессия не открыта.</value>
+  </data>
+  <data name="SC73044BDFF3114B3" xml:space="preserve">
+    <value>Журнал задач пока пуст.</value>
+  </data>
+  <data name="SC73223506E8427EB" xml:space="preserve">
+    <value>  Нет данных инвентаря — вызовите этого слугу у колокольчика призыва.</value>
+  </data>
+  <data name="SC7B8066B8698C156" xml:space="preserve">
+    <value>Ошибка импорта старых данных: {0}</value>
+  </data>
+  <data name="SC7D6D84ECF8CAA8E" xml:space="preserve">
+    <value>Выберите хотя бы одного допустимого персонажа для удаления.</value>
+  </data>
+  <data name="SC86898B4947C86AC" xml:space="preserve">
+    <value>Персонаж разблокирован. Войдите снова или используйте «Обновить + Сохранить», чтобы возобновить отслеживание.</value>
+  </data>
+  <data name="SC89A0B1587027C5F" xml:space="preserve">
+    <value>Развед.</value>
+  </data>
+  <data name="SC8E0A64665C94C76" xml:space="preserve">
+    <value>Совместное жильё — район {0}, участок {1}</value>
+  </data>
+  <data name="SC9B3C38247F744E1" xml:space="preserve">
+    <value>Всего</value>
+  </data>
+  <data name="SCA24FB4A2E279918" xml:space="preserve">
+    <value>{0}: x{1:N0}</value>
+  </data>
+  <data name="SCB1AB2421A96749A" xml:space="preserve">
+    <value>Сейчас нет персонажа, доступного для удаления.</value>
+  </data>
+  <data name="SCC905D20E65F493B" xml:space="preserve">
+    <value>Сохранено</value>
+  </data>
+  <data name="SCE415759F2178383" xml:space="preserve">
+    <value>Карты Triple Triad</value>
+  </data>
+  <data name="SCE4683E7013A18CD" xml:space="preserve">
+    <value>Канал</value>
+  </data>
+  <data name="SCEA4D2E010B8FD52" xml:space="preserve">
+    <value>Очистить выбор</value>
+  </data>
+  <data name="SCEE6B4FDFF8FDABD" xml:space="preserve">
+    <value>Выход из игры</value>
+  </data>
+  <data name="SCEFAADD2A645EFF3" xml:space="preserve">
+    <value>Поместье FC</value>
+  </data>
+  <data name="SCF16C931E55C065E" xml:space="preserve">
+    <value>Экспорт CSV текущего персонажа</value>
+  </data>
+  <data name="SCF831580BA2855D7" xml:space="preserve">
+    <value>Сохранение снимка поставлено в очередь: {0}</value>
+  </data>
+  <data name="SCFCF56BCF7B01E33" xml:space="preserve">
+    <value>Других персонажей: {0}.</value>
+  </data>
+  <data name="SD011043D0E341B67" xml:space="preserve">
+    <value>Регион / Сервер / Мир</value>
+  </data>
+  <data name="SD0527E4B3D658351" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="SD079EE92C1CB3559" xml:space="preserve">
+    <value>Валюты</value>
+  </data>
+  <data name="SD12264858FCA986B" xml:space="preserve">
+    <value>{0} Ур.{1}</value>
+  </data>
+  <data name="SD1EC69E64B9609D0" xml:space="preserve">
+    <value>Выбрать все</value>
+  </data>
+  <data name="SD2F0D818AF8ED861" xml:space="preserve">
+    <value>Откройте список участников FC в игре, затем нажмите «Обновить + Сохранить».</value>
+  </data>
+  <data name="SD307EB2C321B2036" xml:space="preserve">
+    <value>Включено — контекстные меню инвентаря могут искать конкретные предметы в XA Database.</value>
+  </data>
+  <data name="SD320934FCE8B9E7E" xml:space="preserve">
+    <value>Текущие кредиты / очки свободной компании</value>
+  </data>
+  <data name="SD330614BD85EA7A2" xml:space="preserve">
+    <value>[XA.DB TASK] Сохранён снимок для {0} @ {1} через {2} ({3}).</value>
+  </data>
+  <data name="SD3A008EF1335692D" xml:space="preserve">
+    <value>Регион</value>
+  </data>
+  <data name="SD426CE3B64412927" xml:space="preserve">
+    <value>{0}ч {1}м</value>
+  </data>
+  <data name="SD4B1EA5708DD5329" xml:space="preserve">
+    <value>Обзор</value>
+  </data>
+  <data name="SD55645A6E1EA8A64" xml:space="preserve">
+    <value>[XA.DB TASK] Ошибка сохранения: {0}</value>
+  </data>
+  <data name="SD8D42034D6422720" xml:space="preserve">
+    <value>JSON экспортирован для {0}</value>
+  </data>
+  <data name="SD9D4CE98764A7DBA" xml:space="preserve">
+    <value>Активные задания не обнаружены. Нажмите «Обновить + Сохранить» для сканирования.</value>
+  </data>
+  <data name="SDAA770F1592059A7" xml:space="preserve">
+    <value>Недоступно — перехват подсказок предметов не найден.</value>
+  </data>
+  <data name="SDB3532CBED9597AF" xml:space="preserve">
+    <value>Автосохранение</value>
+  </data>
+  <data name="SDB3BB14865C18617" xml:space="preserve">
+    <value>{0:N0}</value>
+  </data>
+  <data name="SDB9FBD6554DCB8D4" xml:space="preserve">
+    <value>Сундук FC</value>
+  </data>
+  <data name="SDBA11490683A59BB" xml:space="preserve">
+    <value>Удерживайте Ctrl и нажмите, чтобы удалить выбранных видимых персонажей и заблокировать их отслеживание. Разблокировать их можно в настройках.</value>
+  </data>
+  <data name="SDC524BD73DB451F0" xml:space="preserve">
+    <value>Сохранение снимка пропущено: текущие или кэшированные данные персонажа ещё не готовы.</value>
+  </data>
+  <data name="SDC547787116B1A2A" xml:space="preserve">
+    <value>Показывать только результаты</value>
+  </data>
+  <data name="SDC937B59892604F5" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="SDCD1D5223F73B3A9" xml:space="preserve">
+    <value>Имя</value>
+  </data>
+  <data name="SDCD82030EF28EC51" xml:space="preserve">
+    <value>Выберите персонажа...</value>
+  </data>
+  <data name="SDD2CCFB954BF5236" xml:space="preserve">
+    <value>Показать всех слуг (инвентарь + рынок)</value>
+  </data>
+  <data name="SDD658E234182F543" xml:space="preserve">
+    <value>Совместное жильё</value>
+  </data>
+  <data name="SDDD1F007BB41D9A7" xml:space="preserve">
+    <value>Выбранный персонаж больше не существует. Обновите список персонажей перед удалением.</value>
+  </data>
+  <data name="SDDD9818ABACFDE7A" xml:space="preserve">
+    <value>доступно</value>
+  </data>
+  <data name="SDDF63F9862028E8F" xml:space="preserve">
+    <value>Идентификационные данные жилья не подтверждены в контексте текущего персонажа</value>
+  </data>
+  <data name="SDE303D9350FD81D1" xml:space="preserve">
+    <value>[XA] База данных сохранена.</value>
+  </data>
+  <data name="SDEA3CB92C7E4A0C5" xml:space="preserve">
+    <value>Оружейный сундук - Правая рука</value>
+  </data>
+  <data name="SDEB3B90A8780B039" xml:space="preserve">
+    <value>{0}: {1}; сохранено предыдущее значение{2}.</value>
+  </data>
+  <data name="SDF27398427D31589" xml:space="preserve">
+    <value>Инвентарь 1</value>
+  </data>
+  <data name="SDF6D1C33CD03C59D" xml:space="preserve">
+    <value>Импортировать старые таблицы</value>
+  </data>
+  <data name="SE04C2DDD2A5361F4" xml:space="preserve">
+    <value>Поиск предметов по всем персонажам (принимает строку запроса, возвращает результаты с разделителем |)</value>
+  </data>
+  <data name="SE2002A0014557FF5" xml:space="preserve">
+    <value>Установите 0 для отключения. Данные всегда сохраняются при входе, выходе и ручном нажатии «Обновить + Сохранить».</value>
+  </data>
+  <data name="SE35DC648BBCD2B96" xml:space="preserve">
+    <value>EXP не записан</value>
+  </data>
+  <data name="SE42E8D06685543A4" xml:space="preserve">
+    <value>Personal Estate|Apartment (разделитель |)</value>
+  </data>
+  <data name="SE437ADAA5C9E502E" xml:space="preserve">
+    <value>Истина, когда персонаж загружен</value>
+  </data>
+  <data name="SE4418F9CA9F6B472" xml:space="preserve">
+    <value>Импорт старых данных</value>
+  </data>
+  <data name="SE45EED6A3DFD03A0" xml:space="preserve">
+    <value>Для удаления персонажей требуется отдельная транзакция.</value>
+  </data>
+  <data name="SE5B321D75386340D" xml:space="preserve">
+    <value>Ближний DPS</value>
+  </data>
+  <data name="SE61D3A1625505269" xml:space="preserve">
+    <value>Удалённые персонажи остаются заблокированными после перезапуска и входа в игру. Разблокируйте персонажа, чтобы возобновить отслеживание при следующем входе или через «Обновить + Сохранить»; удалённые данные не восстанавливаются.</value>
+  </data>
+  <data name="SE685A07AD757F3C4" xml:space="preserve">
+    <value>Данные персонажей очищены. Блокировки отслеживания сохранены. Используйте «Обновить + Сохранить», чтобы начать заново.</value>
+  </data>
+  <data name="SE6AB252C08D28979" xml:space="preserve">
+    <value>Владелец списка телепортации или его состояние готовности изменились</value>
+  </data>
+  <data name="SE6CC224ED3E58C4F" xml:space="preserve">
+    <value>Нет данных о личном жилье. Нажмите «Обновить + Сохранить» для сканирования.</value>
+  </data>
+  <data name="SE6E7D5ED3AAA1051" xml:space="preserve">
+    <value>{0} (HQ)</value>
+  </data>
+  <data name="SE7E0204D2A5B7E0F" xml:space="preserve">
+    <value>Получено: {0:N0}</value>
+  </data>
+  <data name="SE80688389CF0B99B" xml:space="preserve">
+    <value>Возможно, этот персонаж не состоит в Свободной компании.</value>
+  </data>
+  <data name="SE82F4ACA307BB935" xml:space="preserve">
+    <value>Текущий персонаж</value>
+  </data>
+  <data name="SE8B89A4B72C1832E" xml:space="preserve">
+    <value>Процент выполнения</value>
+  </data>
+  <data name="SE938945C6BB292AC" xml:space="preserve">
+    <value>Всего гилов у слуг:</value>
+  </data>
+  <data name="SE93901090AB95988" xml:space="preserve">
+    <value>Сравнение коллекций</value>
+  </data>
+  <data name="SEA7289B581086653" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="SEA8B9668F931444F" xml:space="preserve">
+    <value>Владелец журнала не загружен</value>
+  </data>
+  <data name="SEC46D9C8A33336BE" xml:space="preserve">
+    <value>Принимает ulong contentId (0 = текущий персонаж в игре); возвращает последний JSON эфиритов с known/capturedUtc</value>
+  </data>
+  <data name="SED6CFB97F27724B6" xml:space="preserve">
+    <value>Сообщать о сохранении в чате</value>
+  </data>
+  <data name="SEE55294545B15231" xml:space="preserve">
+    <value>Подробности: {0}</value>
+  </data>
+  <data name="SEF1E91348DADBE69" xml:space="preserve">
+    <value>Сравнение прогресса MSQ</value>
+  </data>
+  <data name="SEFA8C4D583534C3D" xml:space="preserve">
+    <value>Выбранных скрытых персонажей: {0}. Они не будут удалены.</value>
+  </data>
+  <data name="SF09E3D9BA4EFD3E8" xml:space="preserve">
+    <value>Вернитесь в свой мир и нажмите «Обновить + Сохранить», чтобы собрать данные FC.</value>
+  </data>
+  <data name="SF0A2142C1820F81D" xml:space="preserve">
+    <value>Отслеживание персонажа было заблокировано до сохранения снимка.</value>
+  </data>
+  <data name="SF0C2BAF16F0410E5" xml:space="preserve">
+    <value>Наблюдение за окнами (сохранение при закрытии)</value>
+  </data>
+  <data name="SF0D747B84631FC18" xml:space="preserve">
+    <value>Схема v{0} | Снимок v{1}</value>
+  </data>
+  <data name="SF0F47832EB42A20B" xml:space="preserve">
+    <value>  Нет предметов.</value>
+  </data>
+  <data name="SF1878A5BD2C9D20B" xml:space="preserve">
+    <value>Личное поместье</value>
+  </data>
+  <data name="SF24884EE8565D312" xml:space="preserve">
+    <value>/xadb — открыть/закрыть</value>
+  </data>
+  <data name="SF2D1DAB083102E34" xml:space="preserve">
+    <value>NPC</value>
+  </data>
+  <data name="SF2E8E71245A07260" xml:space="preserve">
+    <value>Посетите казармы GC в игре, затем нажмите «Обновить + Сохранить».</value>
+  </data>
+  <data name="SF34A19D89FD8CB67" xml:space="preserve">
+    <value>[{0}] {1} • {2} • {3}</value>
+  </data>
+  <data name="SF4501F9C69B92A4C" xml:space="preserve">
+    <value>Поиск предметов по названию (от 2 символов)...</value>
+  </data>
+  <data name="SF516BD9A92A2DE05" xml:space="preserve">
+    <value>Нет сохранённых персонажей для сравнения. Обновите незаблокированного персонажа или разблокируйте одного в настройках.</value>
+  </data>
+  <data name="SF5617F8C9B05F622" xml:space="preserve">
+    <value>{0}  (Ур.{1} — {2:N0} гилов — предметов: {3} — объявлений: {4}){5}</value>
+  </data>
+  <data name="SF5B7D7E61AF50E53" xml:space="preserve">
+    <value>{0:P1}</value>
+  </data>
+  <data name="SF5C315AC19B52DE9" xml:space="preserve">
+    <value>Оружейный сундук — кристалл души</value>
+  </data>
+  <data name="SF61D94609DC79860" xml:space="preserve">
+    <value>Активно — видно: {0}, исключено AutoRetainer: {1}.</value>
+  </data>
+  <data name="SF62AB4CE4380C1B9" xml:space="preserve">
+    <value>Поиск имени или мира...</value>
+  </data>
+  <data name="SF6D138F3CF697C27" xml:space="preserve">
+    <value>Достигнут максимальный уровень ({0}).</value>
+  </data>
+  <data name="SF6D971AC4FC827FF" xml:space="preserve">
+    <value>Получено: {0}</value>
+  </data>
+  <data name="SF70265942B7EE22A" xml:space="preserve">
+    <value>Сбросить сохранённое количество гилов в сундуке до 0 для персонажей этой FC. Откройте сундук FC, чтобы собрать данные заново.</value>
+  </data>
+  <data name="SF810B66877419CE9" xml:space="preserve">
+    <value>Актуально</value>
+  </data>
+  <data name="SF9130E467E662842" xml:space="preserve">
+    <value>Название FC</value>
+  </data>
+  <data name="SF965BCF31BC65565" xml:space="preserve">
+    <value>Продажа на рынке ({0})</value>
+  </data>
+  <data name="SF97E9DA0E3B879F0" xml:space="preserve">
+    <value>Другое</value>
+  </data>
+  <data name="SFA7FE67124E94375" xml:space="preserve">
+    <value>База данных</value>
+  </data>
+  <data name="SFAA84857F907DE9E" xml:space="preserve">
+    <value>Полная очистка отменена: не удалось создать резервную копию базы данных.</value>
+  </data>
+  <data name="SFACEC2FA18C36E6B" xml:space="preserve">
+    <value>Первоначальная загрузка</value>
+  </data>
+  <data name="SFB320BF05EEC7E4E" xml:space="preserve">
+    <value>NPC#{0}</value>
+  </data>
+  <data name="SFB688F3BD39F2E80" xml:space="preserve">
+    <value>    {0} (открыто)</value>
+  </data>
+  <data name="SFB8E7A1A3CB7B25D" xml:space="preserve">
+    <value>Предметы</value>
+  </data>
+  <data name="SFBB2A6DF2066E08D" xml:space="preserve">
+    <value>Обновление схемы отклонено, так как не удалось создать резервную копию базы данных.</value>
+  </data>
+  <data name="SFC35544112753F37" xml:space="preserve">
+    <value>Включить наблюдение за окнами</value>
+  </data>
+  <data name="SFC601080C7F26A25" xml:space="preserve">
+    <value>Показать все столбцы</value>
+  </data>
+  <data name="SFC7DF7A9A99E7B6D" xml:space="preserve">
+    <value>Личные комнаты</value>
+  </data>
+  <data name="SFD6A7F1D82E0E1E6" xml:space="preserve">
+    <value>Состояние журнала заданий: {0}; прежнее значение сохранено ({1}).</value>
+  </data>
+  <data name="SFE73C632DA735661" xml:space="preserve">
+    <value>Жетоны поручений:</value>
+  </data>
+  <data name="SFEDEB3DD3D6CBEC3" xml:space="preserve">
+    <value>(Изменения инвентаря обновляют данные в памяти; закрытие окон может запускать сохранение, если оно включено.)</value>
+  </data>
+  <data name="SFF8059DC6752AFDD" xml:space="preserve">
+    <value>Действия</value>
+  </data>
+</root>

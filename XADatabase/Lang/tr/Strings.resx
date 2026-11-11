@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- XA Database UI text. Keep resource keys, numbered placeholders and protocol tokens stable. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="S0238F78295F749C2" xml:space="preserve">
+    <value>Klasör açılamadı: {0}</value>
+  </data>
+  <data name="S032AE6EFD99CE8CC" xml:space="preserve">
+    <value>Dolap</value>
+  </data>
+  <data name="S03BD054B237A0FA2" xml:space="preserve">
+    <value>Kullanılabilir IPC çağrıları</value>
+  </data>
+  <data name="S03C9B82737C0DF5D" xml:space="preserve">
+    <value>Canlı verileri yenile ve anlık görüntüyü veritabanına kaydet</value>
+  </data>
+  <data name="S04143C88F08C8755" xml:space="preserve">
+    <value>Bu karakterin erişimini kaydetmek için giriş yapmışken ve yükleme ekranı dışında yenileyin.</value>
+  </data>
+  <data name="S0447FE78FFB9F4B1" xml:space="preserve">
+    <value>Genişleme</value>
+  </data>
+  <data name="S06A1AD637E7F4FBA" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="S07A4EA593AC57300" xml:space="preserve">
+    <value>Hizmetliler ({0})</value>
+  </data>
+  <data name="S07D88BC00368A01D" xml:space="preserve">
+    <value>Yüklenirken eklentiyi aç</value>
+  </data>
+  <data name="S083BEEC45F76779E" xml:space="preserve">
+    <value>Eklenti sürümü (ör. "{0}")</value>
+  </data>
+  <data name="S091F53012D432DF3" xml:space="preserve">
+    <value>Aday anlık görüntü kayıtlı olandan eski veya düşük kaliteli olduğu için kayıt atlandı.</value>
+  </data>
+  <data name="S0965D75E592D495F" xml:space="preserve">
+    <value>ulong contentId ve uint aetheryteId alır (contentId 0 = geçerli); ID son bilinen listede varsa true döndürür</value>
+  </data>
+  <data name="S096B73624B092BDC" xml:space="preserve">
+    <value>Kaydediliyor</value>
+  </data>
+  <data name="S09B7BF035BBDCCC6" xml:space="preserve">
+    <value>Kişisel konut</value>
+  </data>
+  <data name="S0A00CA8D368C83D2" xml:space="preserve">
+    <value>Envanter değişikliği sırasında etkin hizmetli verileri alınamadı.</value>
+  </data>
+  <data name="S0A5DCFE0C0A63629" xml:space="preserve">
+    <value>Eşya bulucu</value>
+  </data>
+  <data name="S0A879412C6448035" xml:space="preserve">
+    <value>İpucundaki karakter sınırı</value>
+  </data>
+  <data name="S0ACC30AEC7D696BD" xml:space="preserve">
+    <value>Etkin görevler ({0})</value>
+  </data>
+  <data name="S0B38EAC7037C64FE" xml:space="preserve">
+    <value>Boş olduğu doğrulandı</value>
+  </data>
+  <data name="S0C0EF40217B87CF5" xml:space="preserve">
+    <value>Hizmetli kristalleri</value>
+  </data>
+  <data name="S0C7823E8C759AF7D" xml:space="preserve">
+    <value>Kapsayıcı</value>
+  </data>
+  <data name="S0CE1CBF9464231D9" xml:space="preserve">
+    <value>Etkin bir işlem olduğu için veritabanı durum denetimi atlandı.</value>
+  </data>
+  <data name="S0CE2743388FBD34E" xml:space="preserve">
+    <value>Son kayıt sonucunu açıklayan yapılandırılmış JSON verileri</value>
+  </data>
+  <data name="S0D1A96DC3ED9A35C" xml:space="preserve">
+    <value>Şirket sandığındaki gil</value>
+  </data>
+  <data name="S0D21BD52022CA7F7" xml:space="preserve">
+    <value>Çevrimiçi</value>
+  </data>
+  <data name="S0D575EB6C04BD07B" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="S0D83E35074B3D840" xml:space="preserve">
+    <value>  Kaydedilmedi. Bu depoyu oyunda açın, ardından kaydedin.</value>
+  </data>
+  <data name="S0DF9565AAC93AF7A" xml:space="preserve">
+    <value>Binekler</value>
+  </data>
+  <data name="S0E66373F45DCF3DD" xml:space="preserve">
+    <value>Etiket</value>
+  </data>
+  <data name="S0EF264FA9E6F08BB" xml:space="preserve">
+    <value> [Görev tamamlandı]</value>
+  </data>
+  <data name="S1044A4C056D0D685" xml:space="preserve">
+    <value>Üyeler</value>
+  </data>
+  <data name="S10B089FB5D57BE1E" xml:space="preserve">
+    <value>Toplanmayanları göster</value>
+  </data>
+  <data name="S10E656210459117A" xml:space="preserve">
+    <value>Filo verileri mevcut değil.</value>
+  </data>
+  <data name="S112B3DAF205126AC" xml:space="preserve">
+    <value>filo verileri yüklenmedi</value>
+  </data>
+  <data name="S11A6767D5674C7E4" xml:space="preserve">
+    <value>Bitti</value>
+  </data>
+  <data name="S1257AC04471DB97B" xml:space="preserve">
+    <value>Üst sınır</value>
+  </data>
+  <data name="S12EED28D13D514EF" xml:space="preserve">
+    <value>Katalogdaki {0}/{1} aetheryte kaydedildi; konutlar dahil {2} hedef gözlemlendi.</value>
+  </data>
+  <data name="S135F5F742AD0DE08" xml:space="preserve">
+    <value>ID, hedef veya bölgeye göre filtrele</value>
+  </data>
+  <data name="S13D41EA5C48B57AC" xml:space="preserve">
+    <value>Karakter takibi engellendiği için anlık görüntü kaydı kuyruğa alınmadı.</value>
+  </data>
+  <data name="S1405A63E8A78B85C" xml:space="preserve">
+    <value>Karakter</value>
+  </data>
+  <data name="S143B270A32602D41" xml:space="preserve">
+    <value>Tamamlandı</value>
+  </data>
+  <data name="S1445831ADEAE3599" xml:space="preserve">
+    <value>Günlük kapanırken veri alınamadı; önceki görev hakları korundu.</value>
+  </data>
+  <data name="S14574D3F46BA2C9A" xml:space="preserve">
+    <value>Veritabanı kaydı zaten sürüyor. Tamamlandıktan sonra tekrar deneyin.</value>
+  </data>
+  <data name="S14F6248D714CA9C7" xml:space="preserve">
+    <value>Birim fiyat</value>
+  </data>
+  <data name="S1503916A2AB2B0FD" xml:space="preserve">
+    <value>Etiket</value>
+  </data>
+  <data name="S1533D367E933E4C2" xml:space="preserve">
+    <value>Toplandı</value>
+  </data>
+  <data name="S15B61974B2707A7B" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="S15FC384ACE23D4D9" xml:space="preserve">
+    <value>Varsayılan olarak kapalıdır. XA Database son 50 kayıt sonucunu yalnızca bu eklenti oturumu boyunca bellekte tutar.</value>
+  </data>
+  <data name="S16DCAA923F16B449" xml:space="preserve">
+    <value>Döndürür</value>
+  </data>
+  <data name="S1709305C9FA966D1" xml:space="preserve">
+    <value>Seviye</value>
+  </data>
+  <data name="S1746B763AC4CF9AE" xml:space="preserve">
+    <value>Hizmetli envanteri</value>
+  </data>
+  <data name="S17A9D4874CD22875" xml:space="preserve">
+    <value>Şirket üyeleri ({0} çevrimiçi / toplam {1})</value>
+  </data>
+  <data name="S17ECC6C15565FAF4" xml:space="preserve">
+    <value>Envanter 3</value>
+  </data>
+  <data name="S180888143EFE0354" xml:space="preserve">
+    <value>Kayıt kuyrukta</value>
+  </data>
+  <data name="S183888021889E822" xml:space="preserve">
+    <value>Menzil</value>
+  </data>
+  <data name="S1946586C33C10399" xml:space="preserve">
+    <value>Toplu sil</value>
+  </data>
+  <data name="S197C6DC814E75B70" xml:space="preserve">
+    <value>Mevcut anlık görüntü değiştirilmeden korundu.</value>
+  </data>
+  <data name="S19CC8D6CD6407CBC" xml:space="preserve">
+    <value>envanter yöneticisi hazır değil</value>
+  </data>
+  <data name="S1A1C75E2DECC063E" xml:space="preserve">
+    <value>Şirket verileri yalnızca ana dünyanızda kullanılabilir.</value>
+  </data>
+  <data name="S1B0337AFAE9C42F4" xml:space="preserve">
+    <value>Ana envanterdeki dört çantanın tamamının kullanımı kaydedilmedi.</value>
+  </data>
+  <data name="S1B18EBBC3F490C84" xml:space="preserve">
+    <value>Savaş</value>
+  </data>
+  <data name="S1B367B9AE12589A0" xml:space="preserve">
+    <value>Teçhizat - Bilezik</value>
+  </data>
+  <data name="S1B4E5599FCA6BAD6" xml:space="preserve">
+    <value>Karakter oturumu değiştiği veya takip engellendiği için kuyruktaki anlık görüntü atıldı.</value>
+  </data>
+  <data name="S1C41C2A178AA300D" xml:space="preserve">
+    <value>Gil</value>
+  </data>
+  <data name="S1C460C24A8D12A85" xml:space="preserve">
+    <value>[XA.DB TASK] {0} üzerinden anlık görüntü kaydı kuyruğa alındı: {1}</value>
+  </data>
+  <data name="S1C4C09864D40CE96" xml:space="preserve">
+    <value>{0}
+{1} ruh kristali bu karakterin çantalarında, kristal teçhizat bölümünde veya takılı eşyalarında bulunamadı.</value>
+  </data>
+  <data name="S1CA35476452FA3E7" xml:space="preserve">
+    <value>Giriş yapılmadı — verileri görmek için yukarıdan bir karakter seçin.</value>
+  </data>
+  <data name="S1CFD321B2044FF88" xml:space="preserve">
+    <value>[XA.DB TASK] Ön yedekleme başarısız olduğu için eski verileri içe aktarma reddedildi.</value>
+  </data>
+  <data name="S1D661D937F8F3E63" xml:space="preserve">
+    <value>Tüm karakterleri CSV olarak dışa aktar</value>
+  </data>
+  <data name="S1DC73B9111CCDC2F" xml:space="preserve">
+    <value>Rütbe {0}</value>
+  </data>
+  <data name="S1E199471B45D7087" xml:space="preserve">
+    <value>Ana envanter: {0} dolu, {1} boş, toplam {2} yuva. Kayıtlı anlık görüntü.</value>
+  </data>
+  <data name="S1F1B978E67A807DE" xml:space="preserve">
+    <value>Seferler</value>
+  </data>
+  <data name="S209974C6B8500116" xml:space="preserve">
+    <value>Henüz meslek verisi toplanmadı. Yenile’ye tıklayın.</value>
+  </data>
+  <data name="S21DC5B0E7959DE56" xml:space="preserve">
+    <value>Her zaman yüklü ({0}): {1}</value>
+  </data>
+  <data name="S2238EE2471F1F695" xml:space="preserve">
+    <value>Şirket kimliği bilinen kayıtlı bir karakter gereklidir.</value>
+  </data>
+  <data name="S22BE006BC3C8BD90" xml:space="preserve">
+    <value>Görev günlüğünü temizle</value>
+  </data>
+  <data name="S2324AD42E677AE15" xml:space="preserve">
+    <value>Hizmetli {0}</value>
+  </data>
+  <data name="S233259128DB1F0C0" xml:space="preserve">
+    <value>Görev</value>
+  </data>
+  <data name="S234E89CCC59A9EEF" xml:space="preserve">
+    <value>Pencere izleyici</value>
+  </data>
+  <data name="S236E146971493EEB" xml:space="preserve">
+    <value>Arayüz tetikleyicisi: {0} / {1}</value>
+  </data>
+  <data name="S23965A5DDD25912D" xml:space="preserve">
+    <value>  Envanter ({0} farklı eşya, toplam {1})</value>
+  </data>
+  <data name="S23C1CB78A3B43747" xml:space="preserve">
+    <value>İçerik ID</value>
+  </data>
+  <data name="S23E2B385F87CB62C" xml:space="preserve">
+    <value>Çeviri kaynakları eksik olduğundan bu dil kullanılamıyor.</value>
+  </data>
+  <data name="S23FB9F94432922B6" xml:space="preserve">
+    <value>yüklü günlükten leve hakları okunamadı</value>
+  </data>
+  <data name="S24FF89F3339695A5" xml:space="preserve">
+    <value>Tüm kayıtlı karakter anlık görüntülerini ve eski kayıtları birleştiren yapılandırılmış JSON listesi</value>
+  </data>
+  <data name="S25A954C7EFFB5B84" xml:space="preserve">
+    <value>Teçhizat - Aksesuarlar</value>
+  </data>
+  <data name="S264A44A9F4606627" xml:space="preserve">
+    <value>günlük penceresi yüklenmedi</value>
+  </data>
+  <data name="S26667B9A51BE83FC" xml:space="preserve">
+    <value>[XA.DB TASK] Tüm XA Database tabloları temizlendi.</value>
+  </data>
+  <data name="S2676BF381EE13782" xml:space="preserve">
+    <value>Yalnızca daire metni</value>
+  </data>
+  <data name="S26FA09C5108A37FF" xml:space="preserve">
+    <value>Görev günlüğünü kopyala</value>
+  </data>
+  <data name="S27BBA7ADED27CBD4" xml:space="preserve">
+    <value>Kaydetmeden önce Geçerli karakter (canlı) görünümüne dönün.</value>
+  </data>
+  <data name="S280E3D53BE822605" xml:space="preserve">
+    <value>Ustalık</value>
+  </data>
+  <data name="S28F67D29F2E71463" xml:space="preserve">
+    <value>Teçhizat - Gövde</value>
+  </data>
+  <data name="S292C06F0045A45D0" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="S292F1C2B0A0BC634" xml:space="preserve">
+    <value>Teçhizat - Bacaklar</value>
+  </data>
+  <data name="S293D404A500F5F9A" xml:space="preserve">
+    <value>Hedef</value>
+  </data>
+  <data name="S29FF9B45C696DA94" xml:space="preserve">
+    <value>Açık arayüzler ({0}):</value>
+  </data>
+  <data name="S2A4DA715AE8664CC" xml:space="preserve">
+    <value>Veriler her kaydedildiğinde sohbete "[XA] Database has been saved." yazar.</value>
+  </data>
+  <data name="S2ACA7648EC1E46C1" xml:space="preserve">
+    <value>Envanter (her zaman yüklü)</value>
+  </data>
+  <data name="S2B8F7592D572F3B1" xml:space="preserve">
+    <value>Filo</value>
+  </data>
+  <data name="S2BA69E0B0AC87D99" xml:space="preserve">
+    <value>Uyarılar ({0}):</value>
+  </data>
+  <data name="S2BD7A28650E52CD8" xml:space="preserve">
+    <value>geçerli karakter bağlamında şirket kimliği doğrulanmış değil</value>
+  </data>
+  <data name="S2CD16D2BC96F4097" xml:space="preserve">
+    <value>{0} silinsin ve aşağıdan engeli kaldırılana kadar takibi engellensin.</value>
+  </data>
+  <data name="S2D5A77C1DFF5F639" xml:space="preserve">
+    <value>Kayıt geçmişi</value>
+  </data>
+  <data name="S2D9C014A222DB12A" xml:space="preserve">
+    <value>MAKS</value>
+  </data>
+  <data name="S2DEB1D151652B7C4" xml:space="preserve">
+    <value>Şirket / Konut</value>
+  </data>
+  <data name="S2E5FFE2CA6851003" xml:space="preserve">
+    <value>Eşya kimliği</value>
+  </data>
+  <data name="S2E758749DACA0A50" xml:space="preserve">
+    <value>{0} - Seviye {1}</value>
+  </data>
+  <data name="S2E8FBF12FC672358" xml:space="preserve">
+    <value>ışınlanma listesi sınırları geçersiz</value>
+  </data>
+  <data name="S2ED9321D0C105731" xml:space="preserve">
+    <value>Hizmetli gil’i</value>
+  </data>
+  <data name="S2F17A0F8D518E491" xml:space="preserve">
+    <value>Meslekler</value>
+  </data>
+  <data name="S304A3AC2354ED715" xml:space="preserve">
+    <value>Engel kaldırılamadı: {0}</value>
+  </data>
+  <data name="S309955E00850B8AF" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="S30F815D2D6D15DB9" xml:space="preserve">
+    <value>Eski karakterler: {0} | xa_characters: {1}</value>
+  </data>
+  <data name="S31E2BD9B8155F0BB" xml:space="preserve">
+    <value>Bu karakter için eşleşen envanter bölümü yok.</value>
+  </data>
+  <data name="S3229D16CA643CB86" xml:space="preserve">
+    <value>Doğrulanmadı</value>
+  </data>
+  <data name="S32470734FF20AB91" xml:space="preserve">
+    <value>Önbellekteki envanter başka bir karaktere ait olduğu için anlık görüntü kaydı atlandı.</value>
+  </data>
+  <data name="S33071635FE9E72F7" xml:space="preserve">
+    <value>Son sonuç: {0} • {1} • {2}</value>
+  </data>
+  <data name="S3461785631C7B0C7" xml:space="preserve">
+    <value>veri toplama sırasında günlüğün sahibi değişti</value>
+  </data>
+  <data name="S346FF810352DD2CB" xml:space="preserve">
+    <value>(Veritabanı anlık görüntüsü)</value>
+  </data>
+  <data name="S34C59B4CADD6ADD7" xml:space="preserve">
+    <value>Free Company</value>
+  </data>
+  <data name="S3506578D2291738A" xml:space="preserve">
+    <value>Karakterleri seçin, ardından Ctrl tuşunu basılı tutarak Sil’e tıklayın. Silinen karakterlerin takibi durdurulur.</value>
+  </data>
+  <data name="S356FF930B82A167B" xml:space="preserve">
+    <value>Teçhizat - Küpe</value>
+  </data>
+  <data name="S358FD9EED262500E" xml:space="preserve">
+    <value>Denizaltılar</value>
+  </data>
+  <data name="S3610231FDCABED6D" xml:space="preserve">
+    <value>Geri döndü</value>
+  </data>
+  <data name="S3664895579F0A7E6" xml:space="preserve">
+    <value>Dışa aktar</value>
+  </data>
+  <data name="S36B6CA1886195C93" xml:space="preserve">
+    <value>Takip</value>
+  </data>
+  <data name="S375FFF2A00EE036D" xml:space="preserve">
+    <value>Geçerli karakter anlık görüntüsünün yapılandırılmış JSON özeti</value>
+  </data>
+  <data name="S376F5847F2D588D5" xml:space="preserve">
+    <value>Silmeyi etkinleştirmek için Ctrl+Shift tuşlarını basılı tutun.</value>
+  </data>
+  <data name="S37A314894DBC05AA" xml:space="preserve">
+    <value>Eski tabloları içe aktarma</value>
+  </data>
+  <data name="S37E79233BBF51010" xml:space="preserve">
+    <value>contentId (0=geçerli), itemIds ve isteğe bağlı sources/isHq içeren JSON alır; ayrı armoire ve glamourDresser bölümleri döndürür</value>
+  </data>
+  <data name="S37E9D404C73CC84F" xml:space="preserve">
+    <value>Tam hedef kataloğu kullanılamıyor. Önceden gözlemlenen hedefler gösterilmeye devam eder.</value>
+  </data>
+  <data name="S3843971DCFDEE508" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="S38A186BB32684C56" xml:space="preserve">
+    <value>{0} güncellendi</value>
+  </data>
+  <data name="S38C294AF3A56473B" xml:space="preserve">
+    <value>Geçerli karakter (canlı)</value>
+  </data>
+  <data name="S3908E53269831440" xml:space="preserve">
+    <value>Free Company gil’i</value>
+  </data>
+  <data name="S390F25134BA04A8E" xml:space="preserve">
+    <value>Şehir</value>
+  </data>
+  <data name="S396DFC1BDC5A725F" xml:space="preserve">
+    <value>{0}  (Kaydedilmedi)</value>
+  </data>
+  <data name="S3973FEE211193180" xml:space="preserve">
+    <value>Hizmetli sayfası {0}</value>
+  </data>
+  <data name="S39A23112317B3E7E" xml:space="preserve">
+    <value>Kullanılabilir — oyun içi eşya ipuçları XA sahiplik özetlerini gösterebilir.</value>
+  </data>
+  <data name="S39B3F230AB71BEF4" xml:space="preserve">
+    <value>Engel listesi okunamadı: {0}</value>
+  </data>
+  <data name="S3A16CAFE081E6899" xml:space="preserve">
+    <value>XA Database ana penceresinin başlık çubuğuna geçerli sürüm numarasını ekler.</value>
+  </data>
+  <data name="S3A1F6A1F95EC7BB9" xml:space="preserve">
+    <value>Çıkış sonrası IPC kaydı</value>
+  </data>
+  <data name="S3A30B2D3A311DF69" xml:space="preserve">
+    <value>Teçhizat</value>
+  </data>
+  <data name="S3A62725216BF064A" xml:space="preserve">
+    <value>Görev jetonları</value>
+  </data>
+  <data name="S3AC1A9EC4FA7A9FA" xml:space="preserve">
+    <value>Para birimi</value>
+  </data>
+  <data name="S3ACDD8B3420DB663" xml:space="preserve">
+    <value>    {0} (yüklendi)</value>
+  </data>
+  <data name="S3B1FE138209B296C" xml:space="preserve">
+    <value>Ana envanter</value>
+  </data>
+  <data name="S3B3743EC6C83E553" xml:space="preserve">
+    <value>Envanter 2</value>
+  </data>
+  <data name="S3B8A17895496EECD" xml:space="preserve">
+    <value>{0} sonuç</value>
+  </data>
+  <data name="S3B8D3AEEFFD977D0" xml:space="preserve">
+    <value>Serbest bırakıldı</value>
+  </data>
+  <data name="S3BD72F47EFD04A92" xml:space="preserve">
+    <value>Eski verileri içe aktarma reddedildi: içe aktarma öncesi veritabanı yedeklemesi başarısız.</value>
+  </data>
+  <data name="S3BD7B0C830B9C17A" xml:space="preserve">
+    <value>FC sandığı gil sıfırlaması başarısız. Sıfırlama uygulanmadı; günlüğü kontrol edip yeniden deneyin.</value>
+  </data>
+  <data name="S3E285014A42B0382" xml:space="preserve">
+    <value>Bu karakter için son kaydedilen görevler gösteriliyor.</value>
+  </data>
+  <data name="S3E54DB194EC53E8F" xml:space="preserve">
+    <value>JSON anlık görüntüsünü dışa aktar</value>
+  </data>
+  <data name="S3F91391122918036" xml:space="preserve">
+    <value>Hizmetliler</value>
+  </data>
+  <data name="S3FC028FFBB163293" xml:space="preserve">
+    <value>Daire</value>
+  </data>
+  <data name="S405A683A7FD2F2C1" xml:space="preserve">
+    <value>Hizmetli: {0}</value>
+  </data>
+  <data name="S40C9E59C5E152B0A" xml:space="preserve">
+    <value>Eski</value>
+  </data>
+  <data name="S40DE32B4B252D6EC" xml:space="preserve">
+    <value>Anlık görüntü durumu: {0}</value>
+  </data>
+  <data name="S4135FDA45CA8361C" xml:space="preserve">
+    <value>canlı karakter hazır değil veya bölge değiştiriyor</value>
+  </data>
+  <data name="S41498B44BAAD02FF" xml:space="preserve">
+    <value>Envanterlerini taramak için her hizmetliyi çağırma zilinden çağırın.</value>
+  </data>
+  <data name="S4169F30DF13B9BC3" xml:space="preserve">
+    <value>Anlık görüntü kaydı atlandı.</value>
+  </data>
+  <data name="S418A747504BD0569" xml:space="preserve">
+    <value>xa_characters tablosunu yeniden oluşturup eski tablo düzenini kaldırmak için 'eski tabloları içe aktar' veya 'tüm tabloları temizle ve yeniden başla' seçeneğine tıklayın. Her işlem 3 saniye basılı tutmayı gerektirir.</value>
+  </data>
+  <data name="S422D450805E4CCBB" xml:space="preserve">
+    <value>Tam eşya anahtarı eşleşmesi (virgül/yeni satırla ayrılmış itemId:isHq anahtarlarını alır, Character@World satırları döndürür)</value>
+  </data>
+  <data name="S434D23BB463022E3" xml:space="preserve">
+    <value>Açılmış aetheryte’lar</value>
+  </data>
+  <data name="S435A25C28C64A044" xml:space="preserve">
+    <value>atölye araç verileri yüklenmedi</value>
+  </data>
+  <data name="S43B7C75D56F02A88" xml:space="preserve">
+    <value>Günlük</value>
+  </data>
+  <data name="S43E22D414D10FF31" xml:space="preserve">
+    <value>Otomatik kayıt zamanlayıcısı</value>
+  </data>
+  <data name="S445D87360CB85067" xml:space="preserve">
+    <value>Yenile + Kaydet</value>
+  </data>
+  <data name="S447D874CC591CFF2" xml:space="preserve">
+    <value>MSQ ilerlemesi</value>
+  </data>
+  <data name="S448BF3E5DF1F6CF5" xml:space="preserve">
+    <value>Şu anda {0} ziyaret ediliyor — {1} üzerinden kaydedilen FC verileri gösteriliyor.</value>
+  </data>
+  <data name="S44BC32C787166B66" xml:space="preserve">
+    <value>Henüz para birimi verisi toplanmadı. Yenile seçeneğine tıklayın.</value>
+  </data>
+  <data name="S45940AC335FC57E7" xml:space="preserve">
+    <value>Geçerli karakterin adı</value>
+  </data>
+  <data name="S4664827F8E890192" xml:space="preserve">
+    <value>İlerleme</value>
+  </data>
+  <data name="S4703FD70DFD54415" xml:space="preserve">
+    <value>ETA</value>
+  </data>
+  <data name="S47113583760F1AD1" xml:space="preserve">
+    <value>Pencere izleyicisi atölye penceresi açıkken atölye sefer verilerini toplayamadı.</value>
+  </data>
+  <data name="S47A1FF3DF354DFEC" xml:space="preserve">
+    <value>  Pazar ilanları ({0}) — Toplam değer: {1:N0} gil</value>
+  </data>
+  <data name="S48562ECDA3E4EFD0" xml:space="preserve">
+    <value>Güncel Free Company etiketi</value>
+  </data>
+  <data name="S4871794EF5B3AFB7" xml:space="preserve">
+    <value>Otomasyon araçları için geçerli karakterle sınırlı JSON eşya araması</value>
+  </data>
+  <data name="S48E9FC2874B297FF" xml:space="preserve">
+    <value>Kişisel konut</value>
+  </data>
+  <data name="S49B82D6448C20053" xml:space="preserve">
+    <value>Eski tablolarda Free Company verileri yok.</value>
+  </data>
+  <data name="S49C266BAAAA70981" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="S49E96D7CDF58069C" xml:space="preserve">
+    <value>Miktar</value>
+  </data>
+  <data name="S4A00629C1DFC0C81" xml:space="preserve">
+    <value>FC üye verisi yok.</value>
+  </data>
+  <data name="S4A01B8185EA4577F" xml:space="preserve">
+    <value>İzlenen pencereler</value>
+  </data>
+  <data name="S4A165D637D80B8B6" xml:space="preserve">
+    <value>Geçerli karakteri sil</value>
+  </data>
+  <data name="S4A46E0B800579CFE" xml:space="preserve">
+    <value>IPC kaydı</value>
+  </data>
+  <data name="S4A9B23D374CE9E81" xml:space="preserve">
+    <value>Diğer eklentiler XA Database ile etkileşim için bu IPC kanallarını çağırabilir.</value>
+  </data>
+  <data name="S4AF86BA8F580244E" xml:space="preserve">
+    <value>Hava gemileri</value>
+  </data>
+  <data name="S4B242C61777D1764" xml:space="preserve">
+    <value>Teçhizat - Baş</value>
+  </data>
+  <data name="S4B68AB3847FEDA7D" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="S4B9176AD7E36C8B6" xml:space="preserve">
+    <value>görev yöneticisi hazır değil</value>
+  </data>
+  <data name="S4BAD2B4E3A4E9DAC" xml:space="preserve">
+    <value>Dışa aktarma hatası: {0}</value>
+  </data>
+  <data name="S4C8A829502398E99" xml:space="preserve">
+    <value>Canlı verileri bellekte yeniler (veritabanına yazmaz)</value>
+  </data>
+  <data name="S4D4BEB05CB06CB8A" xml:space="preserve">
+    <value>Hizmetli</value>
+  </data>
+  <data name="S4DA2492FA9719447" xml:space="preserve">
+    <value>Geçerli karakterin gil miktarı</value>
+  </data>
+  <data name="S4DABE7A9FB24BE68" xml:space="preserve">
+    <value>Toplanmadı</value>
+  </data>
+  <data name="S4ECF199A726B8C02" xml:space="preserve">
+    <value>{0}
+Ruh kristali sahipliği tam envanter kaydıyla doğrulanmadı. Bu karakterle giriş yapmışken yenileyin.</value>
+  </data>
+  <data name="S5009238DBA6B31D6" xml:space="preserve">
+    <value>İlanlar</value>
+  </data>
+  <data name="S507AB8B48C587489" xml:space="preserve">
+    <value>Depolama sorguları pencere açmadan veya kaydetmeden kayıtlı içerikleri okur. Büyük yanıtları önlemek için itemIds ile filtreleyin. Her armoire/glamourDresser bölümünde requested ve recorded bayrakları vardır: boş items listesi yalnızca her iki bayrak true ve success değeri true olduğunda yokluğu kanıtlar. Geçerli oturumun kayıtları kaydetmeden önce kullanılabilir; diğer karakterlerin kaydedilmiş içerikleri kullanılır.</value>
+  </data>
+  <data name="S51810D062D449400" xml:space="preserve">
+    <value>Veritabanı bütünlük kontrolü şunu döndürdü: {0}</value>
+  </data>
+  <data name="S51CC35F461DF8E5D" xml:space="preserve">
+    <value>Zanaatkâr</value>
+  </data>
+  <data name="S5238D9BD03D543E6" xml:space="preserve">
+    <value>Pazar</value>
+  </data>
+  <data name="S526E0087CC3F254D" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="S530273ED78BF860C" xml:space="preserve">
+    <value>Çeviri henüz yok</value>
+  </data>
+  <data name="S531C7B28ABF27600" xml:space="preserve">
+    <value>Kilidi açık</value>
+  </data>
+  <data name="S53AADE77CD69A77B" xml:space="preserve">
+    <value>Sütunlar</value>
+  </data>
+  <data name="S53AD6F999B1F062F" xml:space="preserve">
+    <value>Kaydetme başarısız</value>
+  </data>
+  <data name="S54E8726E32A86885" xml:space="preserve">
+    <value>{0} silindi ve takibi engellendi. Yeniden takip için Ayarlar’dan engeli kaldırın.</value>
+  </data>
+  <data name="S5524E59B92D9ADCD" xml:space="preserve">
+    <value>XA Database dilini seçin. Oyun ve karakter verileri özgün adlarını korur.</value>
+  </data>
+  <data name="S55988E28A4E8720A" xml:space="preserve">
+    <value>Tümünü daralt</value>
+  </data>
+  <data name="S5755F23F674BD5DA" xml:space="preserve">
+    <value>FC lideri</value>
+  </data>
+  <data name="S5891F2684B4BF803" xml:space="preserve">
+    <value>Desteklenen envanter bağlam menülerine XA Eşya Ara işlemini ekler ve tam olarak seçilen eşyayı XA Database aramasına aktarır.</value>
+  </data>
+  <data name="S58E7D7F6E1662598" xml:space="preserve">
+    <value>Teçhizat - İkincil el</value>
+  </data>
+  <data name="S58EB9032E3BB83F0" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+  <data name="S5A33F8409E586D79" xml:space="preserve">
+    <value>Desteklenen pencereler kapandığında kaydeder. Envanter değişiklikleri belleği her zaman günceller; bu ayar kapanışla tetiklenen disk kayıtlarını denetler.</value>
+  </data>
+  <data name="S5B4C12FBF94BF1C1" xml:space="preserve">
+    <value>Free Company ID</value>
+  </data>
+  <data name="S5B74691D55D47B39" xml:space="preserve">
+    <value>Geçerli seviyenin EXP bilgisi bu anlık görüntüde yok. Bu karakterle giriş yapmışken yenileyip kaydedin.</value>
+  </data>
+  <data name="S5C2018499FDF1500" xml:space="preserve">
+    <value>{0} silindi ve engellendi.</value>
+  </data>
+  <data name="S5D28A90F4498A814" xml:space="preserve">
+    <value>başarısız</value>
+  </data>
+  <data name="S5D8CF52C1C4EC7CA" xml:space="preserve">
+    <value>Kullanım örneği (C#)</value>
+  </data>
+  <data name="S5DED1555FAF8F9E5" xml:space="preserve">
+    <value>quick_check hiçbir satır döndürmedi.</value>
+  </data>
+  <data name="S5E43BDA04CBE18C9" xml:space="preserve">
+    <value>Echo bildirimi</value>
+  </data>
+  <data name="S5E5F27DEE7512C5E" xml:space="preserve">
+    <value>[XA.DB TASK] Pencere açıldı: {0} / {1}</value>
+  </data>
+  <data name="S5EB0FC10F3E55510" xml:space="preserve">
+    <value>Chocobo çantası 1</value>
+  </data>
+  <data name="S5F4A69C07975E1AA" xml:space="preserve">
+    <value>{0:F1}%</value>
+  </data>
+  <data name="S5FDA232AA9376960" xml:space="preserve">
+    <value>Ek chocobo çantası 1</value>
+  </data>
+  <data name="S605C668DF84BCCAE" xml:space="preserve">
+    <value>FC üye listesi bilinmeyen veya farklı bir Free Company topluluğuna ait</value>
+  </data>
+  <data name="S62212484A010D609" xml:space="preserve">
+    <value>ışınlanma listesi yenilemesi hazır değil</value>
+  </data>
+  <data name="S62DA74D0E1AC5A15" xml:space="preserve">
+    <value>Kontrol başarısız</value>
+  </data>
+  <data name="S63309DFF733861CB" xml:space="preserve">
+    <value>Varsayılan olarak devre dışıdır. XA Database son 50 görev satırını yalnızca bu eklenti oturumu boyunca bellekte tutar.</value>
+  </data>
+  <data name="S643B875F91589E9B" xml:space="preserve">
+    <value>Bu oturum için kaydetme geçmişini etkinleştir</value>
+  </data>
+  <data name="S648120E50128CE4B" xml:space="preserve">
+    <value>Kaydedilen FC kimliği değişti veya eksik. Gösterge panelini yenileyip tekrar deneyin.</value>
+  </data>
+  <data name="S6483AFB893DF7A10" xml:space="preserve">
+    <value>Tüm kanallar "XA.Database." önekini kullanır.</value>
+  </data>
+  <data name="S64DC43DBD268266C" xml:space="preserve">
+    <value>Apartman binası</value>
+  </data>
+  <data name="S64F9F54E398A68A7" xml:space="preserve">
+    <value>Koleksiyon verisi yok. Taramak için Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="S652BCC3A47842889" xml:space="preserve">
+    <value>Eşya</value>
+  </data>
+  <data name="S65A44DF709DACDDA" xml:space="preserve">
+    <value>{0}  ({1}/{2} — {3:F0}%)</value>
+  </data>
+  <data name="S65FBA0E4E7988077" xml:space="preserve">
+    <value>Elle kaydetme</value>
+  </data>
+  <data name="S66165E484B3957E6" xml:space="preserve">
+    <value>Otomatik kaydetme etkin.</value>
+  </data>
+  <data name="S668BE2B6F9F431AC" xml:space="preserve">
+    <value>Bu oyun/Dalamud derlemesinde kullanılamıyor - Arama sekmesinde üzerine gelince görünen özetler kullanılabilir.</value>
+  </data>
+  <data name="S671F419BF85C14C4" xml:space="preserve">
+    <value>IPC sözleşmesi v{0} — yapılandırılmış JSON verileri kendi sürüm alanlarını içerir.</value>
+  </data>
+  <data name="S672772570FB3B9BD" xml:space="preserve">
+    <value>Kaydetme geçmişini temizle</value>
+  </data>
+  <data name="S67B696468610B879" xml:space="preserve">
+    <value>Gösterge paneli</value>
+  </data>
+  <data name="S67BCB5484E24045A" xml:space="preserve">
+    <value>Bonuslar</value>
+  </data>
+  <data name="S682FF08C1DD91C29" xml:space="preserve">
+    <value>Ek chocobo çantası 2</value>
+  </data>
+  <data name="S686CE436123F0622" xml:space="preserve">
+    <value>{0} dakikalık aralık</value>
+  </data>
+  <data name="S68A4FB04C92888AA" xml:space="preserve">
+    <value>Kaydetme geçmişini kopyala</value>
+  </data>
+  <data name="S68B3F4BFF6DE90AE" xml:space="preserve">
+    <value>Klasörü aç</value>
+  </data>
+  <data name="S68FA606EF31A34A9" xml:space="preserve">
+    <value>{0}
+Bu karakterin envanterinde veya kuşanılan eşyalarında ruh kristali gözlemlendi.</value>
+  </data>
+  <data name="S6B632DECB6D981B6" xml:space="preserve">
+    <value>CID</value>
+  </data>
+  <data name="S6BE1E8701C26E2E1" xml:space="preserve">
+    <value>Devre dışı - tüm XA Database karakterleri görünür.</value>
+  </data>
+  <data name="S6CAC174B20EED633" xml:space="preserve">
+    <value>EXP ilerlemesi kullanılabilir sınıflar ve meslekler için gösterilir.</value>
+  </data>
+  <data name="S6D4037A75F32C071" xml:space="preserve">
+    <value>Aetheryte sorguları son gözlemi okur; yenileme veya ışınlanma yapmaz. False ayrıca bilinmeyen, kaydedilmemiş, gizli veri veya etkin sahip olmaması anlamına gelir. Kullanılamayan veriyi hedefi içermeyen bilinen bir listeden ayırmak için JSON içindeki known/capturedUtc alanlarını inceleyin. Kaydedilen erişim güncelliğini yitirmiş olabilir; paylaşılan konutun aetheryte kimliği aynı kimlikli her hedefle eşleşir.</value>
+  </data>
+  <data name="S6E0CA8814D4969C9" xml:space="preserve">
+    <value>Bu karakter için Free Company verisi bulunamadı.</value>
+  </data>
+  <data name="S6E2BE98D70C994BC" xml:space="preserve">
+    <value>Hizmetli pazarı</value>
+  </data>
+  <data name="S6E7E3FC8E8CA98FE" xml:space="preserve">
+    <value>{0} @ {1} için anlık görüntü kaydedildi</value>
+  </data>
+  <data name="S6EDC6879BEB0F393" xml:space="preserve">
+    <value>AutoRetainer hariç tutmalarına uy</value>
+  </data>
+  <data name="S6EFCB202E938457F" xml:space="preserve">
+    <value>Seçilen kayıtlı karakter veya FC değişti. Gösterge panelini yenileyip tekrar deneyin.</value>
+  </data>
+  <data name="S6FEE88179FD7274A" xml:space="preserve">
+    <value>Canlı karakter bellekten kaldırılmış olduğundan çıkış kaydı son toplanan önbelleği kullandı; anlık görüntünün güncellik zamanı yenilenmedi.</value>
+  </data>
+  <data name="S702A2F55C4A6B92A" xml:space="preserve">
+    <value>Kullanılan / Toplam</value>
+  </data>
+  <data name="S70627669605E0A26" xml:space="preserve">
+    <value>Eşya arama</value>
+  </data>
+  <data name="S70D5B5EA9CA0A258" xml:space="preserve">
+    <value>Toplama</value>
+  </data>
+  <data name="S712DA63171E0C9DE" xml:space="preserve">
+    <value>Engeli kaldır</value>
+  </data>
+  <data name="S7143F82330DF04E4" xml:space="preserve">
+    <value>FC puanları</value>
+  </data>
+  <data name="S71AE0714161A9498" xml:space="preserve">
+    <value>günlük pencere yöneticisi hazır değil</value>
+  </data>
+  <data name="S71B1C74C486A5DCF" xml:space="preserve">
+    <value>Chocobo çantası</value>
+  </data>
+  <data name="S71EEEA390FA8E110" xml:space="preserve">
+    <value>Çantalar</value>
+  </data>
+  <data name="S72FA4473E6BE82AC" xml:space="preserve">
+    <value>Ek chocobo çantası</value>
+  </data>
+  <data name="S739E9786026D87D7" xml:space="preserve">
+    <value>Karakter takip engel listesi</value>
+  </data>
+  <data name="S74A883A037BC227F" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="S74E5736F593F1F7C" xml:space="preserve">
+    <value>para birimi bölümü yüklenmedi</value>
+  </data>
+  <data name="S75081B593D15CF6E" xml:space="preserve">
+    <value>Devre dışı</value>
+  </data>
+  <data name="S758F487FE8E9FCC5" xml:space="preserve">
+    <value>Envanter</value>
+  </data>
+  <data name="S76757A198361CD6F" xml:space="preserve">
+    <value>Son kontrol: {0} UTC</value>
+  </data>
+  <data name="S76988DD53306012C" xml:space="preserve">
+    <value>Geçerli görev</value>
+  </data>
+  <data name="S76F5AD6722C4FC79" xml:space="preserve">
+    <value>Konutlar</value>
+  </data>
+  <data name="S77C25F89EDB3A236" xml:space="preserve">
+    <value>Bu karakterin takibi engellendi. Devam etmek için Ayarlar’daki engel listesinden kaldırın.</value>
+  </data>
+  <data name="S785FF7072D776EF4" xml:space="preserve">
+    <value>Hizmetli verisi yok.</value>
+  </data>
+  <data name="S78AE647DC5544D22" xml:space="preserve">
+    <value>Dünya</value>
+  </data>
+  <data name="S78B72E20746EB54D" xml:space="preserve">
+    <value>XA DB görev günlüğü</value>
+  </data>
+  <data name="S78DFD091DE30566A" xml:space="preserve">
+    <value>Leve A</value>
+  </data>
+  <data name="S7936FC49B928F73E" xml:space="preserve">
+    <value>(Genel bakış)</value>
+  </data>
+  <data name="S7949B58313E57F0C" xml:space="preserve">
+    <value>Eşleşen tüm sonuçlar</value>
+  </data>
+  <data name="S795415C55BAF7FF2" xml:space="preserve">
+    <value>XA Database v{0} — {1} IPC kanalı kaydedildi</value>
+  </data>
+  <data name="S79689782061DEC13" xml:space="preserve">
+    <value>Yuva</value>
+  </data>
+  <data name="S797CEA614A74E8AE" xml:space="preserve">
+    <value>x{0:N0}</value>
+  </data>
+  <data name="S7A33CB497CA4B0CD" xml:space="preserve">
+    <value>İçe aktarılacak eski karakter satırı bulunamadı.</value>
+  </data>
+  <data name="S7A9ED8ABF1F3B65C" xml:space="preserve">
+    <value>Otomatik kaydetme</value>
+  </data>
+  <data name="S7AFBCC671BB57FC7" xml:space="preserve">
+    <value>Fiziksel {0}  Zihinsel {1}  Taktik {2}</value>
+  </data>
+  <data name="S7C6DD5071A2AB51B" xml:space="preserve">
+    <value>Menzilli büyü DPS</value>
+  </data>
+  <data name="S7DDB44D8A533A753" xml:space="preserve">
+    <value>az önce</value>
+  </data>
+  <data name="S7E172801E508DA80" xml:space="preserve">
+    <value>xa.db dosyasının mutlak yolu</value>
+  </data>
+  <data name="S7E2026FB03F67459" xml:space="preserve">
+    <value>Eski bir veritabanı kullanıyorsunuz.</value>
+  </data>
+  <data name="S7E78D0A004E26AC9" xml:space="preserve">
+    <value>Eklenti yüklendiğinde ve karakter giriş yaptığında XA Database penceresini açar.</value>
+  </data>
+  <data name="S7E7E49EADBB41ADC" xml:space="preserve">
+    <value>Sil ({0})</value>
+  </data>
+  <data name="S7ECDBFEE6D1CE285" xml:space="preserve">
+    <value>Sonuç bulunamadı.</value>
+  </data>
+  <data name="S7F149C0A3434A1BC" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S7F1E323B6272C620" xml:space="preserve">
+    <value>Sağlıklı</value>
+  </data>
+  <data name="S7F36639E6C55C0E4" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S803B341E8F8F1C12" xml:space="preserve">
+    <value>I:{0} O:{1} D:{2} B:{3}</value>
+  </data>
+  <data name="S80642E10D85E4D7C" xml:space="preserve">
+    <value>Güncel Free Company adı</value>
+  </data>
+  <data name="S806A92F7904E36C4" xml:space="preserve">
+    <value>Veritabanı okuma/yazma sağlık kontrolü başarılı.</value>
+  </data>
+  <data name="S80D2E18C7DA9F0BE" xml:space="preserve">
+    <value>Sorgular</value>
+  </data>
+  <data name="S80E8BFB2C2E94921" xml:space="preserve">
+    <value>{0} dk önce</value>
+  </data>
+  <data name="S820A3236DFFB92C2" xml:space="preserve">
+    <value>Pencere başlığında sürümü göster</value>
+  </data>
+  <data name="S826EE60777A292CF" xml:space="preserve">
+    <value>XA Database v{0}</value>
+  </data>
+  <data name="S836571F23070C0C3" xml:space="preserve">
+    <value>Free Company</value>
+  </data>
+  <data name="S83663FDFBBED7D6A" xml:space="preserve">
+    <value>Kaydedilen FC verilerinde çelişen kimlikler var. Sıfırlama iptal edildi.</value>
+  </data>
+  <data name="S83C59C259ABE3D4D" xml:space="preserve">
+    <value>{0} @ {1} silinsin ve takibi engellensin diye Ctrl+Shift tuşlarını basılı tutarak tıklayın.
+CID: {2}
+Yeniden takip etmek için Ayarlar’dan engeli kaldırın.</value>
+  </data>
+  <data name="S83F0E02D70F1FEF0" xml:space="preserve">
+    <value>Hizmetli verilerini yüklemek için çağırma zilini açıp kapatın.</value>
+  </data>
+  <data name="S84B52E6E0DC000ED" xml:space="preserve">
+    <value>[XA.DB TASK] Eski tablolar kaldırılmadan önce {0} eski karakter içe aktarıldı ve daha güvenli {1} mevcut anlık görüntü korundu.</value>
+  </data>
+  <data name="S852DB814C30CACC0" xml:space="preserve">
+    <value>{0} karakter silindi ve takipleri engellendi. Yeniden takip için Ayarlar’dan engellerini kaldırın.</value>
+  </data>
+  <data name="S852ED02F998DD412" xml:space="preserve">
+    <value>Bu karakterin takibi engellendi. Devam etmek için Ayarlar’daki engel listesinden kaldırın.</value>
+  </data>
+  <data name="S853F339DF46F0A58" xml:space="preserve">
+    <value>Veritabanı yedeği oluşturulamadığı için karakter silme reddedildi.</value>
+  </data>
+  <data name="S855A3FA6112332ED" xml:space="preserve">
+    <value>Kaydedilen {0} karakterde FC sandığı gil miktarı 0 olarak sıfırlandı. Yeniden kaydetmek için FC sandığını ziyaret edin.</value>
+  </data>
+  <data name="S85E27073CA94E136" xml:space="preserve">
+    <value>uint aetheryteId alır; arayüzde seçilen karakterden bağımsız olarak mevcut canlı sahibin bilinen en son listesini denetler</value>
+  </data>
+  <data name="S85EC36BE2B0206C2" xml:space="preserve">
+    <value>MSQ ilerlemesi ({0}/{1})</value>
+  </data>
+  <data name="S86DB9BC63F5AFA74" xml:space="preserve">
+    <value>Hava gemisi veya denizaltı verisi yok.</value>
+  </data>
+  <data name="S883361D5D682A157" xml:space="preserve">
+    <value>Sağ</value>
+  </data>
+  <data name="S88FACAB79F71E893" xml:space="preserve">
+    <value>Hava gemileri / Denizaltılar</value>
+  </data>
+  <data name="S8945C2A3FCA746A8" xml:space="preserve">
+    <value>Toplayıcı</value>
+  </data>
+  <data name="S8A3C304DD1C2381A" xml:space="preserve">
+    <value>Diğer karakterler:</value>
+  </data>
+  <data name="S8AF956F9FD6030F7" xml:space="preserve">
+    <value>Veritabanı sağlık kontrolü başarısız: {0}</value>
+  </data>
+  <data name="S8B37596097474CAB" xml:space="preserve">
+    <value>Tüm karakterlerde eşya ara...</value>
+  </data>
+  <data name="S8C390FC9B9A05E4D" xml:space="preserve">
+    <value>Büyük Birlik</value>
+  </data>
+  <data name="S8C957B615C000EC7" xml:space="preserve">
+    <value>Son gözlem: {0} UTC. Konut erişimi değişebilir.</value>
+  </data>
+  <data name="S8CA602145D13993B" xml:space="preserve">
+    <value>Konumlar:</value>
+  </data>
+  <data name="S8CD8E0AEC1823106" xml:space="preserve">
+    <value>Bu oturum için görev günlüğünü etkinleştir</value>
+  </data>
+  <data name="S8D12B702F0536B92" xml:space="preserve">
+    <value>Anlık görüntü kaydedilemedi: {0}</value>
+  </data>
+  <data name="S8DACF2E422965C3D" xml:space="preserve">
+    <value>Şu anda {0} ziyaret ediliyor (ana dünya: {1}).</value>
+  </data>
+  <data name="S8E37953D23DACA5F" xml:space="preserve">
+    <value>Değer</value>
+  </data>
+  <data name="S8E6A6CCA7AAE1D1E" xml:space="preserve">
+    <value>Adım</value>
+  </data>
+  <data name="S8E720885AEEB6B2D" xml:space="preserve">
+    <value>Veritabanı anlık görüntüsü: {0}</value>
+  </data>
+  <data name="S8E80C529A5DB2577" xml:space="preserve">
+    <value>Eski FC uyumluluk verisi Name|Tag|Points|Rank</value>
+  </data>
+  <data name="S8F49852F940E97B4" xml:space="preserve">
+    <value>Görünür tüm kayıtlı karakterler ve mevcut canlı sahip için en son aetheryte JSON verisini döndürür</value>
+  </data>
+  <data name="S8F5DE833433F41F2" xml:space="preserve">
+    <value>Orchestrion</value>
+  </data>
+  <data name="S8F7B9CFDBEE1E0A3" xml:space="preserve">
+    <value>Eşya ara</value>
+  </data>
+  <data name="S8F8D97D96A8ED13B" xml:space="preserve">
+    <value>{0} karakter için ana CSV dışa aktarıldı</value>
+  </data>
+  <data name="S9118F978E38C3A8A" xml:space="preserve">
+    <value>Menzilli büyü DPS</value>
+  </data>
+  <data name="S916D58222506FD4C" xml:space="preserve">
+    <value>Görünüm dolabı</value>
+  </data>
+  <data name="S91DA9626894C82DD" xml:space="preserve">
+    <value>Saklandı</value>
+  </data>
+  <data name="S920E413C7D411B61" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="S92340695899BD2D8" xml:space="preserve">
+    <value>Etkin</value>
+  </data>
+  <data name="S93601368FCC03824" xml:space="preserve">
+    <value>Kayıtlı karakter görünümü etkin olduğundan anlık görüntü kaydı atlandı.</value>
+  </data>
+  <data name="S9364D6EDC9C8CDB1" xml:space="preserve">
+    <value>Engellenen karakter yok.</value>
+  </data>
+  <data name="S9450D833FA7707C7" xml:space="preserve">
+    <value>Araçlar</value>
+  </data>
+  <data name="S9489390AF58BFDD4" xml:space="preserve">
+    <value>Şans</value>
+  </data>
+  <data name="S9498B8226C134D15" xml:space="preserve">
+    <value>FC üye listesi yüklenmedi</value>
+  </data>
+  <data name="S9509D8DE0EED2389" xml:space="preserve">
+    <value>hizmetli yöneticisi hazır değil</value>
+  </data>
+  <data name="S955BF878F88C8B2F" xml:space="preserve">
+    <value>Elle yenileme</value>
+  </data>
+  <data name="S96276AF7B2E4B197" xml:space="preserve">
+    <value>Kullanılamıyor - AutoRetainer IPC hazır olana kadar tüm karakterler gösteriliyor.</value>
+  </data>
+  <data name="S96C413A437B0EF16" xml:space="preserve">
+    <value>Karakterler arası gösterge paneli</value>
+  </data>
+  <data name="S96E38E17EB18192D" xml:space="preserve">
+    <value>Aramak için en az 2 karakter yazın.</value>
+  </data>
+  <data name="S9713A19874F0AEDA" xml:space="preserve">
+    <value>Free Company etiketi</value>
+  </data>
+  <data name="S971BC2700A186A8C" xml:space="preserve">
+    <value>Uyarılar: {0}</value>
+  </data>
+  <data name="S97217056314E4E3D" xml:space="preserve">
+    <value>Tüm hizmetlilerin toplam gil miktarı</value>
+  </data>
+  <data name="S97948DFAFA91968A" xml:space="preserve">
+    <value>Minyonlar</value>
+  </data>
+  <data name="S97E55078F6B87EFC" xml:space="preserve">
+    <value>Envanter 4</value>
+  </data>
+  <data name="S97F1848D17CB68CE" xml:space="preserve">
+    <value>{0} için CSV dışa aktarıldı</value>
+  </data>
+  <data name="S9834A14AB9BCAA0F" xml:space="preserve">
+    <value>kısmi</value>
+  </data>
+  <data name="S987A1C5A0E17C80D" xml:space="preserve">
+    <value>ışınlanma listesinin oyuncu bağlamı hazır değil</value>
+  </data>
+  <data name="S98F7D5C0A10E1ED4" xml:space="preserve">
+    <value>Tam aramayı temizle</value>
+  </data>
+  <data name="S997922DD3C5AA112" xml:space="preserve">
+    <value>Karakter takibi engellendiği için anlık görüntü kaydı atlandı.</value>
+  </data>
+  <data name="S99AF6606FF9D6CD5" xml:space="preserve">
+    <value>Menü</value>
+  </data>
+  <data name="S99C577EE1073B92F" xml:space="preserve">
+    <value>XA Database penceresini aç (takma ad)</value>
+  </data>
+  <data name="S9A1392EA28AA061D" xml:space="preserve">
+    <value>Chocobo çantası 2</value>
+  </data>
+  <data name="S9A1AE78E1DAE970C" xml:space="preserve">
+    <value>oyuncu meslek verileri yüklenmedi</value>
+  </data>
+  <data name="S9A6E12C4DEC2A93D" xml:space="preserve">
+    <value>Toplayıcı</value>
+  </data>
+  <data name="S9BB0DFCBD9579255" xml:space="preserve">
+    <value>{0} açıldı</value>
+  </data>
+  <data name="S9D58D099BBDD310C" xml:space="preserve">
+    <value>x{0}</value>
+  </data>
+  <data name="S9D6322C1F4D9D3F3" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="S9D76144A3E2642B6" xml:space="preserve">
+    <value>(çevrimiçi / toplam)</value>
+  </data>
+  <data name="S9E6B716D97B704E2" xml:space="preserve">
+    <value>AutoRetainer içinde bulunmayan veya hariç tutulan karakterleri karakterler arası görünümlerden, toplamlardan, aramalardan, IPC ve tüm karakter dışa aktarımlarından gizler. Kaydedilmiş XA verileri silinmez.</value>
+  </data>
+  <data name="S9E86248CF2351E38" xml:space="preserve">
+    <value>Aşama</value>
+  </data>
+  <data name="S9EC602358BBD02A3" xml:space="preserve">
+    <value>Henüz veritabanı sağlık kontrolü kaydedilmedi.</value>
+  </data>
+  <data name="S9F51D4A665936F28" xml:space="preserve">
+    <value>Teçhizat - Kolye</value>
+  </data>
+  <data name="S9F5B023A413A7D07" xml:space="preserve">
+    <value>Tümünü genişlet</value>
+  </data>
+  <data name="S9F9FEADE761D22F3" xml:space="preserve">
+    <value>Koleksiyonlar</value>
+  </data>
+  <data name="SA0F7892F5D452CA2" xml:space="preserve">
+    <value>Son görülme</value>
+  </data>
+  <data name="SA1794783AAB72D20" xml:space="preserve">
+    <value>Çevrimdışı</value>
+  </data>
+  <data name="SA1868771C2BB703D" xml:space="preserve">
+    <value>[XA.DB TASK] Eski verileri içe aktarma başarısız: {0}</value>
+  </data>
+  <data name="SA2121F16853860BC" xml:space="preserve">
+    <value>İstek giriş yapmış bir karaktere ait olmadığından anlık görüntü kaydı kuyruğa alınmadı.</value>
+  </data>
+  <data name="SA28C0B434AC17106" xml:space="preserve">
+    <value>{0} @ {1} seç
+CID: {2}</value>
+  </data>
+  <data name="SA2BB34780AF80CF9" xml:space="preserve">
+    <value>Lider</value>
+  </data>
+  <data name="SA2F0DB545036B94D" xml:space="preserve">
+    <value>XASlave</value>
+  </data>
+  <data name="SA3E5F172F82C2317" xml:space="preserve">
+    <value>İpucu özetinde kaç karakterin listeleneceğini belirler. En yeni `xa.db` anlık görüntüleri önce gösterilir.</value>
+  </data>
+  <data name="SA3F34A20146A0680" xml:space="preserve">
+    <value>Envanter kullanımı</value>
+  </data>
+  <data name="SA4130D7D2C3A137F" xml:space="preserve">
+    <value>Rütbe</value>
+  </data>
+  <data name="SA424E33D90931D1E" xml:space="preserve">
+    <value>Kilitli</value>
+  </data>
+  <data name="SA491A33C72CD4D18" xml:space="preserve">
+    <value>Şifacı</value>
+  </data>
+  <data name="SA4D50FB854036548" xml:space="preserve">
+    <value>Kısmi</value>
+  </data>
+  <data name="SA4FE65264EF7DBB3" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="SA574AACE826263DE" xml:space="preserve">
+    <value>MSQ aşamaları</value>
+  </data>
+  <data name="SA5B0296939B206E1" xml:space="preserve">
+    <value>Canlı eşya ipuçlarında XA tarafından kaydedilen sahip olunan eşya toplamlarını ve son karakter konumlarını gösterir; aynı özeti Arama sekmesinde üzerine gelindiğinde de kullanır.</value>
+  </data>
+  <data name="SA5F35A892DF946EC" xml:space="preserve">
+    <value>oyuncu koleksiyon yöneticileri hazır değil</value>
+  </data>
+  <data name="SA61A3CABF1C81876" xml:space="preserve">
+    <value>Teçhizat - Ayaklar</value>
+  </data>
+  <data name="SA6694466BC38DF28" xml:space="preserve">
+    <value>Kaydedilmiş FC kimliği yok.</value>
+  </data>
+  <data name="SA688D83AE8586526" xml:space="preserve">
+    <value>HQ</value>
+  </data>
+  <data name="SA8494C12F2243903" xml:space="preserve">
+    <value>Bozulmuş</value>
+  </data>
+  <data name="SA862C65B8647E545" xml:space="preserve">
+    <value>Önbellekteki çıkış verilerinde güvenilir canlı yenileme zamanı olmadığından anlık görüntü kaydı atlandı.</value>
+  </data>
+  <data name="SA8A06E4A5695553C" xml:space="preserve">
+    <value>Alan</value>
+  </data>
+  <data name="SA8AAFEAEFEBEBFEB" xml:space="preserve">
+    <value>Karakter takibi engellendi. Yeniden kaydetmek için karakteri takip engelleme listesinden kaldırın.</value>
+  </data>
+  <data name="SA8E05CD7F798AF14" xml:space="preserve">
+    <value>Oyunda FC atölyesine girip Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="SA959E6F6ECA81D04" xml:space="preserve">
+    <value>Teçhizat - Eller</value>
+  </data>
+  <data name="SA988B37F49A349A0" xml:space="preserve">
+    <value>Teçhizat - Yüzük</value>
+  </data>
+  <data name="SA9BE9C3E9AB66E18" xml:space="preserve">
+    <value>Adet</value>
+  </data>
+  <data name="SA9D5371006FE45F8" xml:space="preserve">
+    <value>Henüz kaydetme geçmişi girdisi yok.</value>
+  </data>
+  <data name="SA9F1E35C9FE5517A" xml:space="preserve">
+    <value>Envanter sağ tıklama menülerine eşya arama seçeneği ekle</value>
+  </data>
+  <data name="SAA3F5DEBF5EB6E68" xml:space="preserve">
+    <value>Karakteri görüntüle:</value>
+  </data>
+  <data name="SAB0171CA0494D441" xml:space="preserve">
+    <value>Boşta</value>
+  </data>
+  <data name="SAB2882C86465B1DA" xml:space="preserve">
+    <value>TOPLAM</value>
+  </data>
+  <data name="SAB3AF211E9EEBBEC" xml:space="preserve">
+    <value>FC üyeleri</value>
+  </data>
+  <data name="SAB6378F0885BFB60" xml:space="preserve">
+    <value>Lv</value>
+  </data>
+  <data name="SABB200F25D1FB014" xml:space="preserve">
+    <value>Envanter özetleri</value>
+  </data>
+  <data name="SABB2E54884775F3C" xml:space="preserve">
+    <value>Ayrıntı: {0}</value>
+  </data>
+  <data name="SAC7A6A60D24F99F6" xml:space="preserve">
+    <value>  Pazar ilanı yok.</value>
+  </data>
+  <data name="SACA1325D67104EA6" xml:space="preserve">
+    <value>Eşya konumu ipucunu etkinleştir</value>
+  </data>
+  <data name="SAD617A0FDD57E3F4" xml:space="preserve">
+    <value>Meslek</value>
+  </data>
+  <data name="SAD8B5B29358AFA5A" xml:space="preserve">
+    <value>Hizmetli görevi</value>
+  </data>
+  <data name="SADDD098B139F1CFF" xml:space="preserve">
+    <value>İlk yükleme</value>
+  </data>
+  <data name="SADEDC646019442F1" xml:space="preserve">
+    <value>Zanaatkâr</value>
+  </data>
+  <data name="SAE5F833FA701EC8D" xml:space="preserve">
+    <value>[XA.DB TASK] Tümünü temizleme başarısız: {0}</value>
+  </data>
+  <data name="SAEB5A6A9785A3CC1" xml:space="preserve">
+    <value>{0} uyarıyla toplandı: {1}.</value>
+  </data>
+  <data name="SAEF7DE28D52977F1" xml:space="preserve">
+    <value>Sunucu</value>
+  </data>
+  <data name="SAF888094231C6561" xml:space="preserve">
+    <value>{0} için silmeyi etkinleştirmek üzere Ctrl+Shift tuşlarını basılı tutun.</value>
+  </data>
+  <data name="SB0B9FE24FFA96291" xml:space="preserve">
+    <value>Elle</value>
+  </data>
+  <data name="SB0F730C3E78A1EB2" xml:space="preserve">
+    <value>Aetheryte noktaları</value>
+  </data>
+  <data name="SB12E2712E9E99A3B" xml:space="preserve">
+    <value>FC konutunun konumu</value>
+  </data>
+  <data name="SB1F76909EFB5D36B" xml:space="preserve">
+    <value>Şu anda izlenen açık pencere yok.</value>
+  </data>
+  <data name="SB2800D263D727654" xml:space="preserve">
+    <value>  Kullanım fiziksel yuvaları sayar; saklanan kıyafet parçaları ayrı eşyalar olarak görünür.</value>
+  </data>
+  <data name="SB2BFEB1B9ADA2E3D" xml:space="preserve">
+    <value>Silme başarısız: {0}</value>
+  </data>
+  <data name="SB318E37E09357EB7" xml:space="preserve">
+    <value>Etkin görevler</value>
+  </data>
+  <data name="SB34D7B18C0DBEE86" xml:space="preserve">
+    <value>Toplu silmeyi iptal et</value>
+  </data>
+  <data name="SB39E4A4790298D90" xml:space="preserve">
+    <value>[XA.DB TASK] Arayüz kapatma tetikleyicisi: {0} / {1}</value>
+  </data>
+  <data name="SB3C01D8CCBED5270" xml:space="preserve">
+    <value>tutarlı bir envanter bölümü okunamıyor</value>
+  </data>
+  <data name="SB3F76A175A725BD3" xml:space="preserve">
+    <value>Katalogda {0} aetheryte; toplama durumu bilinmiyor.</value>
+  </data>
+  <data name="SB4777CCC172FB07E" xml:space="preserve">
+    <value>FC</value>
+  </data>
+  <data name="SB502B407719D0563" xml:space="preserve">
+    <value>Kristaller</value>
+  </data>
+  <data name="SB552B02D742811C9" xml:space="preserve">
+    <value>Tüm tabloları temizle ve yeniden başla</value>
+  </data>
+  <data name="SB59019D8F40E7908" xml:space="preserve">
+    <value>Menzilli fiziksel DPS</value>
+  </data>
+  <data name="SB613C01692CF23F5" xml:space="preserve">
+    <value>Topluluklar</value>
+  </data>
+  <data name="SB764CDC0EAB71374" xml:space="preserve">
+    <value>Bilinmiyor</value>
+  </data>
+  <data name="SB78B07226640BD2E" xml:space="preserve">
+    <value>Pazar ilanlarını taramak için hizmetlinin satış listesini ziyaret edin.</value>
+  </data>
+  <data name="SB80380DD3DDB3EC1" xml:space="preserve">
+    <value>Tümünü temizleme başarısız: {0}</value>
+  </data>
+  <data name="SB867DAB544C4E5F7" xml:space="preserve">
+    <value>  Boş olarak kaydedildi.</value>
+  </data>
+  <data name="SB8DE8E60AD9E726A" xml:space="preserve">
+    <value>Aralık (dakika)</value>
+  </data>
+  <data name="SB9D80D581212AD1A" xml:space="preserve">
+    <value>XA Database penceresini aç</value>
+  </data>
+  <data name="SBA45470FE0E22ABC" xml:space="preserve">
+    <value>Pencere izleyicisi {0} kapanırken veri toplayamadı.</value>
+  </data>
+  <data name="SBA691BA042BCEDD9" xml:space="preserve">
+    <value>kullanılamıyor</value>
+  </data>
+  <data name="SBAADDF70FB5D432B" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="SBAE22B4F08D82B59" xml:space="preserve">
+    <value>Tam eşya araması: {0}</value>
+  </data>
+  <data name="SBB18B95A3B1F6A33" xml:space="preserve">
+    <value>Kaydedilen tüm karakterlerin envanterlerini, hizmetlilerini, heybesini, dolabını ve görünüm dolabını arar.</value>
+  </data>
+  <data name="SBB5153D6568D6F9E" xml:space="preserve">
+    <value>MSQ verisi yok. Taramak için Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="SBBE5A18AE4D74103" xml:space="preserve">
+    <value>{0} eski karakter içe aktarıldı, daha güvenli olan {1} mevcut anlık görüntü korundu ve eski tablolar kaldırıldı.</value>
+  </data>
+  <data name="SBC8C83215FD632BB" xml:space="preserve">
+    <value>Menzilli fiziksel DPS</value>
+  </data>
+  <data name="SBD07E6A93FEEC1A8" xml:space="preserve">
+    <value>Konut</value>
+  </data>
+  <data name="SBDD254B65BAAC169" xml:space="preserve">
+    <value>Donanım düzeni</value>
+  </data>
+  <data name="SBE302FBE8D2665C1" xml:space="preserve">
+    <value>{0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SBEE96D7D9CC73E10" xml:space="preserve">
+    <value>FC üyeleri</value>
+  </data>
+  <data name="SC0086F23DCDDCDDA" xml:space="preserve">
+    <value>Atölye</value>
+  </data>
+  <data name="SC00A0EC37FE95916" xml:space="preserve">
+    <value>Teçhizat sandığı</value>
+  </data>
+  <data name="SC03A80AD728B58F9" xml:space="preserve">
+    <value>Hizmetli eşyaları ({0} farklı, toplam {1})</value>
+  </data>
+  <data name="SC0B21FB164DEEFC9" xml:space="preserve">
+    <value>Tank</value>
+  </data>
+  <data name="SC107EB2D7191EEAC" xml:space="preserve">
+    <value>ışınlanma yöneticisi hazır değil</value>
+  </data>
+  <data name="SC208ED8EADE47B2E" xml:space="preserve">
+    <value>{0}
+Sınıfın kilidi açılmadı.</value>
+  </data>
+  <data name="SC25F85967D4C3D73" xml:space="preserve">
+    <value>{0} sa {1} dk önce</value>
+  </data>
+  <data name="SC2E11723919F5E0E" xml:space="preserve">
+    <value>Seviye {0}: {1:N0} / {2:N0} EXP
+Kaydedildi: {3}</value>
+  </data>
+  <data name="SC4DC8A3877A429EB" xml:space="preserve">
+    <value>Kuşanılmış</value>
+  </data>
+  <data name="SC52FF5EA803D5775" xml:space="preserve">
+    <value>Seçimi temizle</value>
+  </data>
+  <data name="SC65D265A9C88ECAC" xml:space="preserve">
+    <value>Veritabanı durumunu denetle</value>
+  </data>
+  <data name="SC6E26D849FA4605D" xml:space="preserve">
+    <value>{0}
+Ruh kristali bulunamadı. Mesleğin kilidi açılmadı.</value>
+  </data>
+  <data name="SC73044BDFF3114B3" xml:space="preserve">
+    <value>Henüz görev günlüğü girdisi yok.</value>
+  </data>
+  <data name="SC73223506E8427EB" xml:space="preserve">
+    <value>  Envanter verisi yok — bu hizmetliyi çağırma zilinden çağırın.</value>
+  </data>
+  <data name="SC7B8066B8698C156" xml:space="preserve">
+    <value>Eski verileri içe aktarma başarısız: {0}</value>
+  </data>
+  <data name="SC7D6D84ECF8CAA8E" xml:space="preserve">
+    <value>Silmek için en az bir geçerli karakter seçin.</value>
+  </data>
+  <data name="SC86898B4947C86AC" xml:space="preserve">
+    <value>Karakterin engeli kaldırıldı. Takibi sürdürmek için tekrar giriş yapın veya Yenile + Kaydet’i kullanın.</value>
+  </data>
+  <data name="SC89A0B1587027C5F" xml:space="preserve">
+    <value>Keşif</value>
+  </data>
+  <data name="SC8E0A64665C94C76" xml:space="preserve">
+    <value>Paylaşılan konut - Bölge {0}, Arsa {1}</value>
+  </data>
+  <data name="SC9B3C38247F744E1" xml:space="preserve">
+    <value>Toplam</value>
+  </data>
+  <data name="SCA24FB4A2E279918" xml:space="preserve">
+    <value>{0}: x{1:N0}</value>
+  </data>
+  <data name="SCB1AB2421A96749A" xml:space="preserve">
+    <value>Şu anda silinebilecek karakter yok.</value>
+  </data>
+  <data name="SCC905D20E65F493B" xml:space="preserve">
+    <value>Kalıcı olarak kaydedildi</value>
+  </data>
+  <data name="SCE415759F2178383" xml:space="preserve">
+    <value>Triple Triad kartları</value>
+  </data>
+  <data name="SCE4683E7013A18CD" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="SCEA4D2E010B8FD52" xml:space="preserve">
+    <value>Seçimi temizle</value>
+  </data>
+  <data name="SCEE6B4FDFF8FDABD" xml:space="preserve">
+    <value>İstemciden çıkış</value>
+  </data>
+  <data name="SCEFAADD2A645EFF3" xml:space="preserve">
+    <value>FC konutu</value>
+  </data>
+  <data name="SCF16C931E55C065E" xml:space="preserve">
+    <value>Geçerli CSV dosyasını dışa aktar</value>
+  </data>
+  <data name="SCF831580BA2855D7" xml:space="preserve">
+    <value>Anlık görüntü kaydı kuyruğa alındı: {0}</value>
+  </data>
+  <data name="SCFCF56BCF7B01E33" xml:space="preserve">
+    <value>{0} diğer karakter.</value>
+  </data>
+  <data name="SD011043D0E341B67" xml:space="preserve">
+    <value>Bölge / Sunucu / Dünya</value>
+  </data>
+  <data name="SD0527E4B3D658351" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="SD079EE92C1CB3559" xml:space="preserve">
+    <value>Para birimleri</value>
+  </data>
+  <data name="SD12264858FCA986B" xml:space="preserve">
+    <value>{0} Sv.{1}</value>
+  </data>
+  <data name="SD1EC69E64B9609D0" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+  <data name="SD2F0D818AF8ED861" xml:space="preserve">
+    <value>Oyunda FC üye listesini açıp Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="SD307EB2C321B2036" xml:space="preserve">
+    <value>Etkin - envanter bağlam menüleri tam olarak seçilen eşyaları XA Database aramasına aktarabilir.</value>
+  </data>
+  <data name="SD320934FCE8B9E7E" xml:space="preserve">
+    <value>Güncel Free Company kredileri / puanları</value>
+  </data>
+  <data name="SD330614BD85EA7A2" xml:space="preserve">
+    <value>[XA.DB TASK] {0} @ {1} için {2} üzerinden anlık görüntü kaydedildi ({3}).</value>
+  </data>
+  <data name="SD3A008EF1335692D" xml:space="preserve">
+    <value>Bölge</value>
+  </data>
+  <data name="SD426CE3B64412927" xml:space="preserve">
+    <value>{0}h {1}m</value>
+  </data>
+  <data name="SD4B1EA5708DD5329" xml:space="preserve">
+    <value>Genel bakış</value>
+  </data>
+  <data name="SD55645A6E1EA8A64" xml:space="preserve">
+    <value>[XA.DB TASK] Kayıt başarısız: {0}</value>
+  </data>
+  <data name="SD8D42034D6422720" xml:space="preserve">
+    <value>{0} için JSON dışa aktarıldı</value>
+  </data>
+  <data name="SD9D4CE98764A7DBA" xml:space="preserve">
+    <value>Etkin görev algılanmadı. Taramak için Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="SDAA770F1592059A7" xml:space="preserve">
+    <value>Kullanılamıyor - eşya ipucu kancası henüz çözümlenemedi.</value>
+  </data>
+  <data name="SDB3532CBED9597AF" xml:space="preserve">
+    <value>Otomatik kayıt</value>
+  </data>
+  <data name="SDB3BB14865C18617" xml:space="preserve">
+    <value>{0:N0}</value>
+  </data>
+  <data name="SDB9FBD6554DCB8D4" xml:space="preserve">
+    <value>FC sandığı</value>
+  </data>
+  <data name="SDBA11490683A59BB" xml:space="preserve">
+    <value>Seçili görünür karakterleri silmek ve takiplerini engellemek için Ctrl tuşunu basılı tutarak tıklayın. Engellerini Ayarlar’dan kaldırabilirsiniz.</value>
+  </data>
+  <data name="SDC524BD73DB451F0" xml:space="preserve">
+    <value>Canlı veya önbellekteki karakter verileri hazır olmadığından anlık görüntü kaydı atlandı.</value>
+  </data>
+  <data name="SDC547787116B1A2A" xml:space="preserve">
+    <value>Yalnızca sonuçları göster</value>
+  </data>
+  <data name="SDC937B59892604F5" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="SDCD1D5223F73B3A9" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="SDCD82030EF28EC51" xml:space="preserve">
+    <value>Karakter seç...</value>
+  </data>
+  <data name="SDD2CCFB954BF5236" xml:space="preserve">
+    <value>Tüm hizmetlileri göster (Envanter + Pazar)</value>
+  </data>
+  <data name="SDD658E234182F543" xml:space="preserve">
+    <value>Paylaşılan konut</value>
+  </data>
+  <data name="SDDD1F007BB41D9A7" xml:space="preserve">
+    <value>Seçilen bir karakter artık mevcut değil. Silmeden önce karakter listesini yenileyin.</value>
+  </data>
+  <data name="SDDD9818ABACFDE7A" xml:space="preserve">
+    <value>kullanılabilir</value>
+  </data>
+  <data name="SDDF63F9862028E8F" xml:space="preserve">
+    <value>konut kimliği geçerli karakter bağlamında yetkili kaynak değil</value>
+  </data>
+  <data name="SDE303D9350FD81D1" xml:space="preserve">
+    <value>[XA] Veritabanı kaydedildi.</value>
+  </data>
+  <data name="SDEA3CB92C7E4A0C5" xml:space="preserve">
+    <value>Teçhizat - Ana el</value>
+  </data>
+  <data name="SDEB3B90A8780B039" xml:space="preserve">
+    <value>{0} durumu {1} idi; önceki değer korundu{2}.</value>
+  </data>
+  <data name="SDF27398427D31589" xml:space="preserve">
+    <value>Envanter 1</value>
+  </data>
+  <data name="SDF6D1C33CD03C59D" xml:space="preserve">
+    <value>Eski tabloları içe aktar</value>
+  </data>
+  <data name="SE04C2DDD2A5361F4" xml:space="preserve">
+    <value>Karakterler arası eşya arama (sorgu metni alır, dikey çizgiyle ayrılmış sonuçlar döndürür)</value>
+  </data>
+  <data name="SE2002A0014557FF5" xml:space="preserve">
+    <value>Devre dışı bırakmak için 0 yapın. Veriler girişte, çıkışta ve elle Yenile + Kaydet işleminde her zaman kaydedilir.</value>
+  </data>
+  <data name="SE35DC648BBCD2B96" xml:space="preserve">
+    <value>EXP kaydedilmedi</value>
+  </data>
+  <data name="SE42E8D06685543A4" xml:space="preserve">
+    <value>Personal Estate|Apartment (dikey çizgiyle ayrılmış)</value>
+  </data>
+  <data name="SE437ADAA5C9E502E" xml:space="preserve">
+    <value>Oyuncu yüklendiğinde True</value>
+  </data>
+  <data name="SE4418F9CA9F6B472" xml:space="preserve">
+    <value>Eski veri aktarımı</value>
+  </data>
+  <data name="SE45EED6A3DFD03A0" xml:space="preserve">
+    <value>Karakter silme ayrı bir işlem gerektirir.</value>
+  </data>
+  <data name="SE5B321D75386340D" xml:space="preserve">
+    <value>Yakın dövüş DPS</value>
+  </data>
+  <data name="SE61D3A1625505269" xml:space="preserve">
+    <value>Silinen karakterler yeniden başlatma ve girişten sonra da engelli kalır. Sonraki girişte veya Yenile + Kaydet ile takibi sürdürmek için karakterin engelini kaldırın; silinen veriler geri yüklenmez.</value>
+  </data>
+  <data name="SE685A07AD757F3C4" xml:space="preserve">
+    <value>Karakter verileri temizlendi. Takip engelleri korundu. Yenile + Kaydet ile yeniden başlayın.</value>
+  </data>
+  <data name="SE6AB252C08D28979" xml:space="preserve">
+    <value>ışınlanma listesinin sahibi veya hazır olma durumu değişti</value>
+  </data>
+  <data name="SE6CC224ED3E58C4F" xml:space="preserve">
+    <value>Kişisel konut verisi yok. Taramak için Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="SE6E7D5ED3AAA1051" xml:space="preserve">
+    <value>{0} (HQ)</value>
+  </data>
+  <data name="SE7E0204D2A5B7E0F" xml:space="preserve">
+    <value>Sahip olunan: {0:N0}</value>
+  </data>
+  <data name="SE80688389CF0B99B" xml:space="preserve">
+    <value>Bu karakter bir Free Company üyesi olmayabilir.</value>
+  </data>
+  <data name="SE82F4ACA307BB935" xml:space="preserve">
+    <value>Geçerli karakter</value>
+  </data>
+  <data name="SE8B89A4B72C1832E" xml:space="preserve">
+    <value>Tamamlanma yüzdesi</value>
+  </data>
+  <data name="SE938945C6BB292AC" xml:space="preserve">
+    <value>Toplam hizmetli gil’i:</value>
+  </data>
+  <data name="SE93901090AB95988" xml:space="preserve">
+    <value>Koleksiyon karşılaştırması</value>
+  </data>
+  <data name="SEA7289B581086653" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="SEA8B9668F931444F" xml:space="preserve">
+    <value>günlük sahibi yüklenmedi</value>
+  </data>
+  <data name="SEC46D9C8A33336BE" xml:space="preserve">
+    <value>ulong contentId alır (0 = mevcut canlı karakter); known/capturedUtc içeren en son aetheryte JSON verisini döndürür</value>
+  </data>
+  <data name="SED6CFB97F27724B6" xml:space="preserve">
+    <value>Kaydederken Echo mesajı göster</value>
+  </data>
+  <data name="SEE55294545B15231" xml:space="preserve">
+    <value>Ayrıntılar: {0}</value>
+  </data>
+  <data name="SEF1E91348DADBE69" xml:space="preserve">
+    <value>MSQ ilerleme karşılaştırması</value>
+  </data>
+  <data name="SEFA8C4D583534C3D" xml:space="preserve">
+    <value>Seçilen {0} karakter gizli ve silinmeyecek.</value>
+  </data>
+  <data name="SF09E3D9BA4EFD3E8" xml:space="preserve">
+    <value>FC bilgilerini toplamak için ana dünyanıza dönüp Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="SF0A2142C1820F81D" xml:space="preserve">
+    <value>Anlık görüntü kaydedilemeden karakter takibi engellendi.</value>
+  </data>
+  <data name="SF0C2BAF16F0410E5" xml:space="preserve">
+    <value>Pencere izleyici (kapanışta otomatik kayıt)</value>
+  </data>
+  <data name="SF0D747B84631FC18" xml:space="preserve">
+    <value>Şema v{0} | Anlık görüntü v{1}</value>
+  </data>
+  <data name="SF0F47832EB42A20B" xml:space="preserve">
+    <value>  Eşya yok.</value>
+  </data>
+  <data name="SF1878A5BD2C9D20B" xml:space="preserve">
+    <value>Özel konut</value>
+  </data>
+  <data name="SF24884EE8565D312" xml:space="preserve">
+    <value>Açıp kapatmak için /xadb</value>
+  </data>
+  <data name="SF2D1DAB083102E34" xml:space="preserve">
+    <value>NPC</value>
+  </data>
+  <data name="SF2E8E71245A07260" xml:space="preserve">
+    <value>Oyunda Büyük Birlik kışlasını ziyaret edip Yenile + Kaydet seçeneğine tıklayın.</value>
+  </data>
+  <data name="SF34A19D89FD8CB67" xml:space="preserve">
+    <value>[{0}] {1} • {2} • {3}</value>
+  </data>
+  <data name="SF4501F9C69B92A4C" xml:space="preserve">
+    <value>Adıyla eşya ara (en az 2 karakter)...</value>
+  </data>
+  <data name="SF516BD9A92A2DE05" xml:space="preserve">
+    <value>Karşılaştırılacak kayıtlı karakter yok. Engelsiz bir karakteri yenileyin veya Ayarlar’dan bir karakterin engelini kaldırın.</value>
+  </data>
+  <data name="SF5617F8C9B05F622" xml:space="preserve">
+    <value>{0}  (Sv. {1} — {2:N0} gil — {3} eşya — {4} ilan){5}</value>
+  </data>
+  <data name="SF5B7D7E61AF50E53" xml:space="preserve">
+    <value>{0:P1}</value>
+  </data>
+  <data name="SF5C315AC19B52DE9" xml:space="preserve">
+    <value>Teçhizat - Ruh kristali</value>
+  </data>
+  <data name="SF61D94609DC79860" xml:space="preserve">
+    <value>Etkin - {0} görünür, {1} AutoRetainer tarafından hariç tutulmuş.</value>
+  </data>
+  <data name="SF62AB4CE4380C1B9" xml:space="preserve">
+    <value>Ad veya dünya ara...</value>
+  </data>
+  <data name="SF6D138F3CF697C27" xml:space="preserve">
+    <value>Seviye sınırına ulaşıldı ({0}).</value>
+  </data>
+  <data name="SF6D971AC4FC827FF" xml:space="preserve">
+    <value>Sahip olunan: {0}</value>
+  </data>
+  <data name="SF70265942B7EE22A" xml:space="preserve">
+    <value>Bu FC karakterleri için kaydedilen sandık gil miktarını 0 olarak sıfırlar. Yeniden kaydetmek için FC sandığını ziyaret edin.</value>
+  </data>
+  <data name="SF810B66877419CE9" xml:space="preserve">
+    <value>Güncel</value>
+  </data>
+  <data name="SF9130E467E662842" xml:space="preserve">
+    <value>FC adı</value>
+  </data>
+  <data name="SF965BCF31BC65565" xml:space="preserve">
+    <value>Pazar ilanları ({0})</value>
+  </data>
+  <data name="SF97E9DA0E3B879F0" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="SFA7FE67124E94375" xml:space="preserve">
+    <value>Veritabanı</value>
+  </data>
+  <data name="SFAA84857F907DE9E" xml:space="preserve">
+    <value>Veritabanı yedeği oluşturulamadığı için tümünü temizleme reddedildi.</value>
+  </data>
+  <data name="SFACEC2FA18C36E6B" xml:space="preserve">
+    <value>İlk yükleme</value>
+  </data>
+  <data name="SFB320BF05EEC7E4E" xml:space="preserve">
+    <value>NPC#{0}</value>
+  </data>
+  <data name="SFB688F3BD39F2E80" xml:space="preserve">
+    <value>    {0} (açık)</value>
+  </data>
+  <data name="SFB8E7A1A3CB7B25D" xml:space="preserve">
+    <value>Eşyalar</value>
+  </data>
+  <data name="SFBB2A6DF2066E08D" xml:space="preserve">
+    <value>Veritabanı yedeği oluşturulamadığı için şema geçişi reddedildi.</value>
+  </data>
+  <data name="SFC35544112753F37" xml:space="preserve">
+    <value>Pencere izleyicisini etkinleştir</value>
+  </data>
+  <data name="SFC601080C7F26A25" xml:space="preserve">
+    <value>Tüm sütunları göster</value>
+  </data>
+  <data name="SFC7DF7A9A99E7B6D" xml:space="preserve">
+    <value>Özel odalar</value>
+  </data>
+  <data name="SFD6A7F1D82E0E1E6" xml:space="preserve">
+    <value>Günlük durumu {0} idi; önceki değer korundu ({1}).</value>
+  </data>
+  <data name="SFE73C632DA735661" xml:space="preserve">
+    <value>Görev jetonları:</value>
+  </data>
+  <data name="SFEDEB3DD3D6CBEC3" xml:space="preserve">
+    <value>(Envanter değişiklikleri belleği günceller; etkinleştirildiğinde pencere kapanışları kaydetmeyi tetikleyebilir.)</value>
+  </data>
+  <data name="SFF8059DC6752AFDD" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+</root>

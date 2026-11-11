@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -153,11 +154,11 @@ public static class CurrencyCollector
         {
             var inventoryManager = InventoryManager.Instance();
             if (inventoryManager == null)
-                return SectionResult<List<CurrencyEntry>>.Unavailable([], "inventory manager is not ready");
+                return SectionResult<List<CurrencyEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S19CC8D6CD6407CBC")));
 
             var currencyContainer = inventoryManager->GetInventoryContainer((InventoryType)CurrencyContainerType);
             if (currencyContainer == null || !currencyContainer->IsLoaded)
-                return SectionResult<List<CurrencyEntry>>.Unavailable([], "currency container is not loaded");
+                return SectionResult<List<CurrencyEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S74E5736F593F1F7C")));
 
             var value = Collect(services.DataManager);
             return value.Count == 0
@@ -167,7 +168,7 @@ public static class CurrencyCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Currency collection failed.");
-            return SectionResult<List<CurrencyEntry>>.Failed([], ex.Message);
+            return SectionResult<List<CurrencyEntry>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

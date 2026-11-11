@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using FFXIVClientStructs.FFXIV.Client.Game;
@@ -33,7 +34,7 @@ public static class VoyageCollector
 
             var value = Collect(services);
             if (value == null)
-                return SectionResult<VoyageInfo?>.Unavailable(null, "workshop vessel data is not loaded");
+                return SectionResult<VoyageInfo?>.Unavailable(null, UiMessage.Retain(UiMessage.Key("S435A25C28C64A044")));
 
             sessionCacheOwnerContentId = ownerContentId;
             sessionCacheFcId = fcId;
@@ -42,7 +43,7 @@ public static class VoyageCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Voyage collection failed.");
-            return SectionResult<VoyageInfo?>.Failed(null, ex.Message);
+            return SectionResult<VoyageInfo?>.Failed(null, UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

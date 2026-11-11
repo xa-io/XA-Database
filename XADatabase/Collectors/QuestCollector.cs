@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using Dalamud.Plugin.Services;
@@ -87,7 +88,7 @@ public static class QuestCollector
         try
         {
             if (QuestManager.Instance() == null)
-                return SectionResult<List<ActiveQuestEntry>>.Unavailable([], "quest manager is not ready");
+                return SectionResult<List<ActiveQuestEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S4B9176AD7E36C8B6")));
 
             var value = CollectActiveQuests(services);
             return value.Count == 0
@@ -97,7 +98,7 @@ public static class QuestCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Active quest collection failed.");
-            return SectionResult<List<ActiveQuestEntry>>.Failed([], ex.Message);
+            return SectionResult<List<ActiveQuestEntry>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 
@@ -160,7 +161,7 @@ public static class QuestCollector
         try
         {
             if (QuestManager.Instance() == null)
-                return SectionResult<List<MsqMilestoneEntry>>.Unavailable([], "quest manager is not ready");
+                return SectionResult<List<MsqMilestoneEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S4B9176AD7E36C8B6")));
 
             var value = CollectMsqProgress(services);
             return value.Count == 0
@@ -170,7 +171,7 @@ public static class QuestCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] MSQ milestone collection failed.");
-            return SectionResult<List<MsqMilestoneEntry>>.Failed([], ex.Message);
+            return SectionResult<List<MsqMilestoneEntry>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

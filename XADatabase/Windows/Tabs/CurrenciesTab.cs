@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -27,7 +28,7 @@ public partial class MainWindow
     // ───────────────────────────────────────────────
     private void DrawCurrenciesTab()
     {
-        using var tab = ImRaii.TabItem("Currencies");
+        using var tab = UiNative.TabScope(UiLocale.Native("SD079EE92C1CB3559"));
         if (!tab.Success)
             return;
 
@@ -37,18 +38,18 @@ public partial class MainWindow
         var displayCurrencies = BuildCurrencyDisplayEntries();
         if (!playerState.IsLoaded && displayCurrencies.Count == 0)
         {
-            ImGui.TextColored(new Vector4(1.0f, 0.6f, 0.0f, 1.0f), "Not logged in — select a character above to view data.");
+            ImGui.TextColored(new Vector4(1.0f, 0.6f, 0.0f, 1.0f), UiLocale.Get("S1CA35476452FA3E7"));
             return;
         }
 
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Currencies");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("SD079EE92C1CB3559"));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
 
         if (displayCurrencies.Count == 0)
         {
-            ImGui.TextDisabled("No currency data collected yet. Click Refresh.");
+            ImGui.TextDisabled(UiLocale.Get("S44BC32C787166B66"));
             return;
         }
 
@@ -58,10 +59,10 @@ public partial class MainWindow
         {
             if (table.Success)
             {
-                ImGui.TableSetupColumn("Currency", ImGuiTableColumnFlags.WidthStretch);
-                ImGui.TableSetupColumn("Amount", ImGuiTableColumnFlags.WidthFixed, Scale(120f));
-                ImGui.TableSetupColumn("Cap", ImGuiTableColumnFlags.WidthFixed, Scale(100f));
-                ImGui.TableHeadersRow();
+                UiNative.TableSetupColumn(UiLocale.Native("S3AC1A9EC4FA7A9FA"), ImGuiTableColumnFlags.WidthStretch);
+                UiNative.TableSetupColumn(UiLocale.Native("S49E96D7CDF58069C"), ImGuiTableColumnFlags.WidthFixed, Scale(120f));
+                UiNative.TableSetupColumn(UiLocale.Native("S1257AC04471DB97B"), ImGuiTableColumnFlags.WidthFixed, Scale(100f));
+                UiNative.TableHeadersRow();
 
                 foreach (var entry in displayCurrencies)
                 {
@@ -72,7 +73,7 @@ public partial class MainWindow
                         ImGui.TableNextRow();
                         ImGui.TableNextColumn();
                         ImGui.TableSetBgColor(ImGuiTableBgTarget.RowBg0, ImGui.GetColorU32(new Vector4(0.15f, 0.15f, 0.25f, 1.0f)));
-                        ImGui.TextColored(new Vector4(0.6f, 0.8f, 1.0f, 1.0f), currentCategory);
+                        ImGui.TextColored(new Vector4(0.6f, 0.8f, 1.0f, 1.0f), UiLocale.T(currentCategory));
                         ImGui.TableNextColumn();
                         ImGui.TableNextColumn();
                     }
@@ -87,9 +88,9 @@ public partial class MainWindow
                     {
                         // Gold color for gil, white for others
                         if (entry.IsGilLike)
-                            ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), $"{entry.Amount:N0}");
+                            ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), UiLocale.FormatKey("SDB3BB14865C18617", entry.Amount));
                         else
-                            ImGui.Text($"{entry.Amount:N0}");
+                            ImGui.Text(UiLocale.FormatKey("SDB3BB14865C18617", entry.Amount));
                     }
                     else
                     {
@@ -101,9 +102,9 @@ public partial class MainWindow
                     {
                         var ratio = (float)entry.Amount / entry.Cap;
                         if (ratio >= 0.95f)
-                            ImGui.TextColored(new Vector4(1.0f, 0.3f, 0.3f, 1.0f), $"{entry.Cap:N0}");
+                            ImGui.TextColored(new Vector4(1.0f, 0.3f, 0.3f, 1.0f), UiLocale.FormatKey("SDB3BB14865C18617", entry.Cap));
                         else
-                            ImGui.TextDisabled($"{entry.Cap:N0}");
+                            ImGui.TextDisabled(UiLocale.FormatKey("SDB3BB14865C18617", entry.Cap));
                     }
                     else
                     {

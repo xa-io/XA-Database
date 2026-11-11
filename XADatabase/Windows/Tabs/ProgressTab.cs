@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -27,7 +28,7 @@ public partial class MainWindow
     // ───────────────────────────────────────────────
     private void DrawProgressTab()
     {
-        using var tab = ImRaii.TabItem("Progress");
+        using var tab = UiNative.TabScope(UiLocale.Native("S4664827F8E890192"));
         if (!tab.Success)
             return;
 
@@ -36,7 +37,7 @@ public partial class MainWindow
         DrawAetheryteProgress();
 
         // ── Collections ──
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Collections");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S9F9FEADE761D22F3"));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
@@ -47,23 +48,23 @@ public partial class MainWindow
             {
                 if (collTable.Success)
                 {
-                    ImGui.TableSetupColumn("Category", ImGuiTableColumnFlags.WidthStretch);
-                    ImGui.TableSetupColumn("Unlocked", ImGuiTableColumnFlags.WidthFixed, Scale(80f));
-                    ImGui.TableSetupColumn("Total", ImGuiTableColumnFlags.WidthFixed, Scale(80f));
-                    ImGui.TableSetupColumn("Progress", ImGuiTableColumnFlags.WidthFixed, Scale(120f));
-                    ImGui.TableHeadersRow();
+                    UiNative.TableSetupColumn(UiLocale.Native("S292C06F0045A45D0"), ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("S531C7B28ABF27600"), ImGuiTableColumnFlags.WidthFixed, Scale(80f));
+                    UiNative.TableSetupColumn(UiLocale.Native("SC9B3C38247F744E1"), ImGuiTableColumnFlags.WidthFixed, Scale(80f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S4664827F8E890192"), ImGuiTableColumnFlags.WidthFixed, Scale(120f));
+                    UiNative.TableHeadersRow();
 
                     foreach (var c in cachedCollections)
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.Text(c.Category);
+                        ImGui.TableNextColumn(); ImGui.Text(UiLocale.T(c.Category));
                         ImGui.TableNextColumn(); ImGui.Text($"{c.Unlocked}");
                         ImGui.TableNextColumn(); ImGui.TextDisabled($"{c.Total}");
                         ImGui.TableNextColumn();
                         if (c.Total > 0)
                         {
                             var pct = (float)c.Unlocked / c.Total;
-                            ImGui.ProgressBar(pct, new Vector2(-1, 0), $"{pct:P1}");
+                            ImGui.ProgressBar(pct, new Vector2(-1, 0), UiLocale.FormatKey("SF5B7D7E61AF50E53", pct));
                         }
                         else
                         {
@@ -75,13 +76,13 @@ public partial class MainWindow
         }
         else
         {
-            ImGui.TextDisabled("No collection data. Click Refresh + Save to scan.");
+            ImGui.TextDisabled(UiLocale.Get("S64F9F54E398A68A7"));
         }
 
         // ── Active Quests ──
         ImGui.Spacing();
         ImGui.Spacing();
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), $"Active Quests ({cachedQuests.Count})");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.FormatKey("S0ACC30AEC7D696BD", cachedQuests.Count));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
@@ -92,10 +93,10 @@ public partial class MainWindow
             {
                 if (questTable.Success)
                 {
-                    ImGui.TableSetupColumn("Quest", ImGuiTableColumnFlags.WidthStretch);
-                    ImGui.TableSetupColumn("Step", ImGuiTableColumnFlags.WidthFixed, Scale(50f));
-                    ImGui.TableSetupColumn("ID", ImGuiTableColumnFlags.WidthFixed, Scale(60f));
-                    ImGui.TableHeadersRow();
+                    UiNative.TableSetupColumn(UiLocale.Native("S233259128DB1F0C0"), ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("S8E6A6CCA7AAE1D1E"), ImGuiTableColumnFlags.WidthFixed, Scale(50f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S3843971DCFDEE508"), ImGuiTableColumnFlags.WidthFixed, Scale(60f));
+                    UiNative.TableHeadersRow();
 
                     foreach (var q in cachedQuests)
                     {
@@ -109,14 +110,14 @@ public partial class MainWindow
         }
         else
         {
-            ImGui.TextDisabled("No active quests detected. Click Refresh + Save to scan.");
+            ImGui.TextDisabled(UiLocale.Get("SD9D4CE98764A7DBA"));
         }
 
         if (cachedQuests.Count > 0 && viewingContentId.HasValue)
         {
             ImGui.Spacing();
             ImGui.TextColored(new Vector4(1.0f, 0.8f, 0.3f, 1.0f),
-                "Showing last saved quests for this character.");
+                UiLocale.Get("S3E285014A42B0382"));
         }
 
         // ── MSQ Progress ──
@@ -128,11 +129,11 @@ public partial class MainWindow
             var total = cachedMsqMilestones.Count;
             var pct = total > 0 ? (float)completed / total : 0f;
 
-            ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), $"MSQ Progress ({completed}/{total})");
+            ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.FormatKey("S85EC36BE2B0206C2", completed, total));
             ImGui.Spacing();
             ImGui.Separator();
             ImGui.Spacing();
-            ImGui.ProgressBar(pct, new Vector2(-1, 0), $"{pct:P1}");
+            ImGui.ProgressBar(pct, new Vector2(-1, 0), UiLocale.FormatKey("SF5B7D7E61AF50E53", pct));
             ImGui.Spacing();
 
             // Group by expansion
@@ -141,10 +142,10 @@ public partial class MainWindow
             {
                 if (msqTable.Success)
                 {
-                    ImGui.TableSetupColumn("Milestone", ImGuiTableColumnFlags.WidthStretch);
-                    ImGui.TableSetupColumn("Expansion", ImGuiTableColumnFlags.WidthFixed, Scale(120f));
-                    ImGui.TableSetupColumn("Status", ImGuiTableColumnFlags.WidthFixed, Scale(60f));
-                    ImGui.TableHeadersRow();
+                    UiNative.TableSetupColumn(UiLocale.Native("S9E86248CF2351E38"), ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("S0447FE78FFB9F4B1"), ImGuiTableColumnFlags.WidthFixed, Scale(120f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S920E413C7D411B61"), ImGuiTableColumnFlags.WidthFixed, Scale(60f));
+                    UiNative.TableHeadersRow();
 
                     foreach (var m in cachedMsqMilestones)
                     {
@@ -164,7 +165,7 @@ public partial class MainWindow
 
                         ImGui.TableNextColumn();
                         if (m.IsComplete)
-                            ImGui.TextColored(new Vector4(0.2f, 1.0f, 0.2f, 1.0f), "Done");
+                            ImGui.TextColored(new Vector4(0.2f, 1.0f, 0.2f, 1.0f), UiLocale.Get("S11A6767D5674C7E4"));
                         else
                             ImGui.TextDisabled("---");
                     }
@@ -173,11 +174,11 @@ public partial class MainWindow
         }
         else
         {
-            ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "MSQ Progress");
+            ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S447D874CC591CFF2"));
             ImGui.Spacing();
             ImGui.Separator();
             ImGui.Spacing();
-            ImGui.TextDisabled("No MSQ data. Click Refresh + Save to scan.");
+            ImGui.TextDisabled(UiLocale.Get("SBB5153D6568D6F9E"));
         }
     }
 

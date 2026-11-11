@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -21,24 +22,24 @@ public partial class MainWindow
 
     private void DrawDatabaseHealthSection()
     {
-        if (ImGui.Button("Run Database Health Check"))
+        if (UiNative.Button(UiLocale.Native("SC65D265A9C88ECAC")))
             plugin.DatabaseService.RunHealthCheck();
 
         var health = plugin.DatabaseService.LastHealthCheck;
         if (string.IsNullOrWhiteSpace(health.CheckedAtUtc))
         {
-            ImGui.TextDisabled("No database health check has been recorded yet.");
+            ImGui.TextDisabled(UiLocale.Get("S9EC602358BBD02A3"));
             return;
         }
 
         ImGui.SameLine();
         ImGui.TextColored(health.Success ? new Vector4(0.4f, 1.0f, 0.4f, 1.0f) : new Vector4(1.0f, 0.75f, 0.3f, 1.0f),
-            health.Success ? "Healthy" : "Check Failed");
-        ImGui.TextDisabled($"Last checked: {health.CheckedAtUtc} UTC");
-        ImGui.TextWrapped(health.Summary);
+            health.Success ? UiLocale.Get("S7F1E323B6272C620") : UiLocale.Get("S62DA74D0E1AC5A15"));
+        ImGui.TextDisabled(UiLocale.FormatKey("S76757A198361CD6F", health.CheckedAtUtc));
+        ImGui.TextWrapped(health.SummaryDisplay);
 
         if (!string.IsNullOrWhiteSpace(health.Error))
-            ImGui.TextWrapped($"Details: {health.Error}");
+            ImGui.TextWrapped(UiLocale.FormatKey("SEE55294545B15231", health.ErrorDisplay));
     }
 
     private void DrawLatestSnapshotStatusPanel()
@@ -46,26 +47,26 @@ public partial class MainWindow
         if (lastSnapshotResult == null)
             return;
 
-        var quality = GetSnapshotQualityLabel(lastSnapshotResult);
+        var quality = UiLocale.T(GetSnapshotQualityLabel(lastSnapshotResult));
         var qualityColor = GetSnapshotQualityColor(lastSnapshotResult);
 
         ImGui.Spacing();
-        ImGui.TextColored(qualityColor, $"Snapshot Status: {quality}");
+        ImGui.TextColored(qualityColor, UiLocale.FormatKey("S40DE32B4B252D6EC", quality));
         ImGui.SameLine();
-        ImGui.TextDisabled($"{lastSnapshotResult.Trigger} • {lastSnapshotResult.SavedAtUtc}");
-        ImGui.TextWrapped(lastSnapshotResult.Summary);
+        ImGui.TextDisabled($"{UiLocale.T(lastSnapshotResult.Trigger.ToString())} • {lastSnapshotResult.SavedAtUtc}");
+        ImGui.TextWrapped(DisplayUiMessage(lastSnapshotResult.Summary));
 
         if (!string.IsNullOrWhiteSpace(lastSnapshotResult.TriggerDetail))
-            ImGui.TextDisabled($"Detail: {lastSnapshotResult.TriggerDetail}");
+            ImGui.TextDisabled(UiLocale.FormatKey("SABB2E54884775F3C", CaptureTriggerDetail(lastSnapshotResult.TriggerDetail).Display));
 
         if (lastAddonTrigger != null && lastSnapshotResult.Trigger == SnapshotTrigger.AddonWatcher)
-            ImGui.TextDisabled($"Addon trigger: {lastAddonTrigger.Category} / {lastAddonTrigger.AddonName}");
+            ImGui.TextDisabled(UiLocale.FormatKey("S236E146971493EEB", AddonWatcher.CategoryDisplay(lastAddonTrigger.Category), lastAddonTrigger.AddonName));
 
         if (lastSnapshotResult.Warnings.Count > 0)
         {
             ImGui.Spacing();
             foreach (var warning in lastSnapshotResult.Warnings)
-                ImGui.TextWrapped($"- {warning}");
+                ImGui.TextWrapped($"- {DisplayUiMessage(warning)}");
         }
 
         ImGui.Spacing();
@@ -74,30 +75,30 @@ public partial class MainWindow
 
     private void DrawSaveHistorySection()
     {
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Save History");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S2D5A77C1DFF5F639"));
         ImGui.Spacing();
 
-        if (ImGui.Checkbox("Enable save history for this session", ref saveHistoryEnabled))
+        if (UiNative.Checkbox(UiLocale.Native("S643B875F91589E9B"), ref saveHistoryEnabled))
         {
             if (!saveHistoryEnabled)
                 saveHistoryEntries.Clear();
         }
 
-        ImGui.TextDisabled("Disabled by default. XA Database keeps the last 50 save results in memory for this plugin session only.");
+        ImGui.TextDisabled(UiLocale.Get("S15FC384ACE23D4D9"));
 
         if (lastSnapshotResult != null)
         {
-            var quality = GetSnapshotQualityLabel(lastSnapshotResult);
-            ImGui.TextDisabled($"Latest result: {quality} • {lastSnapshotResult.Trigger} • {lastSnapshotResult.SavedAtUtc}");
+            var quality = UiLocale.T(GetSnapshotQualityLabel(lastSnapshotResult));
+            ImGui.TextDisabled(UiLocale.FormatKey("S33071635FE9E72F7", quality, UiLocale.T(lastSnapshotResult.Trigger.ToString()), lastSnapshotResult.SavedAtUtc));
         }
 
         if (!saveHistoryEnabled)
             return;
 
-        if (ImGui.Button("Copy Save History") && saveHistoryEntries.Count > 0)
+        if (UiNative.Button(UiLocale.Native("S68A4FB04C92888AA")) && saveHistoryEntries.Count > 0)
             ImGui.SetClipboardText(string.Join(Environment.NewLine + Environment.NewLine, saveHistoryEntries));
         ImGui.SameLine();
-        if (ImGui.Button("Clear Save History"))
+        if (UiNative.Button(UiLocale.Native("S672772570FB3B9BD")))
             saveHistoryEntries.Clear();
 
         using var saveHistoryChild = ImRaii.Child("XaDbSaveHistory", ScaledVector(0f, 170f), true);
@@ -106,13 +107,13 @@ public partial class MainWindow
 
         if (saveHistoryEntries.Count == 0)
         {
-            ImGui.TextDisabled("No save history entries captured yet.");
+            ImGui.TextDisabled(UiLocale.Get("SA9D5371006FE45F8"));
             return;
         }
 
         foreach (var entry in saveHistoryEntries)
         {
-            ImGui.TextWrapped(entry);
+            ImGui.TextWrapped(DisplayUiMessage(entry));
             ImGui.Spacing();
         }
     }
@@ -122,21 +123,21 @@ public partial class MainWindow
         if (!saveHistoryEnabled)
             return;
 
-        var lines = new List<string>
+        var lines = new List<UiMessage>
         {
-            $"[{GetSnapshotQualityLabel(result)}] {result.SavedAtUtc} • {result.Trigger} • {result.Summary}"
+            UiMessage.Format("SF34A19D89FD8CB67", UiMessage.Authored(GetSnapshotQualityLabel(result)), result.SavedAtUtc, UiMessage.Authored(result.Trigger.ToString()), CaptureUiMessage(result.Summary))
         };
 
         if (!string.IsNullOrWhiteSpace(result.TriggerDetail))
-            lines.Add($"Detail: {result.TriggerDetail}");
+            lines.Add(UiMessage.Format("SABB2E54884775F3C", CaptureTriggerDetail(result.TriggerDetail)));
 
         if (result.Warnings.Count > 0)
         {
-            lines.Add($"Warnings ({result.Warnings.Count}):");
-            lines.AddRange(result.Warnings.Select(warning => $"- {warning}"));
+            lines.Add(UiMessage.Format("S2BA69E0B0AC87D99", result.Warnings.Count));
+            lines.AddRange(result.Warnings.Select(warning => UiMessage.Concat(UiMessage.Raw("- "), CaptureUiMessage(warning))));
         }
 
-        saveHistoryEntries.Insert(0, string.Join(Environment.NewLine, lines));
+        saveHistoryEntries.Insert(0, RememberUiMessage(UiMessage.Join(Environment.NewLine, lines)));
         if (saveHistoryEntries.Count > MaxSaveHistoryEntries)
             saveHistoryEntries.RemoveRange(MaxSaveHistoryEntries, saveHistoryEntries.Count - MaxSaveHistoryEntries);
     }

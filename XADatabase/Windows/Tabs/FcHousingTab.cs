@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -27,14 +28,14 @@ public partial class MainWindow
     // ───────────────────────────────────────────────
     private void DrawFcHousingTab()
     {
-        using var tab = ImRaii.TabItem("FC / Housing");
+        using var tab = UiNative.TabScope(UiLocale.Native("S2DEB1D151652B7C4"));
         if (!tab.Success)
             return;
 
         ImGui.Spacing();
 
         // ── Free Company Info ──
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Free Company");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S34C59B4CADD6ADD7"));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
@@ -59,7 +60,7 @@ public partial class MainWindow
             if (!isOnHomeworld && localPlayer != null)
             {
                 ImGui.TextColored(new Vector4(1.0f, 0.8f, 0.3f, 1.0f),
-                    $"Currently visiting {currentWorldName} — showing saved FC data from {homeWorldName}.");
+                    UiLocale.FormatKey("S448BF3E5DF1F6CF5", currentWorldName, homeWorldName));
                 ImGui.Spacing();
             }
 
@@ -67,57 +68,57 @@ public partial class MainWindow
             {
                 if (fcTable.Success)
                 {
-                    ImGui.TableSetupColumn("Label", ImGuiTableColumnFlags.WidthFixed, Scale(140f));
-                    ImGui.TableSetupColumn("Value", ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("S0E66373F45DCF3DD"), ImGuiTableColumnFlags.WidthFixed, Scale(140f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S8E37953D23DACA5F"), ImGuiTableColumnFlags.WidthStretch);
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("FC Name");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("SF9130E467E662842"));
                     ImGui.TableNextColumn(); ImGui.Text(cachedFc.Name);
 
                     if (cachedFc.Tag.Length > 0)
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.TextDisabled("Tag");
+                        ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S1503916A2AB2B0FD"));
                         ImGui.TableNextColumn(); ImGui.Text($"«{cachedFc.Tag}»");
                     }
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("Rank");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("SA4130D7D2C3A137F"));
                     ImGui.TableNextColumn(); ImGui.Text($"{cachedFc.Rank}");
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("Grand Company");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S8C390FC9B9A05E4D"));
                     ImGui.TableNextColumn(); ImGui.Text(cachedFc.GrandCompanyName);
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("Members");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S1044A4C056D0D685"));
                     ImGui.TableNextColumn();
                     ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), $"{cachedFc.OnlineMembers}");
                     ImGui.SameLine();
                     ImGui.TextDisabled($"/ {cachedFc.TotalMembers}");
                     ImGui.SameLine();
-                    ImGui.TextDisabled("(online / total)");
+                    ImGui.TextDisabled(UiLocale.Get("S9D76144A3E2642B6"));
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("FC Master");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S5755F23F674BD5DA"));
                     ImGui.TableNextColumn(); ImGui.Text(cachedFc.Master);
 
                     if (cachedFc.FcPoints > 0)
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.TextDisabled("FC Points");
-                        ImGui.TableNextColumn(); ImGui.Text($"{cachedFc.FcPoints:N0}");
+                        ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S7143F82330DF04E4"));
+                        ImGui.TableNextColumn(); ImGui.Text(UiLocale.FormatKey("SDB3BB14865C18617", cachedFc.FcPoints));
                     }
 
                     if (!string.IsNullOrEmpty(cachedFc.Estate))
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.TextDisabled("Estate");
+                        ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("SBD07E6A93FEEC1A8"));
                         ImGui.TableNextColumn(); ImGui.Text(cachedFc.Estate);
                     }
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("FC ID");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S5B4C12FBF94BF1C1"));
                     ImGui.TableNextColumn(); ImGui.TextDisabled($"{cachedFc.FcId}");
                 }
             }
@@ -127,21 +128,21 @@ public partial class MainWindow
             if (!isOnHomeworld && localPlayer != null)
             {
                 ImGui.TextColored(new Vector4(1.0f, 0.8f, 0.3f, 1.0f),
-                    $"Currently visiting {currentWorldName} (homeworld: {homeWorldName}).");
-                ImGui.TextDisabled("FC data is only available on your homeworld.");
-                ImGui.TextDisabled("Return to your homeworld and click Refresh + Save to collect FC info.");
+                    UiLocale.FormatKey("S8DACF2E422965C3D", currentWorldName, homeWorldName));
+                ImGui.TextDisabled(UiLocale.Get("S1A1C75E2DECC063E"));
+                ImGui.TextDisabled(UiLocale.Get("SF09E3D9BA4EFD3E8"));
             }
             else
             {
-                ImGui.TextDisabled("No Free Company data found for this character.");
-                ImGui.TextDisabled("This character may not be in a Free Company.");
+                ImGui.TextDisabled(UiLocale.Get("S6E0CA8814D4969C9"));
+                ImGui.TextDisabled(UiLocale.Get("SE80688389CF0B99B"));
             }
         }
 
         // ── Personal Housing ──
         ImGui.Spacing();
         ImGui.Spacing();
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Personal Housing");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S09B7BF035BBDCCC6"));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
@@ -163,28 +164,28 @@ public partial class MainWindow
             {
                 if (phTable.Success)
                 {
-                    ImGui.TableSetupColumn("Type", ImGuiTableColumnFlags.WidthFixed, Scale(120f));
-                    ImGui.TableSetupColumn("Location", ImGuiTableColumnFlags.WidthStretch);
-                    ImGui.TableHeadersRow();
+                    UiNative.TableSetupColumn(UiLocale.Native("SBAADDF70FB5D432B"), ImGuiTableColumnFlags.WidthFixed, Scale(120f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S15B61974B2707A7B"), ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableHeadersRow();
 
                     if (!string.IsNullOrEmpty(personalEstateDisplay))
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.Text("Personal Estate");
+                        ImGui.TableNextColumn(); ImGui.Text(UiLocale.Get("S48E9FC2874B297FF"));
                         ImGui.TableNextColumn(); ImGui.Text(personalEstateDisplay);
                     }
 
                     foreach (var sharedEstate in sharedEstateEntries)
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.Text("Shared Estate");
+                        ImGui.TableNextColumn(); ImGui.Text(UiLocale.Get("SDD658E234182F543"));
                         ImGui.TableNextColumn(); ImGui.Text(sharedEstate);
                     }
 
                     if (!string.IsNullOrEmpty(apartmentDisplay))
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.Text("Apartment");
+                        ImGui.TableNextColumn(); ImGui.Text(UiLocale.Get("S3FC028FFBB163293"));
                         ImGui.TableNextColumn(); ImGui.Text(apartmentDisplay);
                     }
                 }
@@ -192,7 +193,7 @@ public partial class MainWindow
         }
         else
         {
-            ImGui.TextDisabled("No personal housing data. Click Refresh + Save to scan.");
+            ImGui.TextDisabled(UiLocale.Get("SE6CC224ED3E58C4F"));
         }
 
         // ── FC Members ──
@@ -204,8 +205,8 @@ public partial class MainWindow
         var onlineCount = cachedFcMembers.Count(m => m.IsOnline || m.ContentId == selfContentId);
         ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f),
             cachedFcMembers.Count > 0
-                ? $"FC Members ({onlineCount} online / {cachedFcMembers.Count} total)"
-                : "FC Members");
+                ? UiLocale.FormatKey("S17A9D4874CD22875", onlineCount, cachedFcMembers.Count)
+                : UiLocale.Get("SAB3AF211E9EEBBEC"));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
@@ -218,13 +219,13 @@ public partial class MainWindow
             {
                 if (memberTable.Success)
                 {
-                    ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.DefaultSort | ImGuiTableColumnFlags.WidthStretch);
-                    ImGui.TableSetupColumn("Rank", ImGuiTableColumnFlags.WidthFixed, Scale(90f));
-                    ImGui.TableSetupColumn("Job", ImGuiTableColumnFlags.WidthFixed, Scale(40f));
-                    ImGui.TableSetupColumn("World", ImGuiTableColumnFlags.WidthFixed, Scale(90f));
-                    ImGui.TableSetupColumn("Status", ImGuiTableColumnFlags.WidthFixed, Scale(55f));
+                    UiNative.TableSetupColumn(UiLocale.Native("SDCD1D5223F73B3A9"), ImGuiTableColumnFlags.DefaultSort | ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("SA4130D7D2C3A137F"), ImGuiTableColumnFlags.WidthFixed, Scale(90f));
+                    UiNative.TableSetupColumn(UiLocale.Native("SAD617A0FDD57E3F4"), ImGuiTableColumnFlags.WidthFixed, Scale(40f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S78AE647DC5544D22"), ImGuiTableColumnFlags.WidthFixed, Scale(90f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S920E413C7D411B61"), ImGuiTableColumnFlags.WidthFixed, Scale(55f));
                     ImGui.TableSetupScrollFreeze(0, 1);
-                    ImGui.TableHeadersRow();
+                    UiNative.TableHeadersRow();
 
                     // Sort members
                     var sortedMembers = new List<FcMemberEntry>(cachedFcMembers);
@@ -282,23 +283,23 @@ public partial class MainWindow
 
                         ImGui.TableNextColumn();
                         if (isOnline)
-                            ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "Online");
+                            ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("S0D21BD52022CA7F7"));
                         else
-                            ImGui.TextDisabled("Offline");
+                            ImGui.TextDisabled(UiLocale.Get("SA1794783AAB72D20"));
                     }
                 }
             }
         }
         else
         {
-            ImGui.TextDisabled("No FC member data available.");
-            ImGui.TextDisabled("Open the FC member list in-game, then click Refresh + Save.");
+            ImGui.TextDisabled(UiLocale.Get("S4A00629C1DFC0C81"));
+            ImGui.TextDisabled(UiLocale.Get("SD2F0D818AF8ED861"));
         }
 
         // ── Squadron ──
         ImGui.Spacing();
         ImGui.Spacing();
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Squadron");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S2B8F7592D572F3B1"));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
@@ -310,26 +311,26 @@ public partial class MainWindow
             {
                 if (sqInfoTable.Success)
                 {
-                    ImGui.TableSetupColumn("Label", ImGuiTableColumnFlags.WidthFixed, Scale(140f));
-                    ImGui.TableSetupColumn("Value", ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("S0E66373F45DCF3DD"), ImGuiTableColumnFlags.WidthFixed, Scale(140f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S8E37953D23DACA5F"), ImGuiTableColumnFlags.WidthStretch);
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("Members");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S1044A4C056D0D685"));
                     ImGui.TableNextColumn(); ImGui.Text($"{cachedSquadron.MemberCount}");
 
                     if (cachedSquadron.CurrentExpedition > 0)
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.TextDisabled("Current Mission");
+                        ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S76988DD53306012C"));
                         ImGui.TableNextColumn();
                         ImGui.TextColored(new Vector4(1.0f, 0.8f, 0.3f, 1.0f),
                             cachedSquadron.ExpeditionName.Length > 0 ? cachedSquadron.ExpeditionName : $"#{cachedSquadron.CurrentExpedition}");
                     }
 
                     ImGui.TableNextRow();
-                    ImGui.TableNextColumn(); ImGui.TextDisabled("Bonuses");
+                    ImGui.TableNextColumn(); ImGui.TextDisabled(UiLocale.Get("S67BCB5484E24045A"));
                     ImGui.TableNextColumn();
-                    ImGui.Text($"Phys {cachedSquadron.BonusPhysical}  Mental {cachedSquadron.BonusMental}  Tact {cachedSquadron.BonusTactical}");
+                    ImGui.Text(UiLocale.FormatKey("S7AFBCC671BB57FC7", cachedSquadron.BonusPhysical, cachedSquadron.BonusMental, cachedSquadron.BonusTactical));
                 }
             }
 
@@ -341,16 +342,16 @@ public partial class MainWindow
             {
                 if (sqTable.Success)
                 {
-                    ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthStretch);
-                    ImGui.TableSetupColumn("Job", ImGuiTableColumnFlags.WidthFixed, Scale(40f));
-                    ImGui.TableSetupColumn("Level", ImGuiTableColumnFlags.WidthFixed, Scale(45f));
-                    ImGui.TableSetupColumn("Mastery", ImGuiTableColumnFlags.WidthFixed, Scale(120f));
-                    ImGui.TableHeadersRow();
+                    UiNative.TableSetupColumn(UiLocale.Native("SDCD1D5223F73B3A9"), ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("SAD617A0FDD57E3F4"), ImGuiTableColumnFlags.WidthFixed, Scale(40f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S1709305C9FA966D1"), ImGuiTableColumnFlags.WidthFixed, Scale(45f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S280E3D53BE822605"), ImGuiTableColumnFlags.WidthFixed, Scale(120f));
+                    UiNative.TableHeadersRow();
 
                     foreach (var m in cachedSquadron.Members)
                     {
                         ImGui.TableNextRow();
-                        ImGui.TableNextColumn(); ImGui.Text(m.Name.Length > 0 ? m.Name : $"NPC#{m.ENpcResidentId}");
+                        ImGui.TableNextColumn(); ImGui.Text(m.Name.Length > 0 ? m.Name : UiLocale.FormatKey("SFB320BF05EEC7E4E", m.ENpcResidentId));
                         ImGui.TableNextColumn(); ImGui.Text(m.ClassJobName.Length > 0 ? m.ClassJobName : $"{m.ClassJob}");
                         ImGui.TableNextColumn();
                         if (m.Level >= 60)
@@ -358,36 +359,36 @@ public partial class MainWindow
                         else
                             ImGui.Text($"{m.Level}");
                         ImGui.TableNextColumn();
-                        ImGui.TextDisabled($"I:{m.MasteryIndependent} O:{m.MasteryOffensive} D:{m.MasteryDefensive} B:{m.MasteryBalanced}");
+                        ImGui.TextDisabled(UiLocale.FormatKey("S803B341E8F8F1C12", m.MasteryIndependent, m.MasteryOffensive, m.MasteryDefensive, m.MasteryBalanced));
                     }
                 }
             }
         }
         else
         {
-            ImGui.TextDisabled("No squadron data available.");
-            ImGui.TextDisabled("Visit the GC barracks in-game, then click Refresh + Save.");
+            ImGui.TextDisabled(UiLocale.Get("S10E656210459117A"));
+            ImGui.TextDisabled(UiLocale.Get("SF2E8E71245A07260"));
         }
 
         // ── Airships / Submarines ──
         ImGui.Spacing();
         ImGui.Spacing();
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Airships / Submarines");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S88FACAB79F71E893"));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
 
         if (cachedVoyages != null && (cachedVoyages.Airships.Count > 0 || cachedVoyages.Submarines.Count > 0))
         {
-            DrawVoyageTable("Airships", cachedVoyages.Airships);
+            DrawVoyageTable(UiLocale.Native("S4AF86BA8F580244E"), cachedVoyages.Airships);
             if (cachedVoyages.Airships.Count > 0 && cachedVoyages.Submarines.Count > 0)
                 ImGui.Spacing();
-            DrawVoyageTable("Submarines", cachedVoyages.Submarines);
+            DrawVoyageTable(UiLocale.Native("S358FD9EED262500E"), cachedVoyages.Submarines);
         }
         else
         {
-            ImGui.TextDisabled("No airship or submarine data available.");
-            ImGui.TextDisabled("Enter the FC workshop in-game, then click Refresh + Save.");
+            ImGui.TextDisabled(UiLocale.Get("S86DB9BC63F5AFA74"));
+            ImGui.TextDisabled(UiLocale.Get("SA8E05CD7F798AF14"));
         }
     }
 
@@ -395,23 +396,23 @@ public partial class MainWindow
     {
         if (entries.Count == 0) return;
 
-        ImGui.Text($"{label} ({entries.Count})");
+        ImGui.Text($"{UiLocale.T(label)} ({entries.Count})");
         ImGui.Spacing();
 
         using var table = ImRaii.Table($"{label}VoyageTable", 9,
             ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingFixedFit);
         if (!table.Success) return;
 
-        ImGui.TableSetupColumn("Slot", ImGuiTableColumnFlags.WidthFixed, Scale(40f));
-        ImGui.TableSetupColumn("Rank", ImGuiTableColumnFlags.WidthFixed, Scale(40f));
-        ImGui.TableSetupColumn("Build", ImGuiTableColumnFlags.WidthFixed, Scale(80f));
-        ImGui.TableSetupColumn("Status", ImGuiTableColumnFlags.WidthFixed, Scale(100f));
-        ImGui.TableSetupColumn("Surv", ImGuiTableColumnFlags.WidthFixed, Scale(45f));
-        ImGui.TableSetupColumn("Retr", ImGuiTableColumnFlags.WidthFixed, Scale(45f));
-        ImGui.TableSetupColumn("Spd", ImGuiTableColumnFlags.WidthFixed, Scale(45f));
-        ImGui.TableSetupColumn("Rng", ImGuiTableColumnFlags.WidthFixed, Scale(45f));
-        ImGui.TableSetupColumn("Favor", ImGuiTableColumnFlags.WidthFixed, Scale(45f));
-        ImGui.TableHeadersRow();
+        UiNative.TableSetupColumn(UiLocale.Native("S79689782061DEC13"), ImGuiTableColumnFlags.WidthFixed, Scale(40f));
+        UiNative.TableSetupColumn(UiLocale.Native("SA4130D7D2C3A137F"), ImGuiTableColumnFlags.WidthFixed, Scale(40f));
+        UiNative.TableSetupColumn(UiLocale.Native("SBDD254B65BAAC169"), ImGuiTableColumnFlags.WidthFixed, Scale(80f));
+        UiNative.TableSetupColumn(UiLocale.Native("S920E413C7D411B61"), ImGuiTableColumnFlags.WidthFixed, Scale(100f));
+        UiNative.TableSetupColumn(UiLocale.Native("SC89A0B1587027C5F"), ImGuiTableColumnFlags.WidthFixed, Scale(45f));
+        UiNative.TableSetupColumn(UiLocale.Native("S70D5B5EA9CA0A258"), ImGuiTableColumnFlags.WidthFixed, Scale(45f));
+        UiNative.TableSetupColumn(UiLocale.Native("S0D575EB6C04BD07B"), ImGuiTableColumnFlags.WidthFixed, Scale(45f));
+        UiNative.TableSetupColumn(UiLocale.Native("S183888021889E822"), ImGuiTableColumnFlags.WidthFixed, Scale(45f));
+        UiNative.TableSetupColumn(UiLocale.Native("S9489390AF58BFDD4"), ImGuiTableColumnFlags.WidthFixed, Scale(45f));
+        UiNative.TableHeadersRow();
 
         foreach (var v in entries)
         {
@@ -434,16 +435,16 @@ public partial class MainWindow
                 if (remaining.TotalSeconds > 0)
                 {
                     ImGui.TextColored(new Vector4(1.0f, 0.8f, 0.2f, 1.0f),
-                        $"{remaining.Hours}h {remaining.Minutes}m");
+                        UiLocale.FormatKey("SD426CE3B64412927", remaining.Hours, remaining.Minutes));
                 }
                 else
                 {
-                    ImGui.TextColored(new Vector4(0.2f, 1.0f, 0.2f, 1.0f), "Returned");
+                    ImGui.TextColored(new Vector4(0.2f, 1.0f, 0.2f, 1.0f), UiLocale.Get("S3610231FDCABED6D"));
                 }
             }
             else
             {
-                ImGui.TextDisabled("Idle");
+                ImGui.TextDisabled(UiLocale.Get("SAB0171CA0494D441"));
             }
 
             ImGui.TableNextColumn(); ImGui.Text($"{v.Surveillance}");

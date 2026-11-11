@@ -14,6 +14,12 @@ public class JobEntry
     public string Category { get; set; } = string.Empty;
     public int Level { get; set; }
     public int LevelCap { get; set; }
+    // Current-level EXP is a separate observation from soul crystal ownership.
+    // Null preserves unknown values in historical snapshots and unavailable captures.
+    public long? Experience { get; set; }
+    public long? ExperienceRequired { get; set; }
+    public ulong ExperienceOwnerContentId { get; set; }
+    public string ExperienceCapturedUtc { get; set; } = string.Empty;
     public bool IsUnlocked { get; set; }
     public uint SoulCrystalItemId { get; set; }
     public JobUnlockEvidence UnlockEvidence { get; set; }

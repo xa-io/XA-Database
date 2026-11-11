@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -32,7 +33,9 @@ public sealed class AutoRetainerCharacterVisibilityService : IDisposable
     }
 
     public bool IsFiltering => enabled && snapshot.IsAuthoritative;
-    public string StatusText { get; private set; } = "Disabled - all XA Database characters are visible.";
+    private UiMessage statusMessage = UiMessage.Key("S6BE1E8701C26E2E1");
+    public string StatusText => statusMessage.Original;
+    public string StatusDisplay => statusMessage.Display;
 
     public bool IsVisible(ulong contentId)
         => !enabled || snapshot.IsVisible(contentId);
@@ -52,7 +55,7 @@ public sealed class AutoRetainerCharacterVisibilityService : IDisposable
             snapshot = AutoRetainerCharacterVisibilitySnapshot.FailOpen();
             nextRefreshUtc = DateTime.MinValue;
             failureLogged = false;
-            StatusText = "Disabled - all XA Database characters are visible.";
+            statusMessage = UiMessage.Key("S6BE1E8701C26E2E1");
             return visibilityChanged;
         }
 
@@ -80,13 +83,13 @@ public sealed class AutoRetainerCharacterVisibilityService : IDisposable
 
             snapshot = refreshed;
             failureLogged = false;
-            StatusText = $"Active - {snapshot.VisibleCount} visible, {snapshot.ExcludedCount} excluded by AutoRetainer.";
+            statusMessage = UiMessage.Format("SF61D94609DC79860", snapshot.VisibleCount, snapshot.ExcludedCount);
         }
         catch (Exception ex)
         {
             ResetOfflineCharacterDataSubscriber();
             snapshot = AutoRetainerCharacterVisibilitySnapshot.FailOpen();
-            StatusText = "Unavailable - showing all characters until AutoRetainer IPC is ready.";
+            statusMessage = UiMessage.Key("S96276AF7B2E4B197");
             if (!failureLogged)
             {
                 log.Warning(ex, "[XA] Honor AutoRetainer Exclusions could not refresh; failing open and showing all characters.");
@@ -167,6 +170,6 @@ public sealed class AutoRetainerCharacterVisibilityService : IDisposable
         enabled = false;
         ResetOfflineCharacterDataSubscriber();
         snapshot = AutoRetainerCharacterVisibilitySnapshot.FailOpen();
-        StatusText = "Disposed";
+        statusMessage = UiMessage.Key("S3B8D3AEEFFD977D0");
     }
 }

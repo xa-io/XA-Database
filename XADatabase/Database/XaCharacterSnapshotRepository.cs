@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -120,7 +121,7 @@ public sealed class XaCharacterSnapshotRepository
                 Region = ResolveRegion(reader["world"].ToString() ?? string.Empty, reader["region"].ToString() ?? string.Empty),
                 SnapshotVersion = ReadInt32(reader, "snapshot_version"),
                 UpdatedUtc = reader["updated_utc"].ToString() ?? string.Empty,
-                Jobs = NormalizeJobs(DeserializeListTracked<JobEntry>(reader["jobs_json"].ToString(), "jobs_json", parseErrors)),
+                Jobs = NormalizeJobs(DeserializeListTracked<JobEntry>(reader["jobs_json"].ToString(), "jobs_json", parseErrors), SqliteIdentity.Decode((long)reader["content_id"])),
                 ParseErrors = parseErrors,
             });
         }
@@ -202,9 +203,9 @@ public sealed class XaCharacterSnapshotRepository
     public int ResetFreeCompanyGil(ulong contentId, ulong expectedFcId)
     {
         if (contentId == 0 || expectedFcId == 0)
-            throw new InvalidOperationException("A saved character with a known FC identity is required.");
+            throw UiMessage.CreateException(UiMessage.Key("S2238EE2471F1F695"), text => new InvalidOperationException(text));
         if (db.HasActiveTransaction)
-            throw new InvalidOperationException("A database save is already in progress. Try again after it finishes.");
+            throw UiMessage.CreateException(UiMessage.Key("S14574D3F46BA2C9A"), text => new InvalidOperationException(text));
 
         var conn = db.GetConnection();
         using var transaction = conn.BeginTransaction();
@@ -225,7 +226,7 @@ public sealed class XaCharacterSnapshotRepository
                 if (fc == null && !isSelected)
                     continue;
                 if (fc == null || fc.FcId != expectedFcId)
-                    throw new InvalidOperationException("Saved FC identity changed or is incomplete. Refresh the Dashboard and try again.");
+                    throw UiMessage.CreateException(UiMessage.Key("S648120E50128CE4B"), text => new InvalidOperationException(text));
 
                 using var document = JsonDocument.Parse(json);
                 if (document.RootElement.EnumerateObject().Any(property =>
@@ -234,7 +235,7 @@ public sealed class XaCharacterSnapshotRepository
                         || !property.Value.TryGetUInt64(out var identity)
                         || identity != expectedFcId)))
                 {
-                    throw new InvalidOperationException("Saved FC data contains conflicting identities. The reset was cancelled.");
+                    throw UiMessage.CreateException(UiMessage.Key("S83663FDFBBED7D6A"), text => new InvalidOperationException(text));
                 }
 
                 var payload = JsonNode.Parse(json)!.AsObject();
@@ -253,7 +254,7 @@ public sealed class XaCharacterSnapshotRepository
         }
 
         if (!selectedFound)
-            throw new InvalidOperationException("The selected saved character or FC changed. Refresh the Dashboard and try again.");
+            throw UiMessage.CreateException(UiMessage.Key("S6EFCB202E938457F"), text => new InvalidOperationException(text));
 
         foreach (var update in updates)
         {
@@ -299,7 +300,7 @@ public sealed class XaCharacterSnapshotRepository
         var resolvedWorld = world ?? string.Empty;
         var resolvedDatacenter = ResolveDatacenter(resolvedWorld, datacenter);
         var resolvedRegion = ResolveRegion(resolvedWorld, region);
-        var normalizedJobs = NormalizeJobs(jobs);
+        var normalizedJobs = NormalizeJobs(jobs, contentId);
         var normalizedRetainers = NormalizeRetainerPayload(retainers, listings, retainerItems, contentId);
         var itemSections = BuildItemSections(items);
         var normalizedHousing = NormalizeHousingPayload(personalEstate, sharedEstates, apartment);
@@ -390,7 +391,7 @@ public sealed class XaCharacterSnapshotRepository
             var characterSection = BuildCharacterSection(root, contentId, characterName, world, datacenter, region, normalizedHousing.PersonalEstate, normalizedHousing.SharedEstates, normalizedHousing.Apartment, gil, retainerGil);
             var inventorySummaries = DeserializeList<InventorySummary>(GetRawProperty(root, "inventory", "[]"));
             var items = DeserializeList<ContainerItemEntry>(GetRawProperty(root, "items", "[]"));
-            var jobs = NormalizeJobs(DeserializeList<JobEntry>(GetRawProperty(root, "jobs", "[]")));
+            var jobs = NormalizeJobs(DeserializeList<JobEntry>(GetRawProperty(root, "jobs", "[]")), contentId);
             var normalizedRetainers = NormalizeRetainerPayload(
                 DeserializeList<RetainerEntry>(GetRawProperty(root, "retainers", "[]")),
                 DeserializeList<RetainerListingEntry>(GetRawProperty(root, "listings", "[]")),
@@ -539,7 +540,7 @@ public sealed class XaCharacterSnapshotRepository
             Row = row,
             InventorySummaries = DeserializeListTracked<InventorySummary>(row.InventorySummariesJson, "inventory_summaries_json", parseErrors),
             Currencies = DeserializeListTracked<CurrencyEntry>(row.CurrenciesJson, "currencies_json", parseErrors),
-            Jobs = NormalizeJobs(DeserializeListTracked<JobEntry>(row.JobsJson, "jobs_json", parseErrors)),
+            Jobs = NormalizeJobs(DeserializeListTracked<JobEntry>(row.JobsJson, "jobs_json", parseErrors), row.ContentId),
             InventoryItems = DeserializeListTracked<ContainerItemEntry>(row.InventoryJson, "inventory_json", parseErrors),
             SaddlebagItems = DeserializeListTracked<ContainerItemEntry>(row.SaddlebagJson, "saddlebag_json", parseErrors),
             CrystalItems = DeserializeListTracked<ContainerItemEntry>(row.CrystalsJson, "crystals_json", parseErrors),
@@ -692,7 +693,7 @@ public sealed class XaCharacterSnapshotRepository
         !string.IsNullOrWhiteSpace(containerName) &&
         containerName.StartsWith("Equipped", StringComparison.OrdinalIgnoreCase);
 
-    private static List<JobEntry> NormalizeJobs(IEnumerable<JobEntry> jobs)
+    private static List<JobEntry> NormalizeJobs(IEnumerable<JobEntry> jobs, ulong ownerContentId)
     {
         return jobs.Select(job =>
         {
@@ -706,6 +707,15 @@ public sealed class XaCharacterSnapshotRepository
             normalized.ParentAbbreviation = NormalizeUpper(job.ParentAbbreviation);
             normalized.ParentName = NormalizeUpper(job.ParentName);
             normalized.LevelCap = levelCap;
+            // Never attach another character's captured EXP to this snapshot. Legacy
+            // records have no owner-bound observation and remain explicitly unknown.
+            if (ownerContentId == 0 || normalized.ExperienceOwnerContentId != ownerContentId)
+            {
+                normalized.Experience = null;
+                normalized.ExperienceRequired = null;
+                normalized.ExperienceOwnerContentId = 0;
+                normalized.ExperienceCapturedUtc = string.Empty;
+            }
             return normalized;
         }).ToList();
     }

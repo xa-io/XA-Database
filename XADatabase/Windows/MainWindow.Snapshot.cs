@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -225,7 +226,7 @@ public partial class MainWindow
         }
         catch (Exception ex)
         {
-            SetSettingsStatus("FC chest gil reset failed. No reset was applied; check the log and try again.");
+            SetSettingsStatus(RememberUiMessage(UiMessage.Key("S3BD7B0C830B9C17A")));
             plugin.Services.Log.Error(ex, $"[XA] FC chest gil reset failed (cid={contentId}, fcId={fcId}).");
             return;
         }
@@ -237,7 +238,7 @@ public partial class MainWindow
         retainedLiveCharacterCache?.FreeCompany?.ResetChestGil(fcId);
         retainedLiveCharacterCache?.LastPersistedSnapshot?.FreeCompany?.ResetChestGil(fcId);
         InvalidateDashboardSnapshotCache();
-        SetSettingsStatus($"FC chest gil reset to 0 in {updated} saved character(s). Visit the FC chest to capture it again.");
+        SetSettingsStatus(RememberUiMessage(UiMessage.Format("S855A3FA6112332ED", updated)));
         plugin.Services.Log.Information($"[XA] Reset saved FC chest gil (fcId={fcId}, snapshots={updated}).");
     }
 
@@ -556,7 +557,7 @@ public partial class MainWindow
     {
         return IsUsableFcRankName(member.RankName)
             ? member.RankName.Trim()
-            : GetFallbackFcMemberRankName(member.RankSort);
+            : member.RankSort == 0 ? UiLocale.Get("SA2BB34780AF80CF9") : UiLocale.FormatKey("S1DC73B9111CCDC2F", member.RankSort + 1);
     }
 
     private static string GetFallbackFcMemberRankName(byte rankSort)
@@ -751,7 +752,7 @@ public partial class MainWindow
                     CharacterName = snapshot.CharacterName,
                     World = snapshot.World,
                     UpdatedUtc = snapshot.UpdatedUtc,
-                    ContainerName = $"Retainer: {item.RetainerName}",
+                    ContainerName = RememberUiMessage(UiMessage.Format("S405A683A7FD2F2C1", item.RetainerName)),
                     ItemId = item.ItemId,
                     ItemName = item.ItemName,
                     Quantity = item.Quantity,

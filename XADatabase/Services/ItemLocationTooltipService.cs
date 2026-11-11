@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -24,6 +25,11 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
     private const int DescriptionVisibilityFlag = 2;
     private const int EffectsVisibilityFlag = 256;
 
+    // These are the only two native fields we write. Keep exact owned text rather
+    // than detecting translated words, so switching language cannot strand a footer.
+    private static readonly object ownershipTextSync = new();
+    private static readonly Dictionary<int, string> ownershipTextByField = new();
+
     private readonly Plugin plugin;
     private readonly IPluginLog log;
     private readonly object syncRoot = new();
@@ -35,7 +41,9 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
     private bool disposed;
 
     public bool IsHookAvailable => generateItemTooltipHook?.IsEnabled == true;
-    public string HookStatus { get; private set; } = "Unavailable - item tooltip hook has not been resolved.";
+    private UiMessage hookStatusMessage = UiMessage.Key("SDAA770F1592059A7");
+    public string HookStatus => hookStatusMessage.Original;
+    public string HookStatusDisplay => hookStatusMessage.Display;
 
     public ItemLocationTooltipService(
         Plugin plugin,
@@ -56,12 +64,12 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
             if (!generateItemTooltipHook.IsEnabled)
                 throw new InvalidOperationException("The item tooltip hook did not enter the enabled state.");
 
-            HookStatus = "Available - live game item tooltips can show XA ownership summaries.";
+            hookStatusMessage = UiMessage.Key("S39A23112317B3E7E");
         }
         catch (Exception ex)
         {
             log.Warning(ex, "[XA] Failed to enable the item tooltip hook.");
-            HookStatus = "Unavailable on this game/Dalamud build - Search tab hover summaries remain available.";
+            hookStatusMessage = UiMessage.Key("S668BE2B6F9F431AC");
 
             try
             {
@@ -95,7 +103,18 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
         finally
         {
             generateItemTooltipHook = null;
-            HookStatus = "Disposed";
+            hookStatusMessage = UiMessage.Key("S3B8D3AEEFFD977D0");
+        }
+    }
+
+    public void InvalidateCache()
+    {
+        lock (syncRoot)
+        {
+            cachedSnapshotItems.Clear();
+            cachedSummaries.Clear();
+            // Pending projections may contain deleted characters and must never win.
+            cacheGeneration++;
         }
     }
 
@@ -182,7 +201,7 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
                 item.ItemId,
                 item.ItemName,
                 item.Quantity,
-                "Retainers")).ToList());
+                FormatRetainerLocation(item.RetainerName))).ToList());
 
         List<CachedCharacterTooltipSnapshot> snapshots;
         int generation;
@@ -221,24 +240,53 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
     }
 
     public static List<string> BuildTooltipLines(OwnedItemTooltipSummary summary, int maxCharacters)
+        => BuildTooltipLines(summary, maxCharacters, 0);
+
+    public static List<string> BuildTooltipLines(OwnedItemTooltipSummary summary, int maxCharacters, ulong currentContentId)
     {
         var lines = new List<string>
         {
-            $"Owned: {summary.TotalQuantity}",
-            "Locations:",
+            UiLocale.FormatKey("SE7E0204D2A5B7E0F", summary.TotalQuantity),
+            UiLocale.Get("S8CA602145D13993B"),
         };
 
         var clampedLimit = Math.Clamp(maxCharacters, 1, 25);
-        var visibleCharacters = summary.Characters.Take(clampedLimit).ToList();
-        foreach (var character in visibleCharacters)
-            lines.Add($"      {character.CharacterLabel} - {character.LocationLabel} - {character.TotalQuantity}");
+        var currentCharacter = currentContentId == 0 ? null
+            : summary.Characters.FirstOrDefault(character => character.ContentId == currentContentId);
+        if (currentCharacter != null)
+        {
+            foreach (var location in currentCharacter.Locations)
+                lines.Add(UiLocale.FormatKey("SCA24FB4A2E279918", TooltipLocationDisplay(location.LocationName), location.Quantity));
+        }
 
-        var hiddenCharacterCount = summary.Characters.Count - visibleCharacters.Count;
+        var otherCharacters = summary.Characters.Where(character => currentCharacter == null || character.ContentId != currentContentId).ToList();
+        var visibleCharacters = otherCharacters.Take(clampedLimit - (currentCharacter == null ? 0 : 1)).ToList();
+        if (otherCharacters.Count > 0)
+        {
+            lines.Add(UiLocale.Get("S8A3C304DD1C2381A"));
+            foreach (var character in visibleCharacters)
+                lines.Add(UiLocale.FormatKey("SCA24FB4A2E279918", character.CharacterLabel, character.TotalQuantity));
+        }
+
+        var hiddenCharacterCount = otherCharacters.Count - visibleCharacters.Count;
         if (hiddenCharacterCount > 0)
-            lines.Add($"{hiddenCharacterCount} other characters.");
+            lines.Add(UiLocale.FormatKey("SCFCF56BCF7B01E33", hiddenCharacterCount));
 
         return lines;
     }
+
+    private static string TooltipLocationDisplay(UiMessage location)
+    {
+        if (location.Original == "Bags")
+            return UiLocale.Get("SE82F4ACA307BB935");
+        const string retainerPrefix = "Retainer: ";
+        return location.Original.StartsWith(retainerPrefix, StringComparison.Ordinal)
+            ? UiLocale.FormatKey("S2324AD42E677AE15", location.Original[retainerPrefix.Length..])
+            : location.Display;
+    }
+
+    private static int TooltipLocationOrder(string location)
+        => location == "Bags" ? 0 : location.StartsWith("Retainer", StringComparison.OrdinalIgnoreCase) ? 2 : 1;
 
     private void GenerateItemTooltipDetour(
         AddonItemDetail* addon,
@@ -278,7 +326,8 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
         if (!TrySelectTooltipField(stringArrayData, out var fieldIndex, out var tooltipText))
             return;
 
-        var newText = "\n" + string.Join("\n", BuildTooltipLines(summary, plugin.Configuration.SearchHoverTooltipCharacterLimit));
+        var currentContentId = Plugin.ClientState.IsLoggedIn && Plugin.PlayerState.IsLoaded ? Plugin.PlayerState.ContentId : 0UL;
+        var newText = "\n" + string.Join("\n", BuildTooltipLines(summary, plugin.Configuration.SearchHoverTooltipCharacterLimit, currentContentId));
         tooltipText.Payloads.Add(new UIGlowPayload(0));
         tooltipText.Payloads.Add(new UIForegroundPayload(0));
         tooltipText.Payloads.Add(new TextPayload(newText));
@@ -286,6 +335,7 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
         tooltipText.Payloads.Add(new UIForegroundPayload(0));
 
         SetTooltipString(stringArrayData, fieldIndex, tooltipText);
+        RememberOwnershipText(fieldIndex, newText);
         var visibilityFlag = fieldIndex == ItemDescriptionFieldIndex ? DescriptionVisibilityFlag : EffectsVisibilityFlag;
         numberArrayData->SetValue(TooltipVisibilityFlagsIndex, numberArrayData->IntArray[TooltipVisibilityFlagsIndex] | visibilityFlag);
     }
@@ -311,8 +361,7 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
             if (tooltipText.Payloads[index] is UIGlowPayload { ColorKey: 0 }
                 && tooltipText.Payloads[index + 1] is UIForegroundPayload { ColorKey: 0 }
                 && tooltipText.Payloads[index + 2] is TextPayload { Text: string text }
-                && text.StartsWith("\nOwned: ", StringComparison.Ordinal)
-                && text.Contains("\nLocations:", StringComparison.Ordinal)
+                && IsOwnershipText(text)
                 && tooltipText.Payloads[index + 3] is UIGlowPayload { ColorKey: 0 }
                 && tooltipText.Payloads[index + 4] is UIForegroundPayload { ColorKey: 0 })
             {
@@ -326,6 +375,28 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
         }
 
         return removed;
+    }
+
+    private static void RememberOwnershipText(int fieldIndex, string text)
+    {
+        if (fieldIndex != ItemDescriptionFieldIndex && fieldIndex != EffectsFieldIndex)
+            throw new ArgumentOutOfRangeException(nameof(fieldIndex));
+        lock (ownershipTextSync)
+            ownershipTextByField[fieldIndex] = text;
+    }
+
+    private static bool IsOwnershipText(string text)
+    {
+        lock (ownershipTextSync)
+        {
+            if (ownershipTextByField.Values.Contains(text, StringComparer.Ordinal))
+                return true;
+        }
+
+        // Recover a footer written by older XA Database versions. This compatibility
+        // signature is deliberately invariant and is never used as display text.
+        return text.StartsWith("\nOwned: ", StringComparison.Ordinal)
+            && text.Contains("\nLocations:", StringComparison.Ordinal);
     }
 
     private bool TrySelectTooltipField(StringArrayData* stringArrayData, out int fieldIndex, out SeString tooltipText)
@@ -440,7 +511,7 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
                 item.ItemId,
                 item.ItemName,
                 item.Quantity,
-                "Retainers")).ToList());
+                FormatRetainerLocation(item.RetainerName))).ToList());
     }
 
     private static void AccumulateItem(
@@ -465,42 +536,48 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
         itemAccumulator.Add(snapshot.ContentId, snapshot.CharacterName, snapshot.World, snapshot.UpdatedUtc, item.Quantity, item.LocationName);
     }
 
-    private static string SimplifyTooltipLocation(string containerName)
+    private static UiMessage FormatRetainerLocation(string? retainerName)
+        => string.IsNullOrWhiteSpace(retainerName) ? UiMessage.Key("S3F91391122918036") : UiMessage.Format("S405A683A7FD2F2C1", retainerName.Trim());
+
+    private static UiMessage SimplifyTooltipLocation(string containerName)
     {
         if (string.IsNullOrWhiteSpace(containerName))
-            return "Stored";
+            return UiMessage.Key("S91DA9626894C82DD");
 
         var lower = containerName.ToLowerInvariant();
         if (lower.StartsWith("retainer:", StringComparison.Ordinal))
-            return "Retainers";
+            return FormatRetainerLocation(containerName["retainer:".Length..]);
         if (lower.StartsWith("inventory", StringComparison.Ordinal) && !lower.Contains("retainer", StringComparison.Ordinal) && !lower.Contains("buddy", StringComparison.Ordinal))
-            return "Bags";
+            return UiMessage.Key("S71EEEA390FA8E110");
         if (lower.StartsWith("saddlebag", StringComparison.Ordinal) || lower.Contains("inventorybuddy", StringComparison.Ordinal))
-            return "Saddlebag";
-        if (lower.StartsWith("premiumsaddlebag", StringComparison.Ordinal))
-            return "Premium Saddlebag";
+            return UiMessage.Key("S71B1C74C486A5DCF");
+        if (lower.StartsWith("premiumsaddlebag", StringComparison.Ordinal) || lower.StartsWith("premium saddlebag", StringComparison.Ordinal))
+            return UiMessage.Key("S72FA4473E6BE82AC");
         if (lower.StartsWith("retainerpage", StringComparison.Ordinal) || lower.StartsWith("retainer page", StringComparison.Ordinal))
-            return "Retainers";
+            return UiMessage.Key("S3F91391122918036");
         if (lower.StartsWith("retainermarket", StringComparison.Ordinal))
-            return "Retainer Market";
+            return UiMessage.Key("S6E2BE98D70C994BC");
         if (lower.StartsWith("armoury", StringComparison.Ordinal) || lower.StartsWith("armory", StringComparison.Ordinal))
-            return "Armoury";
+            return UiMessage.Key("S3A30B2D3A311DF69");
         if (lower.StartsWith("equipped", StringComparison.Ordinal))
-            return "Equipped";
+            return UiMessage.Key("SC4DC8A3877A429EB");
         if (lower == "crystals")
-            return "Crystals";
-        return containerName;
+            return UiMessage.Key("SB502B407719D0563");
+        return containerName switch
+        {
+            "Armoire" => UiMessage.Key("S032AE6EFD99CE8CC"),
+            "Glamour Dresser" => UiMessage.Key("S916D58222506FD4C"),
+            _ => UiMessage.Raw(containerName),
+        };
     }
 
-    private static string BuildLocationLabel(HashSet<string> locations)
+    private static UiMessage BuildLocationMessage(Dictionary<string, UiMessage> locations)
     {
         if (locations.Count == 0)
-            return "Stored";
+            return UiMessage.Key("S91DA9626894C82DD");
 
-        var ordered = locations
-            .OrderBy(name => name, StringComparer.OrdinalIgnoreCase)
-            .ToList();
-        return string.Join(", ", ordered);
+        // Original identities control deterministic ordering/deduplication; display stays lazy.
+        return UiMessage.Join(", ", locations.OrderBy(pair => pair.Key, StringComparer.OrdinalIgnoreCase).Select(pair => pair.Value));
     }
 
     private sealed record CachedCharacterTooltipSnapshot(
@@ -515,7 +592,7 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
         uint ItemId,
         string ItemName,
         int Quantity,
-        string LocationName);
+        UiMessage LocationName);
 
     private sealed class ItemTooltipAccumulator
     {
@@ -530,16 +607,18 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
         public uint ItemId { get; }
         public string ItemName { get; set; }
 
-        public void Add(ulong contentId, string characterName, string world, string updatedUtc, int quantity, string locationName)
+        public void Add(ulong contentId, string characterName, string world, string updatedUtc, int quantity, UiMessage locationName)
         {
             if (!characters.TryGetValue(contentId, out var character))
             {
-                character = new CharacterTooltipAccumulator(characterName, world, updatedUtc);
+                character = new CharacterTooltipAccumulator(contentId, characterName, world, updatedUtc);
                 characters[contentId] = character;
             }
 
             character.TotalQuantity += quantity;
-            character.Locations.Add(locationName);
+            character.Locations.TryAdd(locationName.Original, locationName);
+            character.LocationQuantities.TryGetValue(locationName.Original, out var locationQuantity);
+            character.LocationQuantities[locationName.Original] = locationQuantity + quantity;
 
             if (SnapshotTime.TryParseUtc(updatedUtc, out var parsedUpdated))
             {
@@ -556,9 +635,18 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
                 .ThenBy(character => character.CharacterName, StringComparer.OrdinalIgnoreCase)
                 .Select(character => new OwnedItemTooltipCharacterSummary(
                     character.CharacterLabel,
-                    BuildLocationLabel(character.Locations),
+                    BuildLocationMessage(character.Locations).Original,
                     character.TotalQuantity,
-                    character.UpdatedUtc))
+                    character.UpdatedUtc)
+                {
+                    ContentId = character.ContentId,
+                    LocationMessage = BuildLocationMessage(character.Locations),
+                    Locations = character.Locations
+                        .OrderBy(pair => TooltipLocationOrder(pair.Key))
+                        .ThenBy(pair => pair.Key, StringComparer.OrdinalIgnoreCase)
+                        .Select(pair => new OwnedItemTooltipLocationSummary(pair.Value, character.LocationQuantities[pair.Key]))
+                        .ToArray(),
+                })
                 .ToList();
 
             return new OwnedItemTooltipSummary(
@@ -571,18 +659,21 @@ public sealed unsafe class ItemLocationTooltipService : IDisposable
 
     private sealed class CharacterTooltipAccumulator
     {
-        public CharacterTooltipAccumulator(string characterName, string world, string updatedUtc)
+        public CharacterTooltipAccumulator(ulong contentId, string characterName, string world, string updatedUtc)
         {
+            ContentId = contentId;
             CharacterName = characterName;
             World = world;
             UpdatedUtc = updatedUtc;
         }
 
+        public ulong ContentId { get; }
         public string CharacterName { get; }
         public string World { get; }
         public string UpdatedUtc { get; set; }
         public int TotalQuantity { get; set; }
-        public HashSet<string> Locations { get; } = new(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, UiMessage> Locations { get; } = new(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, int> LocationQuantities { get; } = new(StringComparer.OrdinalIgnoreCase);
 
         public string CharacterLabel => string.IsNullOrWhiteSpace(World)
             ? CharacterName
@@ -600,4 +691,20 @@ public sealed record OwnedItemTooltipCharacterSummary(
     string CharacterLabel,
     string LocationLabel,
     int TotalQuantity,
-    string UpdatedUtc);
+    string UpdatedUtc)
+{
+    internal ulong ContentId { get; init; }
+    internal IReadOnlyList<OwnedItemTooltipLocationSummary> Locations { get; init; } = Array.Empty<OwnedItemTooltipLocationSummary>();
+    internal UiMessage? LocationMessage { get; init; }
+    [System.Text.Json.Serialization.JsonIgnore]
+    public string LocationDisplay => UiMessage.Resolve(LocationMessage, LocationLabel);
+
+    // Tooltip presentation metadata must not change the record's established data equality.
+    public bool Equals(OwnedItemTooltipCharacterSummary? other)
+        => other is not null && CharacterLabel == other.CharacterLabel && LocationLabel == other.LocationLabel
+            && TotalQuantity == other.TotalQuantity && UpdatedUtc == other.UpdatedUtc;
+
+    public override int GetHashCode() => HashCode.Combine(CharacterLabel, LocationLabel, TotalQuantity, UpdatedUtc);
+}
+
+internal sealed record OwnedItemTooltipLocationSummary(UiMessage LocationName, int Quantity);

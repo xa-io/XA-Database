@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -27,7 +28,7 @@ public partial class MainWindow
     // ───────────────────────────────────────────────
     private void DrawRetainersTab()
     {
-        using var tab = ImRaii.TabItem("Retainers");
+        using var tab = UiNative.TabScope(UiLocale.Native("S3F91391122918036"));
         if (!tab.Success)
             return;
 
@@ -36,19 +37,19 @@ public partial class MainWindow
         var playerState = plugin.Services.PlayerState;
         if (!playerState.IsLoaded && cachedRetainers.Count == 0)
         {
-            ImGui.TextColored(new Vector4(1.0f, 0.6f, 0.0f, 1.0f), "Not logged in \u2014 select a character above to view data.");
+            ImGui.TextColored(new Vector4(1.0f, 0.6f, 0.0f, 1.0f), UiLocale.Get("S1CA35476452FA3E7"));
             return;
         }
 
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), $"Retainers ({cachedRetainers.Count})");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.FormatKey("S07A4EA593AC57300", cachedRetainers.Count));
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
 
         if (cachedRetainers.Count == 0)
         {
-            ImGui.TextDisabled("No retainer data available.");
-            ImGui.TextDisabled("Open and close a summoning bell to load retainer data.");
+            ImGui.TextDisabled(UiLocale.Get("S785FF7072D776EF4"));
+            ImGui.TextDisabled(UiLocale.Get("S83F0E02D70F1FEF0"));
             return;
         }
 
@@ -57,22 +58,22 @@ public partial class MainWindow
         {
             if (table.Success)
             {
-                ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthStretch);
-                ImGui.TableSetupColumn("Lv", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-                ImGui.TableSetupColumn("Gil", ImGuiTableColumnFlags.WidthFixed, Scale(80f));
-                ImGui.TableSetupColumn("Items", ImGuiTableColumnFlags.WidthFixed, Scale(40f));
-                ImGui.TableSetupColumn("Market", ImGuiTableColumnFlags.WidthFixed, Scale(45f));
-                ImGui.TableSetupColumn("Town", ImGuiTableColumnFlags.WidthFixed, Scale(90f));
-                ImGui.TableSetupColumn("Venture", ImGuiTableColumnFlags.WidthFixed, Scale(65f));
-                ImGui.TableSetupColumn("ETA", ImGuiTableColumnFlags.WidthFixed, Scale(65f));
-                ImGui.TableHeadersRow();
+                UiNative.TableSetupColumn(UiLocale.Native("SDCD1D5223F73B3A9"), ImGuiTableColumnFlags.WidthStretch);
+                UiNative.TableSetupColumn(UiLocale.Native("SAB6378F0885BFB60"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+                UiNative.TableSetupColumn(UiLocale.Native("S1C41C2A178AA300D"), ImGuiTableColumnFlags.WidthFixed, Scale(80f));
+                UiNative.TableSetupColumn(UiLocale.Native("SFB8E7A1A3CB7B25D"), ImGuiTableColumnFlags.WidthFixed, Scale(40f));
+                UiNative.TableSetupColumn(UiLocale.Native("S5238D9BD03D543E6"), ImGuiTableColumnFlags.WidthFixed, Scale(45f));
+                UiNative.TableSetupColumn(UiLocale.Native("S390F25134BA04A8E"), ImGuiTableColumnFlags.WidthFixed, Scale(90f));
+                UiNative.TableSetupColumn(UiLocale.Native("SAD8B5B29358AFA5A"), ImGuiTableColumnFlags.WidthFixed, Scale(65f));
+                UiNative.TableSetupColumn(UiLocale.Native("S4703FD70DFD54415"), ImGuiTableColumnFlags.WidthFixed, Scale(65f));
+                UiNative.TableHeadersRow();
 
                 foreach (var r in cachedRetainers)
                 {
                     ImGui.TableNextRow();
                     ImGui.TableNextColumn(); ImGui.Text(r.Name);
                     ImGui.TableNextColumn(); ImGui.Text($"{r.Level}");
-                    ImGui.TableNextColumn(); ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), $"{r.Gil:N0}");
+                    ImGui.TableNextColumn(); ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), UiLocale.FormatKey("SDB3BB14865C18617", r.Gil));
                     ImGui.TableNextColumn(); ImGui.Text($"{r.ItemCount}");
                     ImGui.TableNextColumn();
                     if (r.MarketItemCount > 0)
@@ -82,11 +83,11 @@ public partial class MainWindow
                     ImGui.TableNextColumn(); ImGui.TextDisabled(r.Town);
                     ImGui.TableNextColumn();
                     if (r.VentureStatus == "Complete")
-                        ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "Complete");
+                        ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("S143B270A32602D41"));
                     else if (r.VentureStatus == "Active")
-                        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Active");
+                        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S92340695899BD2D8"));
                     else
-                        ImGui.TextDisabled("Idle");
+                        ImGui.TextDisabled(UiLocale.Get("SAB0171CA0494D441"));
                     ImGui.TableNextColumn();
                     if (r.VentureEta.Length > 0)
                         ImGui.Text(r.VentureEta);
@@ -113,21 +114,21 @@ public partial class MainWindow
         }
 
         ImGui.Spacing();
-        ImGui.Text("Total Retainer Gil:");
+        ImGui.Text(UiLocale.Get("SE938945C6BB292AC"));
         ImGui.SameLine();
-        ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), $"{totalRetainerGil:N0}");
+        ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), UiLocale.FormatKey("SDB3BB14865C18617", totalRetainerGil));
         ImGui.SameLine();
         ImGui.TextDisabled("  |  ");
         ImGui.SameLine();
-        ImGui.Text("Venture Coins:");
+        ImGui.Text(UiLocale.Get("SFE73C632DA735661"));
         ImGui.SameLine();
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), $"{ventureCoins:N0}");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.FormatKey("SDB3BB14865C18617", ventureCoins));
 
         // ── Show All Retainers toggle ──
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
-        ImGui.Checkbox("Show All Retainers (Inventory + Market)", ref showAllRetainers);
+        UiNative.Checkbox(UiLocale.Native("SDD2CCFB954BF5236"), ref showAllRetainers);
 
         if (showAllRetainers)
         {
@@ -145,14 +146,15 @@ public partial class MainWindow
                 var ventureLabel = retainer.VentureStatus == "Complete" ? " [Venture Ready]" : "";
                 var headerText = $"{retainer.Name}  (Lv{retainer.Level} — {retainer.Gil:N0} gil — {retItems.Count} items — {retListings.Count} listings){ventureLabel}";
 
-                if (!ImGui.CollapsingHeader(headerText))
+                var displayHeader = UiLocale.FormatKey("SF5617F8C9B05F622", retainer.Name, retainer.Level, retainer.Gil, retItems.Count, retListings.Count, retainer.VentureStatus == "Complete" ? UiLocale.Get("S0EF264FA9E6F08BB") : string.Empty);
+                if (!UiNative.CollapsingHeader(headerText, display: displayHeader))
                     continue;
 
                 // ── Market Listings sub-section ──
                 if (retListings.Count > 0)
                 {
                     ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f),
-                        $"  Market Listings ({retListings.Count}) — Total Value: {retMarketVal:N0} gil");
+                        UiLocale.FormatKey("S47A1FF3DF354DFEC", retListings.Count, retMarketVal));
                     ImGui.Spacing();
 
                     using (var listingTable = ImRaii.Table($"RetListing_{retainer.RetainerId}", 5,
@@ -161,12 +163,12 @@ public partial class MainWindow
                     {
                         if (listingTable.Success)
                         {
-                            ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.WidthStretch);
-                            ImGui.TableSetupColumn("Qty", ImGuiTableColumnFlags.WidthFixed, Scale(40f));
-                            ImGui.TableSetupColumn("HQ", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-                            ImGui.TableSetupColumn("Unit Price", ImGuiTableColumnFlags.WidthFixed, Scale(100f));
-                            ImGui.TableSetupColumn("Total", ImGuiTableColumnFlags.WidthFixed, Scale(100f));
-                            ImGui.TableHeadersRow();
+                            UiNative.TableSetupColumn(UiLocale.Native("S652BCC3A47842889"), ImGuiTableColumnFlags.WidthStretch);
+                            UiNative.TableSetupColumn(UiLocale.Native("SA9BE9C3E9AB66E18"), ImGuiTableColumnFlags.WidthFixed, Scale(40f));
+                            UiNative.TableSetupColumn(UiLocale.Native("SA688D83AE8586526"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+                            UiNative.TableSetupColumn(UiLocale.Native("S14F6248D714CA9C7"), ImGuiTableColumnFlags.WidthFixed, Scale(100f));
+                            UiNative.TableSetupColumn(UiLocale.Native("SC9B3C38247F744E1"), ImGuiTableColumnFlags.WidthFixed, Scale(100f));
+                            UiNative.TableHeadersRow();
 
                             foreach (var l in retListings)
                             {
@@ -174,10 +176,10 @@ public partial class MainWindow
                                 ImGui.TableNextColumn(); ImGui.Text(l.ItemName);
                                 ImGui.TableNextColumn(); ImGui.Text($"{l.Quantity}");
                                 ImGui.TableNextColumn();
-                                if (l.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "HQ");
+                                if (l.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("SA688D83AE8586526"));
                                 else ImGui.TextDisabled("-");
-                                ImGui.TableNextColumn(); ImGui.Text($"{l.UnitPrice:N0}");
-                                ImGui.TableNextColumn(); ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), $"{(ulong)l.UnitPrice * (ulong)l.Quantity:N0}");
+                                ImGui.TableNextColumn(); ImGui.Text(UiLocale.FormatKey("SDB3BB14865C18617", l.UnitPrice));
+                                ImGui.TableNextColumn(); ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), UiLocale.FormatKey("SDB3BB14865C18617", (ulong)l.UnitPrice * (ulong)l.Quantity));
                             }
                         }
                     }
@@ -185,7 +187,7 @@ public partial class MainWindow
                 }
                 else
                 {
-                    ImGui.TextDisabled("  No market listings.");
+                    ImGui.TextDisabled(UiLocale.Get("SAC7A6A60D24F99F6"));
                 }
 
                 // ── Inventory sub-section (stacked: combine duplicate items) ──
@@ -198,7 +200,7 @@ public partial class MainWindow
                         .ToList();
 
                     ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f),
-                        $"  Inventory ({stackedRetItems.Count} unique items, {retItems.Sum(i => i.Quantity)} total)");
+                        UiLocale.FormatKey("S23965A5DDD25912D", stackedRetItems.Count, retItems.Sum(i => i.Quantity)));
                     ImGui.Spacing();
 
                     using (var retInvTable = ImRaii.Table($"RetInv_{retainer.RetainerId}", 4,
@@ -207,19 +209,19 @@ public partial class MainWindow
                     {
                         if (retInvTable.Success)
                         {
-                            ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.WidthStretch);
-                            ImGui.TableSetupColumn("Qty", ImGuiTableColumnFlags.WidthFixed, Scale(50f));
-                            ImGui.TableSetupColumn("HQ", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-                            ImGui.TableSetupColumn("Item ID", ImGuiTableColumnFlags.WidthFixed, Scale(60f));
-                            ImGui.TableHeadersRow();
+                            UiNative.TableSetupColumn(UiLocale.Native("S652BCC3A47842889"), ImGuiTableColumnFlags.WidthStretch);
+                            UiNative.TableSetupColumn(UiLocale.Native("SA9BE9C3E9AB66E18"), ImGuiTableColumnFlags.WidthFixed, Scale(50f));
+                            UiNative.TableSetupColumn(UiLocale.Native("SA688D83AE8586526"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+                            UiNative.TableSetupColumn(UiLocale.Native("S2E5FFE2CA6851003"), ImGuiTableColumnFlags.WidthFixed, Scale(60f));
+                            UiNative.TableHeadersRow();
 
                             foreach (var item in stackedRetItems)
                             {
                                 ImGui.TableNextRow();
                                 ImGui.TableNextColumn(); ImGui.Text(item.Name);
-                                ImGui.TableNextColumn(); ImGui.Text($"x{item.Qty}");
+                                ImGui.TableNextColumn(); ImGui.Text(UiLocale.FormatKey("S9D58D099BBDD310C", item.Qty));
                                 ImGui.TableNextColumn();
-                                if (item.Hq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "HQ");
+                                if (item.Hq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("SA688D83AE8586526"));
                                 else ImGui.TextDisabled("-");
                                 ImGui.TableNextColumn(); ImGui.TextDisabled($"{item.Id}");
                             }
@@ -228,7 +230,7 @@ public partial class MainWindow
                 }
                 else
                 {
-                    ImGui.TextDisabled("  No inventory data — visit this retainer at a summoning bell.");
+                    ImGui.TextDisabled(UiLocale.Get("SC73223506E8427EB"));
                 }
 
                 ImGui.Spacing();
@@ -240,20 +242,20 @@ public partial class MainWindow
             if (cachedListings.Count > 0)
             {
                 ImGui.Spacing();
-                ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), $"Market Listings ({cachedListings.Count})");
+                ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.FormatKey("SF965BCF31BC65565", cachedListings.Count));
                 ImGui.Spacing();
 
                 using (var listingTable = ImRaii.Table("ListingTable", 6, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.ScrollY, ScaledVector(0f, 200f)))
                 {
                     if (listingTable.Success)
                     {
-                        ImGui.TableSetupColumn("Retainer", ImGuiTableColumnFlags.WidthFixed, Scale(120f));
-                        ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.WidthStretch);
-                        ImGui.TableSetupColumn("Qty", ImGuiTableColumnFlags.WidthFixed, Scale(40f));
-                        ImGui.TableSetupColumn("HQ", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-                        ImGui.TableSetupColumn("Unit Price", ImGuiTableColumnFlags.WidthFixed, Scale(100f));
-                        ImGui.TableSetupColumn("Total", ImGuiTableColumnFlags.WidthFixed, Scale(100f));
-                        ImGui.TableHeadersRow();
+                        UiNative.TableSetupColumn(UiLocale.Native("S4D4BEB05CB06CB8A"), ImGuiTableColumnFlags.WidthFixed, Scale(120f));
+                        UiNative.TableSetupColumn(UiLocale.Native("S652BCC3A47842889"), ImGuiTableColumnFlags.WidthStretch);
+                        UiNative.TableSetupColumn(UiLocale.Native("SA9BE9C3E9AB66E18"), ImGuiTableColumnFlags.WidthFixed, Scale(40f));
+                        UiNative.TableSetupColumn(UiLocale.Native("SA688D83AE8586526"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+                        UiNative.TableSetupColumn(UiLocale.Native("S14F6248D714CA9C7"), ImGuiTableColumnFlags.WidthFixed, Scale(100f));
+                        UiNative.TableSetupColumn(UiLocale.Native("SC9B3C38247F744E1"), ImGuiTableColumnFlags.WidthFixed, Scale(100f));
+                        UiNative.TableHeadersRow();
 
                         foreach (var l in cachedListings)
                         {
@@ -262,10 +264,10 @@ public partial class MainWindow
                             ImGui.TableNextColumn(); ImGui.Text(l.ItemName);
                             ImGui.TableNextColumn(); ImGui.Text($"{l.Quantity}");
                             ImGui.TableNextColumn();
-                            if (l.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "HQ");
+                            if (l.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("SA688D83AE8586526"));
                             else ImGui.TextDisabled("-");
-                            ImGui.TableNextColumn(); ImGui.Text($"{l.UnitPrice:N0}");
-                            ImGui.TableNextColumn(); ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), $"{(ulong)l.UnitPrice * (ulong)l.Quantity:N0}");
+                            ImGui.TableNextColumn(); ImGui.Text(UiLocale.FormatKey("SDB3BB14865C18617", l.UnitPrice));
+                            ImGui.TableNextColumn(); ImGui.TextColored(new Vector4(1.0f, 0.9f, 0.3f, 1.0f), UiLocale.FormatKey("SDB3BB14865C18617", (ulong)l.UnitPrice * (ulong)l.Quantity));
                         }
                     }
                 }
@@ -273,7 +275,7 @@ public partial class MainWindow
             else
             {
                 ImGui.Spacing();
-                ImGui.TextDisabled("Visit a retainer's selling list to scan market listings.");
+                ImGui.TextDisabled(UiLocale.Get("SB78B07226640BD2E"));
             }
 
             if (cachedRetainerItems.Count > 0)
@@ -285,19 +287,19 @@ public partial class MainWindow
                     .ToList();
 
                 ImGui.Spacing();
-                ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), $"Retainer Inventory Items ({stackedFlatItems.Count} unique, {cachedRetainerItems.Sum(i => i.Quantity)} total)");
+                ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.FormatKey("SC03A80AD728B58F9", stackedFlatItems.Count, cachedRetainerItems.Sum(i => i.Quantity)));
                 ImGui.Spacing();
 
                 using (var retInvTable = ImRaii.Table("RetainerInvTable", 5, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.ScrollY | ImGuiTableFlags.Sortable | ImGuiTableFlags.SortTristate, ScaledVector(0f, 250f)))
                 {
                     if (retInvTable.Success)
                     {
-                        ImGui.TableSetupColumn("Retainer", ImGuiTableColumnFlags.WidthFixed, Scale(120f));
-                        ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.WidthStretch | ImGuiTableColumnFlags.DefaultSort);
-                        ImGui.TableSetupColumn("Qty", ImGuiTableColumnFlags.WidthFixed, Scale(50f));
-                        ImGui.TableSetupColumn("HQ", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-                        ImGui.TableSetupColumn("Item ID", ImGuiTableColumnFlags.WidthFixed, Scale(60f));
-                        ImGui.TableHeadersRow();
+                        UiNative.TableSetupColumn(UiLocale.Native("S4D4BEB05CB06CB8A"), ImGuiTableColumnFlags.WidthFixed, Scale(120f));
+                        UiNative.TableSetupColumn(UiLocale.Native("S652BCC3A47842889"), ImGuiTableColumnFlags.WidthStretch | ImGuiTableColumnFlags.DefaultSort);
+                        UiNative.TableSetupColumn(UiLocale.Native("SA9BE9C3E9AB66E18"), ImGuiTableColumnFlags.WidthFixed, Scale(50f));
+                        UiNative.TableSetupColumn(UiLocale.Native("SA688D83AE8586526"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+                        UiNative.TableSetupColumn(UiLocale.Native("S2E5FFE2CA6851003"), ImGuiTableColumnFlags.WidthFixed, Scale(60f));
+                        UiNative.TableHeadersRow();
 
                         var retSortSpecs = ImGui.TableGetSortSpecs();
                         if (retSortSpecs.SpecsCount > 0)
@@ -327,9 +329,9 @@ public partial class MainWindow
                             ImGui.TableNextRow();
                             ImGui.TableNextColumn(); ImGui.TextDisabled(item.Retainer);
                             ImGui.TableNextColumn(); ImGui.Text(item.Name);
-                            ImGui.TableNextColumn(); ImGui.Text($"x{item.Qty}");
+                            ImGui.TableNextColumn(); ImGui.Text(UiLocale.FormatKey("S9D58D099BBDD310C", item.Qty));
                             ImGui.TableNextColumn();
-                            if (item.Hq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "HQ");
+                            if (item.Hq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("SA688D83AE8586526"));
                             else ImGui.TextDisabled("-");
                             ImGui.TableNextColumn(); ImGui.TextDisabled($"{item.Id}");
                         }
@@ -339,7 +341,7 @@ public partial class MainWindow
             else
             {
                 ImGui.Spacing();
-                ImGui.TextDisabled("Visit each retainer at a summoning bell to scan their inventory.");
+                ImGui.TextDisabled(UiLocale.Get("S41498B44BAAD02FF"));
             }
         }
     }

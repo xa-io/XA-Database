@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using FFXIVClientStructs.FFXIV.Component.GUI;
@@ -87,23 +88,23 @@ public static class JournalCollector
         try
         {
             if (!TryGetLiveOwner(services, out var ownerContentId))
-                return SectionResult<int?>.Unavailable(null, "journal owner is not loaded");
+                return SectionResult<int?>.Unavailable(null, UiMessage.Retain(UiMessage.Key("SEA8B9668F931444F")));
 
             observation = observation.BindOwner(ownerContentId);
             var stage = AtkStage.Instance();
             if (stage == null || stage->RaptureAtkUnitManager == null)
-                return SectionResult<int?>.Unavailable(LastLeveAllowances, "journal addon manager is not ready");
+                return SectionResult<int?>.Unavailable(LastLeveAllowances, UiMessage.Retain(UiMessage.Key("S71AE0714161A9498")));
 
             var addon = stage->RaptureAtkUnitManager->GetAddonByName(JournalAddonName);
             if (addon == null || !addon->IsVisible || !addon->IsReady)
-                return SectionResult<int?>.Unavailable(LastLeveAllowances, "journal addon is not loaded");
+                return SectionResult<int?>.Unavailable(LastLeveAllowances, UiMessage.Retain(UiMessage.Key("S264A44A9F4606627")));
 
             var allText = AddonTextReader.ReadAllText(addon);
             if (!JournalLeveParser.TryResolveLeveAllowances(allText, out var value))
-                return SectionResult<int?>.Failed(LastLeveAllowances, "leve allowances could not be parsed from the loaded journal");
+                return SectionResult<int?>.Failed(LastLeveAllowances, UiMessage.Retain(UiMessage.Key("S23FB9F94432922B6")));
 
             if (!TryGetLiveOwner(services, out var currentOwnerContentId) || currentOwnerContentId != ownerContentId)
-                return SectionResult<int?>.Unavailable(null, "journal owner changed during collection");
+                return SectionResult<int?>.Unavailable(null, UiMessage.Retain(UiMessage.Key("S3461785631C7B0C7")));
 
             observation = observation.Observe(ownerContentId, value, DateTimeOffset.UtcNow);
             return SectionResult<int?>.Available(value);
@@ -111,7 +112,7 @@ public static class JournalCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Journal collection failed.");
-            return SectionResult<int?>.Failed(LastLeveAllowances, ex.Message);
+            return SectionResult<int?>.Failed(LastLeveAllowances, UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

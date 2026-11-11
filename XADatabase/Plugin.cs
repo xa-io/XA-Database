@@ -13,6 +13,7 @@ using XADatabase.Core.Security;
 using XADatabase.Database;
 using XADatabase.Services;
 using XADatabase.Windows;
+using XADatabase.Localization;
 
 namespace XADatabase;
 
@@ -43,6 +44,10 @@ public sealed class Plugin : IDalamudPlugin
 
     public readonly WindowSystem WindowSystem = new("XA");
     private MainWindow MainWindow { get; init; }
+    private readonly UiLocaleFonts localeFonts;
+    private readonly CommandInfo mainCommand;
+    private readonly CommandInfo aliasCommand;
+    private int commandLanguageRevision = -1;
 
     // Database layer
     public DatabaseService DatabaseService { get; init; }
@@ -85,6 +90,8 @@ public sealed class Plugin : IDalamudPlugin
             Log,
             GameGui);
         Configuration = PluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
+        UiLocale.Initialize(Configuration);
+        localeFonts = new UiLocaleFonts(PluginInterface.UiBuilder);
         var configurationChanged = false;
         if (!Configuration.ShowVersionInWindowTitleDefaultApplied)
         {
@@ -142,18 +149,20 @@ public sealed class Plugin : IDalamudPlugin
         if (Configuration.SearchItemContextMenuEnabled && !ItemSearchContextMenu.SetEnabled(true))
             Log.Warning("[XA] Search item context menu could not be enabled.");
 
-        CommandManager.AddHandler(CommandName, new CommandInfo(OnCommand)
+        mainCommand = new CommandInfo(OnCommand)
         {
-            HelpMessage = "Open the XA Database window",
+            HelpMessage = UiLocale.Get("SB9D80D581212AD1A"),
             AllowedInMacros = true,
-        });
-        CommandManager.AddHandler(CommandAlias, new CommandInfo(OnCommand)
+        };
+        aliasCommand = new CommandInfo(OnCommand)
         {
-            HelpMessage = "Open the XA Database window (alias)",
+            HelpMessage = UiLocale.Get("S99C577EE1073B92F"),
             AllowedInMacros = true,
-        });
+        };
+        CommandManager.AddHandler(CommandName, mainCommand);
+        CommandManager.AddHandler(CommandAlias, aliasCommand);
 
-        PluginInterface.UiBuilder.Draw += WindowSystem.Draw;
+        PluginInterface.UiBuilder.Draw += DrawUi;
         PluginInterface.UiBuilder.OpenConfigUi += ToggleConfigUi;
         PluginInterface.UiBuilder.OpenMainUi += ToggleMainUi;
 
@@ -191,7 +200,7 @@ public sealed class Plugin : IDalamudPlugin
         TryCleanup("ClientState.Logout -= OnLogout", () => ClientState.Logout -= OnLogout);
         TryCleanup("ClientState.TerritoryChanged -= OnTerritoryChanged", () => ClientState.TerritoryChanged -= OnTerritoryChanged);
         TryCleanup("GameInventory.InventoryChanged -= OnInventoryChanged", () => GameInventory.InventoryChanged -= OnInventoryChanged);
-        TryCleanup("UiBuilder.Draw -= WindowSystem.Draw", () => PluginInterface.UiBuilder.Draw -= WindowSystem.Draw);
+        TryCleanup("UiBuilder.Draw -= DrawUi", () => PluginInterface.UiBuilder.Draw -= DrawUi);
         TryCleanup("UiBuilder.OpenConfigUi -= ToggleConfigUi", () => PluginInterface.UiBuilder.OpenConfigUi -= ToggleConfigUi);
         TryCleanup("UiBuilder.OpenMainUi -= ToggleMainUi", () => PluginInterface.UiBuilder.OpenMainUi -= ToggleMainUi);
         TryCleanup($"CommandManager.RemoveHandler({CommandName})", () => CommandManager.RemoveHandler(CommandName));
@@ -204,7 +213,28 @@ public sealed class Plugin : IDalamudPlugin
         TryDispose("ItemLocationTooltip", ItemLocationTooltip);
         TryDispose("ItemSearchContextMenu", ItemSearchContextMenu);
         TryDispose("MainWindow", MainWindow);
+        TryDispose("LocaleFonts", localeFonts);
         TryDispose("DatabaseService", DatabaseService);
+    }
+
+    private void DrawUi()
+    {
+        var ready = localeFonts.BeginFrame();
+        if (commandLanguageRevision != UiLocale.Revision)
+        {
+            commandLanguageRevision = UiLocale.Revision;
+            mainCommand.HelpMessage = UiLocale.Get("SB9D80D581212AD1A");
+            aliasCommand.HelpMessage = UiLocale.Get("S99C577EE1073B92F");
+        }
+        if (!ready)
+        {
+            if (MainWindow.IsOpen)
+                localeFonts.DrawStatus(Configuration);
+            return;
+        }
+
+        using var font = localeFonts.Push();
+        WindowSystem.Draw();
     }
 
     private void TryDispose(string label, IDisposable? disposable)
@@ -253,7 +283,7 @@ public sealed class Plugin : IDalamudPlugin
             var autoInterval = Configuration.AutoSaveIntervalMinutes;
             if (lifecycleSchedule.ShouldQueueAutoSave(nowUtc, autoInterval, MainWindow.DataCollected))
             {
-                MainWindow.QueueRefreshAndSave(SnapshotTrigger.AutoSaveTimer, $"{autoInterval}m interval");
+                MainWindow.QueueRefreshAndSave(SnapshotTrigger.AutoSaveTimer, UiMessage.Retain(UiMessage.Format("S686CE436123F0622", autoInterval)));
                 lifecycleSchedule.MarkAutoSaveQueued(nowUtc);
                 Log.Information($"[XA] Auto-save queued ({autoInterval}m interval).");
             }
@@ -367,10 +397,10 @@ public sealed class Plugin : IDalamudPlugin
     }
 
     internal bool IsCharacterVisible(ulong contentId)
-        => CharacterVisibility.IsVisible(contentId);
+        => !DatabaseService.IsCharacterTrackingBlocked(contentId) && CharacterVisibility.IsVisible(contentId);
 }
 
 internal static class BuildInfo
 {
-    public const string Version = "0.0.0.49";
+    public const string Version = "0.0.0.50";
 }

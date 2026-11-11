@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using XADatabase.Collectors;
@@ -26,7 +27,8 @@ public partial class MainWindow
 
     private void CaptureLiveJournal(nint addonPtr)
     {
-        if (!InventoryReadiness.CanCapture(plugin.Services))
+        if (!InventoryReadiness.CanCapture(plugin.Services)
+            || plugin.DatabaseService.IsCharacterTrackingBlocked(plugin.Services.PlayerState.ContentId))
             return;
 
         var owner = plugin.Services.PlayerState.ContentId;
@@ -65,7 +67,7 @@ public partial class MainWindow
         catch (Exception ex)
         {
             plugin.Services.Log.Warning(ex, "[XA] Journal close capture failed; previous allowances were retained.");
-            QueueCollectorWarning("Journal close capture failed; previous allowances were retained.");
+            QueueCollectorWarning(RememberUiMessage(UiMessage.Key("S1445831ADEAE3599")));
         }
         finally
         {

@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -30,27 +31,30 @@ public partial class MainWindow
     // Section definitions: display name → list of container name prefixes that belong to it
     private static readonly (string Section, string[] Prefixes)[] InventorySections =
     {
-        ("Equipped", new[] { "Equipped" }),
-        ("Inventory", new[] { "Inventory 1", "Inventory 2", "Inventory 3", "Inventory 4" }),
-        ("Armoury - Main Hand", new[] { "Armoury - Main Hand" }),
-        ("Armoury - Off Hand", new[] { "Armoury - Off Hand" }),
-        ("Armoury - Head", new[] { "Armoury - Head" }),
-        ("Armoury - Body", new[] { "Armoury - Body" }),
-        ("Armoury - Hands", new[] { "Armoury - Hands" }),
-        ("Armoury - Legs", new[] { "Armoury - Legs" }),
-        ("Armoury - Feet", new[] { "Armoury - Feet" }),
-        ("Armoury - Accessories", new[] { "Armoury - Earring", "Armoury - Necklace", "Armoury - Bracelet", "Armoury - Ring" }),
-        ("Armoury - Soul Crystal", new[] { "Armoury - Soul Crystal" }),
-        ("Crystals", new[] { "Crystals" }),
-        ("Saddlebag", new[] { "Saddlebag 1", "Saddlebag 2" }),
-        ("Premium Saddlebag", new[] { "Premium Saddlebag 1", "Premium Saddlebag 2" }),
+        (UiLocale.Native("SC4DC8A3877A429EB"), new[] { "Equipped" }),
+        (UiLocale.Native("S758F487FE8E9FCC5"), new[] { "Inventory 1", "Inventory 2", "Inventory 3", "Inventory 4" }),
+        (UiLocale.Native("SDEA3CB92C7E4A0C5"), new[] { "Armoury - Main Hand" }),
+        (UiLocale.Native("S58E7D7F6E1662598"), new[] { "Armoury - Off Hand" }),
+        (UiLocale.Native("S4B242C61777D1764"), new[] { "Armoury - Head" }),
+        (UiLocale.Native("S28F67D29F2E71463"), new[] { "Armoury - Body" }),
+        (UiLocale.Native("SA959E6F6ECA81D04"), new[] { "Armoury - Hands" }),
+        (UiLocale.Native("S292F1C2B0A0BC634"), new[] { "Armoury - Legs" }),
+        (UiLocale.Native("SA61A3CABF1C81876"), new[] { "Armoury - Feet" }),
+        (UiLocale.Native("S25A954C7EFFB5B84"), new[] { "Armoury - Earring", "Armoury - Necklace", "Armoury - Bracelet", "Armoury - Ring" }),
+        (UiLocale.Native("SF5C315AC19B52DE9"), new[] { "Armoury - Soul Crystal" }),
+        (UiLocale.Native("SB502B407719D0563"), new[] { "Crystals" }),
+        (UiLocale.Native("S71B1C74C486A5DCF"), new[] { "Saddlebag 1", "Saddlebag 2" }),
+        (UiLocale.Native("S72FA4473E6BE82AC"), new[] { "Premium Saddlebag 1", "Premium Saddlebag 2" }),
         (StorageItemCollector.ArmoireName, new[] { StorageItemCollector.ArmoireName }),
         (StorageItemCollector.DresserName, new[] { StorageItemCollector.DresserName }),
     };
 
+    private readonly InventorySectionPresentation inventorySectionPresentation = new();
+    private bool inventoryShowOnlyResults;
+
     private void DrawInventoryTab()
     {
-        using var tab = ImRaii.TabItem("Inventory");
+        using var tab = UiNative.TabScope(UiLocale.Native("S758F487FE8E9FCC5"));
         if (!tab.Success)
             return;
 
@@ -59,21 +63,40 @@ public partial class MainWindow
         var playerState = plugin.Services.PlayerState;
         if (!playerState.IsLoaded && !viewingContentId.HasValue && cachedInventory.Count == 0)
         {
-            ImGui.TextColored(new Vector4(1.0f, 0.6f, 0.0f, 1.0f), "Not logged in \u2014 select a character above to view data.");
+            ImGui.TextColored(new Vector4(1.0f, 0.6f, 0.0f, 1.0f), UiLocale.Get("S1CA35476452FA3E7"));
             return;
         }
 
         // ── Item Search (cross-character) ──
-        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), "Item Locator");
+        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1.0f, 1.0f), UiLocale.Get("S0A5DCFE0C0A63629"));
         ImGui.Spacing();
-        ImGui.SetNextItemWidth(Scale(300f));
-        if (ImGui.InputTextWithHint("##ItemSearch", "Search items across all characters...", ref itemSearchText, 256))
+        ImGui.SetNextItemWidth(MathF.Min(Scale(300f), MathF.Max(1f, ImGui.GetContentRegionAvail().X)));
+        if (ImGui.InputTextWithHint("##ItemSearch", UiLocale.Get("S8B37596097474CAB"), ref itemSearchText, 256))
         {
             if (itemSearchText.Length >= 2)
                 itemSearchResults = SearchSnapshotItemsByName(itemSearchText);
             else
                 itemSearchResults.Clear();
         }
+
+        if (UiNative.Button(UiLocale.Native("S55988E28A4E8720A")))
+            inventorySectionPresentation.SetAll(InventorySections.Select(section => section.Section), false);
+        ContinueInventoryControlRow(ImGui.CalcTextSize(UiLocale.Get("S9F5B023A413A7D07")).X + ImGui.GetStyle().FramePadding.X * 2f);
+        if (UiNative.Button(UiLocale.Native("S9F5B023A413A7D07")))
+            inventorySectionPresentation.SetAll(InventorySections.Select(section => section.Section), true);
+        ContinueInventoryControlRow(ImGui.CalcTextSize(UiLocale.Get("SDC547787116B1A2A")).X + ImGui.GetFrameHeight() + ImGui.GetStyle().ItemInnerSpacing.X);
+        UiNative.Checkbox(UiLocale.Native("SDC547787116B1A2A"), ref inventoryShowOnlyResults);
+
+        // Filter only the viewed character's sections; the locator above remains cross-character.
+        var visibleSections = InventorySections
+            .Select(section => (section.Section, Items: cachedItems
+                .Where(item => section.Prefixes.Any(prefix => item.ContainerName.StartsWith(prefix, StringComparison.Ordinal))).ToList(),
+                Slots: cachedInventory.Where(inventory => section.Prefixes.Any(prefix => inventory.Name.StartsWith(prefix, StringComparison.Ordinal))).ToList()))
+            .Where(section => InventorySectionPresentation.IsVisible(section.Items, itemSearchText, inventoryShowOnlyResults))
+            .ToList();
+
+        if (visibleSections.Count == 0)
+            ImGui.TextDisabled(UiLocale.Get("S31E2BD9B8155F0BB"));
 
         if (itemSearchResults.Count > 0)
         {
@@ -84,16 +107,22 @@ public partial class MainWindow
                 .ToList();
 
             ImGui.Spacing();
-            using (var searchTable = ImRaii.Table("ItemSearchResults", 5, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.ScrollY | ImGuiTableFlags.Sortable, ScaledVector(0f, 150f)))
+            var style = ImGui.GetStyle();
+            var resultsHeight = InventorySectionPresentation.GetResultsHeight(
+                ImGui.GetContentRegionAvail().Y, visibleSections.Count,
+                visibleSections.Any(section => inventorySectionPresentation.IsOpen(section.Section)),
+                ImGui.GetFrameHeightWithSpacing(), style.WindowPadding.Y * 2f,
+                style.ItemSpacing.Y * 4f + 1f, ImGui.GetFrameHeightWithSpacing() * 4f);
+            using (var searchTable = ImRaii.Table("ItemSearchResults", 5, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.ScrollY | ImGuiTableFlags.Sortable, new Vector2(0f, resultsHeight)))
             {
                 if (searchTable.Success)
                 {
-                    ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.WidthStretch);
-                    ImGui.TableSetupColumn("Qty", ImGuiTableColumnFlags.WidthFixed, Scale(50f));
-                    ImGui.TableSetupColumn("HQ", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-                    ImGui.TableSetupColumn("Location", ImGuiTableColumnFlags.WidthFixed, Scale(160f));
-                    ImGui.TableSetupColumn("Character", ImGuiTableColumnFlags.WidthFixed, Scale(140f));
-                    ImGui.TableHeadersRow();
+                    UiNative.TableSetupColumn(UiLocale.Native("S652BCC3A47842889"), ImGuiTableColumnFlags.WidthStretch);
+                    UiNative.TableSetupColumn(UiLocale.Native("SA9BE9C3E9AB66E18"), ImGuiTableColumnFlags.WidthFixed, Scale(50f));
+                    UiNative.TableSetupColumn(UiLocale.Native("SA688D83AE8586526"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S15B61974B2707A7B"), ImGuiTableColumnFlags.WidthFixed, Scale(160f));
+                    UiNative.TableSetupColumn(UiLocale.Native("S1405A63E8A78B85C"), ImGuiTableColumnFlags.WidthFixed, Scale(140f));
+                    UiNative.TableHeadersRow();
 
                     var sortSpecs = ImGui.TableGetSortSpecs();
                     if (sortSpecs.SpecsCount > 0)
@@ -122,9 +151,9 @@ public partial class MainWindow
                     {
                         ImGui.TableNextRow();
                         ImGui.TableNextColumn(); ImGui.Text(r.ItemName);
-                        ImGui.TableNextColumn(); ImGui.Text($"x{r.Qty}");
+                        ImGui.TableNextColumn(); ImGui.Text(UiLocale.FormatKey("S9D58D099BBDD310C", r.Qty));
                         ImGui.TableNextColumn();
-                        if (r.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "HQ");
+                        if (r.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("SA688D83AE8586526"));
                         else ImGui.TextDisabled("-");
                         ImGui.TableNextColumn(); ImGui.Text(r.Location);
                         ImGui.TableNextColumn(); ImGui.TextDisabled(r.Char);
@@ -134,20 +163,23 @@ public partial class MainWindow
         }
         else if (itemSearchText.Length >= 2)
         {
-            ImGui.TextDisabled("No results found.");
+            ImGui.TextDisabled(UiLocale.Get("S7ECDBFEE6D1CE285"));
         }
+
+        if (visibleSections.Count == 0)
+            return;
 
         ImGui.Spacing();
         ImGui.Separator();
         ImGui.Spacing();
 
         // ── Sectioned inventory display ──
-        foreach (var (sectionName, prefixes) in InventorySections)
-        {
-            // Gather items and slot summary for this section
-            var sectionItems = cachedItems.Where(i => prefixes.Any(p => i.ContainerName.StartsWith(p))).ToList();
-            var sectionSlots = cachedInventory.Where(inv => prefixes.Any(p => inv.Name.StartsWith(p))).ToList();
+        using var sectionsChild = ImRaii.Child("InventorySections", new Vector2(0f, MathF.Max(1f, ImGui.GetContentRegionAvail().Y)));
+        if (!sectionsChild.Success)
+            return;
 
+        foreach (var (sectionName, sectionItems, sectionSlots) in visibleSections)
+        {
             int usedTotal = 0, slotTotal = 0;
             foreach (var s in sectionSlots) { usedTotal += s.UsedSlots; slotTotal += s.TotalSlots; }
             var pct = slotTotal > 0 ? (float)usedTotal / slotTotal * 100f : 0f;
@@ -161,17 +193,27 @@ public partial class MainWindow
                 ? $"{sectionName}  ({usedTotal}/{slotTotal} — {pct:F0}%)"
                 : $"{sectionName}  ({usedTotal}/{slotTotal})";
 
-            if (!ImGui.CollapsingHeader($"{headerLabel}###InventorySection_{sectionName}"))
+            // Consume bulk changes once, including sections hidden when the button was pressed.
+            if (inventorySectionPresentation.ConsumeOpenRequest(sectionName) is { } openRequest)
+                ImGui.SetNextItemOpen(openRequest, ImGuiCond.Always);
+            var displayHeader = isStorage && !recorded
+                ? UiLocale.FormatKey("S396DFC1BDC5A725F", UiLocale.T(sectionName))
+                : sectionItems.Count > 0
+                ? UiLocale.FormatKey("S65A44DF709DACDDA", UiLocale.T(sectionName), usedTotal, slotTotal, pct)
+                : $"{UiLocale.T(sectionName)}  ({usedTotal}/{slotTotal})";
+            var isOpen = UiNative.CollapsingHeader($"{headerLabel}###InventorySection_{sectionName}", display: displayHeader);
+            inventorySectionPresentation.RecordOpen(sectionName, isOpen);
+            if (!isOpen)
                 continue;
 
             if (sectionName == StorageItemCollector.DresserName && recorded)
-                ImGui.TextDisabled("  Usage counts physical slots; stored outfit pieces appear as individual items.");
+                ImGui.TextDisabled(UiLocale.Get("SB2800D263D727654"));
 
             if (sectionItems.Count == 0)
             {
                 ImGui.TextDisabled(isStorage
-                    ? recorded ? "  Recorded empty." : "  Not recorded. Open this storage in game, then save."
-                    : "  No items.");
+                    ? recorded ? UiLocale.Get("SB867DAB544C4E5F7") : UiLocale.Get("S0D83E35074B3D840")
+                    : UiLocale.Get("SF0F47832EB42A20B"));
                 continue;
             }
 
@@ -187,10 +229,10 @@ public partial class MainWindow
                 new Vector2(0, Math.Min(aggregated.Count * Scale(24f) + Scale(30f), Scale(250f))));
             if (!itemTable.Success) continue;
 
-            ImGui.TableSetupColumn("Item", ImGuiTableColumnFlags.WidthStretch);
-            ImGui.TableSetupColumn("Qty", ImGuiTableColumnFlags.WidthFixed, Scale(60f));
-            ImGui.TableSetupColumn("HQ", ImGuiTableColumnFlags.WidthFixed, Scale(30f));
-            ImGui.TableHeadersRow();
+            UiNative.TableSetupColumn(UiLocale.Native("S652BCC3A47842889"), ImGuiTableColumnFlags.WidthStretch);
+            UiNative.TableSetupColumn(UiLocale.Native("SA9BE9C3E9AB66E18"), ImGuiTableColumnFlags.WidthFixed, Scale(60f));
+            UiNative.TableSetupColumn(UiLocale.Native("SA688D83AE8586526"), ImGuiTableColumnFlags.WidthFixed, Scale(30f));
+            UiNative.TableHeadersRow();
 
             var sheet = plugin.Services.DataManager.GetExcelSheet<Item>();
             foreach (var item in aggregated)
@@ -205,12 +247,19 @@ public partial class MainWindow
                 }
                 ImGui.Text(item.Name);
                 DrawSearchItemHoverTooltip(item.ItemId, item.IsHq);
-                ImGui.TableNextColumn(); ImGui.Text($"{item.Qty:N0}");
+                ImGui.TableNextColumn(); ImGui.Text(UiLocale.FormatKey("SDB3BB14865C18617", item.Qty));
                 ImGui.TableNextColumn();
-                if (item.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), "HQ");
+                if (item.IsHq) ImGui.TextColored(new Vector4(0.3f, 1.0f, 0.5f, 1.0f), UiLocale.Get("SA688D83AE8586526"));
                 else ImGui.TextDisabled("-");
             }
         }
+    }
+
+    private static void ContinueInventoryControlRow(float nextControlWidth)
+    {
+        ImGui.SameLine();
+        if (ImGui.GetContentRegionAvail().X < nextControlWidth)
+            ImGui.NewLine();
     }
 
 }

@@ -1,4 +1,5 @@
-﻿using System;
+using XADatabase.Localization;
+using System;
 using System.Collections.Generic;
 using Dalamud.Game.Addon.Lifecycle;
 using Dalamud.Game.Addon.Lifecycle.AddonArgTypes;
@@ -14,6 +15,26 @@ namespace XADatabase.Services;
 /// </summary>
 public sealed class AddonWatcher : IDisposable
 {
+    /// <summary>Only authored group tokens are translated; addon identifiers remain opaque.</summary>
+    public static string CategoryDisplay(string category) => category switch
+    {
+        "Inventory (always loaded)" => UiLocale.Get("S2ACA7648EC1E46C1"),
+        "Inventory" => UiLocale.Get("S758F487FE8E9FCC5"),
+        "Retainer" => UiLocale.Get("S4D4BEB05CB06CB8A"),
+        "Saddlebag" => UiLocale.Get("S71B1C74C486A5DCF"),
+        "Journal" => UiLocale.Get("S43B7C75D56F02A88"),
+        "Market" => UiLocale.Get("S5238D9BD03D543E6"),
+        "NPC" => UiLocale.Get("SF2D1DAB083102E34"),
+        "FC Chest" => UiLocale.Get("SDB9FBD6554DCB8D4"),
+        "Armoire" => UiLocale.Get("S032AE6EFD99CE8CC"),
+        "Armoury Chest" => UiLocale.Get("SC00A0EC37FE95916"),
+        "Glamour Dresser" => UiLocale.Get("S916D58222506FD4C"),
+        "FC Members" => UiLocale.Get("SAB3AF211E9EEBBEC"),
+        "Estate" => UiLocale.Get("SBD07E6A93FEEC1A8"),
+        "Workshop" => UiLocale.Get("SC0086F23DCDDCDDA"),
+        "Menu" => UiLocale.Get("S99AF6606FF9D6CD5"),
+        _ => category,
+    };
     private readonly IAddonLifecycle addonLifecycle;
     private readonly IPluginLog log;
     private Action<AddonTriggerEvent>? onAddonClose;

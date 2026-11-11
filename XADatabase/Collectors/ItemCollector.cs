@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using Dalamud.Plugin.Services;
@@ -113,17 +114,17 @@ public static class ItemCollector
         try
         {
             if (!InventoryReadiness.CanCapture(services))
-                return SectionResult<ItemCollectionResult>.Unavailable(new(), "live character is not ready or is zoning");
+                return SectionResult<ItemCollectionResult>.Unavailable(new(), UiMessage.Retain(UiMessage.Key("S4135FDA45CA8361C")));
 
             var value = Collect(services.DataManager, services.PlayerState.ContentId,
                 saddlebagClosing || InventoryReadiness.IsSaddlebagVisible(services));
             if (!value.ManagerReady)
-                return SectionResult<ItemCollectionResult>.Unavailable(value, "inventory manager is not ready");
+                return SectionResult<ItemCollectionResult>.Unavailable(value, UiMessage.Retain(UiMessage.Key("S19CC8D6CD6407CBC")));
 
             StorageItemCollector.Collect(services, value, glamourDresserClosing);
 
             if (value.LoadedContainers.Count == 0)
-                return SectionResult<ItemCollectionResult>.Unavailable(value, "no coherent inventory containers are readable");
+                return SectionResult<ItemCollectionResult>.Unavailable(value, UiMessage.Retain(UiMessage.Key("SB3C01D8CCBED5270")));
 
             // Only readable containers are authoritative; the merge retains all others.
             return value.Items.Count == 0
@@ -133,7 +134,7 @@ public static class ItemCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Item collection failed.");
-            return SectionResult<ItemCollectionResult>.Failed(new ItemCollectionResult(), ex.Message);
+            return SectionResult<ItemCollectionResult>.Failed(new ItemCollectionResult(), UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 }

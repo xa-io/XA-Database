@@ -1,5 +1,6 @@
 ﻿using Dalamud.Configuration;
 using System;
+using System.Collections.Generic;
 
 namespace XADatabase;
 
@@ -7,6 +8,7 @@ namespace XADatabase;
 public class Configuration : IPluginConfiguration
 {
     public int Version { get; set; } = 0;
+    public string UiLanguage { get; set; } = "en";
 
     public bool OpenPluginOnLoad { get; set; } = false;
     public bool ShowVersionInWindowTitle { get; set; } = true;
@@ -16,6 +18,7 @@ public class Configuration : IPluginConfiguration
     public bool SearchItemContextMenuEnabled { get; set; } = true;
     public bool HonorAutoRetainerExclusions { get; set; } = false;
     public string FcMemberContentIdSalt { get; set; } = string.Empty;
+    public List<string> DashboardHiddenColumns { get; set; } = new();
 
     // Auto-save interval in minutes (0 = disabled, only manual/login/logout saves)
     public int AutoSaveIntervalMinutes { get; set; } = 0;

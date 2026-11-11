@@ -13,6 +13,10 @@ public sealed record JobDisplayEntry
     public string Category { get; init; } = string.Empty;
     public int Level { get; init; }
     public int LevelCap { get; init; }
+    public long? Experience { get; init; }
+    public long? ExperienceRequired { get; init; }
+    public ulong ExperienceOwnerContentId { get; init; }
+    public string ExperienceCapturedUtc { get; init; } = string.Empty;
     public bool IsAvailable { get; init; }
     public bool IsUnknown { get; init; }
     public bool IsBaseClass { get; init; }
@@ -46,6 +50,10 @@ public static class JobAvailability
             Category = job.Category ?? string.Empty,
             Level = job.Level,
             LevelCap = job.LevelCap,
+            Experience = job.Experience,
+            ExperienceRequired = job.ExperienceRequired,
+            ExperienceOwnerContentId = job.ExperienceOwnerContentId,
+            ExperienceCapturedUtc = job.ExperienceCapturedUtc ?? string.Empty,
             SoulCrystalItemId = job.SoulCrystalItemId,
             UnlockEvidence = job.UnlockEvidence,
             EvidenceOwnerContentId = job.EvidenceOwnerContentId,
@@ -137,6 +145,10 @@ public static class JobAvailability
             Category = normalized.Category,
             Level = normalized.Level,
             LevelCap = normalized.LevelCap,
+            Experience = normalized.Experience,
+            ExperienceRequired = normalized.ExperienceRequired,
+            ExperienceOwnerContentId = normalized.ExperienceOwnerContentId,
+            ExperienceCapturedUtc = normalized.ExperienceCapturedUtc,
             IsAvailable = showParent || normalized.IsUnlocked,
             IsUnknown = normalized.UnlockEvidence == JobUnlockEvidence.Unknown,
             IsBaseClass = showParent,

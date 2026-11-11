@@ -1,3 +1,4 @@
+using XADatabase.Localization;
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
@@ -35,7 +36,7 @@ public static class RetainerCollector
         {
             var manager = RetainerManager.Instance();
             if (manager == null || !manager->IsReady)
-                return SectionResult<List<RetainerEntry>>.Unavailable([], "retainer manager is not ready");
+                return SectionResult<List<RetainerEntry>>.Unavailable([], UiMessage.Retain(UiMessage.Key("S9509D8DE0EED2389")));
 
             var value = CollectRetainerList(ownerContentId);
             return value.Count == 0
@@ -45,7 +46,7 @@ public static class RetainerCollector
         catch (Exception ex)
         {
             services.Log.Error(ex, "[XA] Retainer list collection failed.");
-            return SectionResult<List<RetainerEntry>>.Failed([], ex.Message);
+            return SectionResult<List<RetainerEntry>>.Failed([], UiMessage.Retain(UiMessage.FromException(ex)));
         }
     }
 

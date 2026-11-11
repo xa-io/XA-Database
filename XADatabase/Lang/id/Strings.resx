@@ -1,0 +1,1799 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <!-- XA Database UI text. Keep resource keys, numbered placeholders and protocol tokens stable. -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="S0238F78295F749C2" xml:space="preserve">
+    <value>Tidak dapat membuka folder: {0}</value>
+  </data>
+  <data name="S032AE6EFD99CE8CC" xml:space="preserve">
+    <value>Lemari</value>
+  </data>
+  <data name="S03BD054B237A0FA2" xml:space="preserve">
+    <value>Panggilan IPC tersedia</value>
+  </data>
+  <data name="S03C9B82737C0DF5D" xml:space="preserve">
+    <value>Segarkan data langsung dan simpan cuplikan ke basis data</value>
+  </data>
+  <data name="S04143C88F08C8755" xml:space="preserve">
+    <value>Segarkan saat login dan tidak berada di layar pemuatan untuk mencatat akses karakter ini.</value>
+  </data>
+  <data name="S0447FE78FFB9F4B1" xml:space="preserve">
+    <value>Ekspansi</value>
+  </data>
+  <data name="S06A1AD637E7F4FBA" xml:space="preserve">
+    <value>EXP</value>
+  </data>
+  <data name="S07A4EA593AC57300" xml:space="preserve">
+    <value>Retainer ({0})</value>
+  </data>
+  <data name="S07D88BC00368A01D" xml:space="preserve">
+    <value>Buka plugin saat dimuat</value>
+  </data>
+  <data name="S083BEEC45F76779E" xml:space="preserve">
+    <value>Versi plugin (misalnya "{0}")</value>
+  </data>
+  <data name="S091F53012D432DF3" xml:space="preserve">
+    <value>Penyimpanan dilewati karena cuplikan baru lebih lama atau kualitasnya lebih rendah daripada cuplikan tersimpan.</value>
+  </data>
+  <data name="S0965D75E592D495F" xml:space="preserve">
+    <value>Menerima ulong contentId dan uint aetheryteId (contentId 0 = saat ini); true jika ID ada di daftar terakhir yang diketahui</value>
+  </data>
+  <data name="S096B73624B092BDC" xml:space="preserve">
+    <value>Menyimpan</value>
+  </data>
+  <data name="S09B7BF035BBDCCC6" xml:space="preserve">
+    <value>Hunian pribadi</value>
+  </data>
+  <data name="S0A00CA8D368C83D2" xml:space="preserve">
+    <value>Gagal mengambil data retainer aktif saat inventaris berubah.</value>
+  </data>
+  <data name="S0A5DCFE0C0A63629" xml:space="preserve">
+    <value>Pencari item</value>
+  </data>
+  <data name="S0A879412C6448035" xml:space="preserve">
+    <value>Batas karakter pada tooltip</value>
+  </data>
+  <data name="S0ACC30AEC7D696BD" xml:space="preserve">
+    <value>Misi aktif ({0})</value>
+  </data>
+  <data name="S0B38EAC7037C64FE" xml:space="preserve">
+    <value>Dipastikan kosong</value>
+  </data>
+  <data name="S0C0EF40217B87CF5" xml:space="preserve">
+    <value>Kristal retainer</value>
+  </data>
+  <data name="S0C7823E8C759AF7D" xml:space="preserve">
+    <value>Wadah</value>
+  </data>
+  <data name="S0CE1CBF9464231D9" xml:space="preserve">
+    <value>Pemeriksaan basis data dilewati karena transaksi sedang aktif.</value>
+  </data>
+  <data name="S0CE2743388FBD34E" xml:space="preserve">
+    <value>Data JSON terstruktur yang menjelaskan hasil penyimpanan terakhir</value>
+  </data>
+  <data name="S0D1A96DC3ED9A35C" xml:space="preserve">
+    <value>Gil peti Free Company</value>
+  </data>
+  <data name="S0D21BD52022CA7F7" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="S0D575EB6C04BD07B" xml:space="preserve">
+    <value>Kecep.</value>
+  </data>
+  <data name="S0D83E35074B3D840" xml:space="preserve">
+    <value>  Belum dicatat. Buka penyimpanan ini di dalam game, lalu simpan.</value>
+  </data>
+  <data name="S0DF9565AAC93AF7A" xml:space="preserve">
+    <value>Tunggangan</value>
+  </data>
+  <data name="S0E66373F45DCF3DD" xml:space="preserve">
+    <value>Penanda</value>
+  </data>
+  <data name="S0EF264FA9E6F08BB" xml:space="preserve">
+    <value> [Tugas selesai]</value>
+  </data>
+  <data name="S1044A4C056D0D685" xml:space="preserve">
+    <value>Anggota</value>
+  </data>
+  <data name="S10B089FB5D57BE1E" xml:space="preserve">
+    <value>Tampilkan yang belum dikumpulkan</value>
+  </data>
+  <data name="S10E656210459117A" xml:space="preserve">
+    <value>Data skuadron tidak tersedia.</value>
+  </data>
+  <data name="S112B3DAF205126AC" xml:space="preserve">
+    <value>data skuadron belum dimuat</value>
+  </data>
+  <data name="S11A6767D5674C7E4" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="S1257AC04471DB97B" xml:space="preserve">
+    <value>Batas</value>
+  </data>
+  <data name="S12EED28D13D514EF" xml:space="preserve">
+    <value>{0}/{1} aetheryte katalog tercatat; {2} tujuan diamati termasuk hunian.</value>
+  </data>
+  <data name="S135F5F742AD0DE08" xml:space="preserve">
+    <value>Filter ID, tujuan, atau zona</value>
+  </data>
+  <data name="S13D41EA5C48B57AC" xml:space="preserve">
+    <value>Penyimpanan cuplikan tidak diantrekan karena pelacakan karakter diblokir.</value>
+  </data>
+  <data name="S1405A63E8A78B85C" xml:space="preserve">
+    <value>Karakter</value>
+  </data>
+  <data name="S143B270A32602D41" xml:space="preserve">
+    <value>Selesai</value>
+  </data>
+  <data name="S1445831ADEAE3599" xml:space="preserve">
+    <value>Pengambilan saat jurnal ditutup gagal; jatah sebelumnya dipertahankan.</value>
+  </data>
+  <data name="S14574D3F46BA2C9A" xml:space="preserve">
+    <value>Basis data sedang disimpan. Coba lagi setelah selesai.</value>
+  </data>
+  <data name="S14F6248D714CA9C7" xml:space="preserve">
+    <value>Harga satuan</value>
+  </data>
+  <data name="S1503916A2AB2B0FD" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="S1533D367E933E4C2" xml:space="preserve">
+    <value>Dikumpulkan</value>
+  </data>
+  <data name="S15B61974B2707A7B" xml:space="preserve">
+    <value>Lokasi</value>
+  </data>
+  <data name="S15FC384ACE23D4D9" xml:space="preserve">
+    <value>Nonaktif secara default. XA Database menyimpan 50 hasil penyimpanan terakhir di memori hanya selama sesi plugin ini.</value>
+  </data>
+  <data name="S16DCAA923F16B449" xml:space="preserve">
+    <value>Mengembalikan</value>
+  </data>
+  <data name="S1709305C9FA966D1" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="S1746B763AC4CF9AE" xml:space="preserve">
+    <value>Inventaris retainer</value>
+  </data>
+  <data name="S17A9D4874CD22875" xml:space="preserve">
+    <value>Anggota Free Company ({0} online / total {1})</value>
+  </data>
+  <data name="S17ECC6C15565FAF4" xml:space="preserve">
+    <value>Inventaris 3</value>
+  </data>
+  <data name="S180888143EFE0354" xml:space="preserve">
+    <value>Penyimpanan diantrekan</value>
+  </data>
+  <data name="S183888021889E822" xml:space="preserve">
+    <value>Jangkauan</value>
+  </data>
+  <data name="S1946586C33C10399" xml:space="preserve">
+    <value>Hapus beberapa</value>
+  </data>
+  <data name="S197C6DC814E75B70" xml:space="preserve">
+    <value>Cuplikan yang ada dipertahankan tanpa perubahan.</value>
+  </data>
+  <data name="S19CC8D6CD6407CBC" xml:space="preserve">
+    <value>pengelola inventaris belum siap</value>
+  </data>
+  <data name="S1A1C75E2DECC063E" xml:space="preserve">
+    <value>Data Free Company hanya tersedia di dunia asal Anda.</value>
+  </data>
+  <data name="S1B0337AFAE9C42F4" xml:space="preserve">
+    <value>Penggunaan keempat tas inventaris utama belum seluruhnya dicatat.</value>
+  </data>
+  <data name="S1B18EBBC3F490C84" xml:space="preserve">
+    <value>Pertempuran</value>
+  </data>
+  <data name="S1B367B9AE12589A0" xml:space="preserve">
+    <value>Perlengkapan - Gelang</value>
+  </data>
+  <data name="S1B4E5599FCA6BAD6" xml:space="preserve">
+    <value>Cuplikan dalam antrean dibuang karena sesi karakter berubah atau pelacakannya diblokir.</value>
+  </data>
+  <data name="S1C41C2A178AA300D" xml:space="preserve">
+    <value>Gil</value>
+  </data>
+  <data name="S1C460C24A8D12A85" xml:space="preserve">
+    <value>[XA.DB TASK] Penyimpanan cuplikan diantrekan melalui {0}: {1}</value>
+  </data>
+  <data name="S1C4C09864D40CE96" xml:space="preserve">
+    <value>{0}
+Kristal jiwa {1} tidak ditemukan di tas, bagian kristal peti perlengkapan, atau perlengkapan yang dikenakan karakter ini.</value>
+  </data>
+  <data name="S1CA35476452FA3E7" xml:space="preserve">
+    <value>Belum login — pilih karakter di atas untuk melihat data.</value>
+  </data>
+  <data name="S1CFD321B2044FF88" xml:space="preserve">
+    <value>[XA.DB TASK] Impor data lama ditolak karena pencadangan sebelumnya gagal.</value>
+  </data>
+  <data name="S1D661D937F8F3E63" xml:space="preserve">
+    <value>Ekspor semua karakter ke CSV</value>
+  </data>
+  <data name="S1DC73B9111CCDC2F" xml:space="preserve">
+    <value>Peringkat {0}</value>
+  </data>
+  <data name="S1E199471B45D7087" xml:space="preserve">
+    <value>Inventaris utama: {0} slot terpakai, {1} kosong, total {2}. Cuplikan tersimpan.</value>
+  </data>
+  <data name="S1F1B978E67A807DE" xml:space="preserve">
+    <value>Pelayaran</value>
+  </data>
+  <data name="S209974C6B8500116" xml:space="preserve">
+    <value>Data job belum dikumpulkan. Klik Segarkan.</value>
+  </data>
+  <data name="S21DC5B0E7959DE56" xml:space="preserve">
+    <value>Selalu dimuat ({0}): {1}</value>
+  </data>
+  <data name="S2238EE2471F1F695" xml:space="preserve">
+    <value>Diperlukan karakter tersimpan dengan identitas Free Company yang diketahui.</value>
+  </data>
+  <data name="S22BE006BC3C8BD90" xml:space="preserve">
+    <value>Hapus log tugas</value>
+  </data>
+  <data name="S2324AD42E677AE15" xml:space="preserve">
+    <value>Retainer {0}</value>
+  </data>
+  <data name="S233259128DB1F0C0" xml:space="preserve">
+    <value>Misi</value>
+  </data>
+  <data name="S234E89CCC59A9EEF" xml:space="preserve">
+    <value>Pemantau jendela</value>
+  </data>
+  <data name="S236E146971493EEB" xml:space="preserve">
+    <value>Pemicu antarmuka: {0} / {1}</value>
+  </data>
+  <data name="S23965A5DDD25912D" xml:space="preserve">
+    <value>  Inventaris ({0} jenis item, total {1})</value>
+  </data>
+  <data name="S23C1CB78A3B43747" xml:space="preserve">
+    <value>ID konten</value>
+  </data>
+  <data name="S23E2B385F87CB62C" xml:space="preserve">
+    <value>Bahasa ini tidak tersedia karena sumber terjemahannya belum lengkap.</value>
+  </data>
+  <data name="S23FB9F94432922B6" xml:space="preserve">
+    <value>jatah leve tidak dapat dibaca dari jurnal yang dimuat</value>
+  </data>
+  <data name="S24FF89F3339695A5" xml:space="preserve">
+    <value>Daftar JSON terstruktur yang menggabungkan cuplikan semua karakter tersimpan dan baris data lama</value>
+  </data>
+  <data name="S25A954C7EFFB5B84" xml:space="preserve">
+    <value>Perlengkapan - Aksesori</value>
+  </data>
+  <data name="S264A44A9F4606627" xml:space="preserve">
+    <value>jendela jurnal belum dimuat</value>
+  </data>
+  <data name="S26667B9A51BE83FC" xml:space="preserve">
+    <value>[XA.DB TASK] Semua tabel XA Database telah dikosongkan.</value>
+  </data>
+  <data name="S2676BF381EE13782" xml:space="preserve">
+    <value>Hanya string apartemen</value>
+  </data>
+  <data name="S26FA09C5108A37FF" xml:space="preserve">
+    <value>Salin log tugas</value>
+  </data>
+  <data name="S27BBA7ADED27CBD4" xml:space="preserve">
+    <value>Kembali ke Karakter saat ini (langsung) sebelum menyimpan.</value>
+  </data>
+  <data name="S280E3D53BE822605" xml:space="preserve">
+    <value>Penguasaan</value>
+  </data>
+  <data name="S28F67D29F2E71463" xml:space="preserve">
+    <value>Perlengkapan - Tubuh</value>
+  </data>
+  <data name="S292C06F0045A45D0" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="S292F1C2B0A0BC634" xml:space="preserve">
+    <value>Perlengkapan - Kaki</value>
+  </data>
+  <data name="S293D404A500F5F9A" xml:space="preserve">
+    <value>Tujuan</value>
+  </data>
+  <data name="S29FF9B45C696DA94" xml:space="preserve">
+    <value>Jendela terbuka ({0}):</value>
+  </data>
+  <data name="S2A4DA715AE8664CC" xml:space="preserve">
+    <value>Menampilkan "[XA] Database has been saved." di chat setiap kali data disimpan.</value>
+  </data>
+  <data name="S2ACA7648EC1E46C1" xml:space="preserve">
+    <value>Inventaris (selalu dimuat)</value>
+  </data>
+  <data name="S2B8F7592D572F3B1" xml:space="preserve">
+    <value>Skuadron</value>
+  </data>
+  <data name="S2BA69E0B0AC87D99" xml:space="preserve">
+    <value>Peringatan ({0}):</value>
+  </data>
+  <data name="S2BD7A28650E52CD8" xml:space="preserve">
+    <value>identitas Free Company belum terkonfirmasi dalam konteks karakter saat ini</value>
+  </data>
+  <data name="S2CD16D2BC96F4097" xml:space="preserve">
+    <value>Hapus {0} dan blokir pelacakan selanjutnya sampai blokir dibuka di bawah.</value>
+  </data>
+  <data name="S2D5A77C1DFF5F639" xml:space="preserve">
+    <value>Riwayat penyimpanan</value>
+  </data>
+  <data name="S2D9C014A222DB12A" xml:space="preserve">
+    <value>MAKS</value>
+  </data>
+  <data name="S2DEB1D151652B7C4" xml:space="preserve">
+    <value>Free Company / Hunian</value>
+  </data>
+  <data name="S2E5FFE2CA6851003" xml:space="preserve">
+    <value>ID item</value>
+  </data>
+  <data name="S2E758749DACA0A50" xml:space="preserve">
+    <value>{0} - Level {1}</value>
+  </data>
+  <data name="S2E8FBF12FC672358" xml:space="preserve">
+    <value>batas daftar teleportasi tidak valid</value>
+  </data>
+  <data name="S2ED9321D0C105731" xml:space="preserve">
+    <value>Gil retainer</value>
+  </data>
+  <data name="S2F17A0F8D518E491" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="S304A3AC2354ED715" xml:space="preserve">
+    <value>Gagal membuka blokir: {0}</value>
+  </data>
+  <data name="S309955E00850B8AF" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+  <data name="S30F815D2D6D15DB9" xml:space="preserve">
+    <value>Karakter lama: {0} | xa_characters: {1}</value>
+  </data>
+  <data name="S31E2BD9B8155F0BB" xml:space="preserve">
+    <value>Tidak ada bagian inventaris yang cocok untuk karakter ini.</value>
+  </data>
+  <data name="S3229D16CA643CB86" xml:space="preserve">
+    <value>Belum dikonfirmasi</value>
+  </data>
+  <data name="S32470734FF20AB91" xml:space="preserve">
+    <value>Penyimpanan cuplikan dilewati karena inventaris dalam cache milik karakter lain.</value>
+  </data>
+  <data name="S33071635FE9E72F7" xml:space="preserve">
+    <value>Hasil terakhir: {0} • {1} • {2}</value>
+  </data>
+  <data name="S3461785631C7B0C7" xml:space="preserve">
+    <value>pemilik jurnal berubah selama pengumpulan</value>
+  </data>
+  <data name="S346FF810352DD2CB" xml:space="preserve">
+    <value>(Cuplikan basis data)</value>
+  </data>
+  <data name="S34C59B4CADD6ADD7" xml:space="preserve">
+    <value>Free Company</value>
+  </data>
+  <data name="S3506578D2291738A" xml:space="preserve">
+    <value>Pilih karakter, lalu tahan Ctrl dan klik Hapus. Karakter yang dihapus tidak lagi dilacak.</value>
+  </data>
+  <data name="S356FF930B82A167B" xml:space="preserve">
+    <value>Perlengkapan - Anting</value>
+  </data>
+  <data name="S358FD9EED262500E" xml:space="preserve">
+    <value>Kapal selam</value>
+  </data>
+  <data name="S3610231FDCABED6D" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="S3664895579F0A7E6" xml:space="preserve">
+    <value>Ekspor</value>
+  </data>
+  <data name="S36B6CA1886195C93" xml:space="preserve">
+    <value>Pelacakan</value>
+  </data>
+  <data name="S375FFF2A00EE036D" xml:space="preserve">
+    <value>Ringkasan JSON terstruktur dari cuplikan karakter saat ini</value>
+  </data>
+  <data name="S376F5847F2D588D5" xml:space="preserve">
+    <value>Tahan Ctrl+Shift untuk mengaktifkan penghapusan.</value>
+  </data>
+  <data name="S37A314894DBC05AA" xml:space="preserve">
+    <value>Impor tabel lama</value>
+  </data>
+  <data name="S37E79233BBF51010" xml:space="preserve">
+    <value>Menerima JSON dengan contentId (0=saat ini), itemIds, serta sources/isHq opsional; mengembalikan bagian armoire dan glamourDresser terpisah</value>
+  </data>
+  <data name="S37E9D404C73CC84F" xml:space="preserve">
+    <value>Katalog tujuan lengkap tidak tersedia. Tujuan yang sebelumnya diamati tetap ditampilkan.</value>
+  </data>
+  <data name="S3843971DCFDEE508" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="S38A186BB32684C56" xml:space="preserve">
+    <value>Diperbarui {0}</value>
+  </data>
+  <data name="S38C294AF3A56473B" xml:space="preserve">
+    <value>Karakter saat ini (langsung)</value>
+  </data>
+  <data name="S3908E53269831440" xml:space="preserve">
+    <value>Gil Free Company</value>
+  </data>
+  <data name="S390F25134BA04A8E" xml:space="preserve">
+    <value>Kota</value>
+  </data>
+  <data name="S396DFC1BDC5A725F" xml:space="preserve">
+    <value>{0}  (Belum dicatat)</value>
+  </data>
+  <data name="S3973FEE211193180" xml:space="preserve">
+    <value>Halaman retainer {0}</value>
+  </data>
+  <data name="S39A23112317B3E7E" xml:space="preserve">
+    <value>Tersedia — tooltip item dalam game dapat menampilkan ringkasan kepemilikan XA.</value>
+  </data>
+  <data name="S39B3F230AB71BEF4" xml:space="preserve">
+    <value>Tidak dapat membaca daftar blokir: {0}</value>
+  </data>
+  <data name="S3A16CAFE081E6899" xml:space="preserve">
+    <value>Menambahkan nomor versi saat ini ke bilah judul jendela utama XA Database.</value>
+  </data>
+  <data name="S3A1F6A1F95EC7BB9" xml:space="preserve">
+    <value>Simpan IPC setelah logout</value>
+  </data>
+  <data name="S3A30B2D3A311DF69" xml:space="preserve">
+    <value>Perlengkapan</value>
+  </data>
+  <data name="S3A62725216BF064A" xml:space="preserve">
+    <value>Token venture</value>
+  </data>
+  <data name="S3AC1A9EC4FA7A9FA" xml:space="preserve">
+    <value>Mata uang</value>
+  </data>
+  <data name="S3ACDD8B3420DB663" xml:space="preserve">
+    <value>    {0} (dimuat)</value>
+  </data>
+  <data name="S3B1FE138209B296C" xml:space="preserve">
+    <value>Inventaris utama</value>
+  </data>
+  <data name="S3B3743EC6C83E553" xml:space="preserve">
+    <value>Inventaris 2</value>
+  </data>
+  <data name="S3B8A17895496EECD" xml:space="preserve">
+    <value>{0} hasil</value>
+  </data>
+  <data name="S3B8D3AEEFFD977D0" xml:space="preserve">
+    <value>Dilepas</value>
+  </data>
+  <data name="S3BD72F47EFD04A92" xml:space="preserve">
+    <value>Impor data lama ditolak: pencadangan basis data sebelum impor gagal.</value>
+  </data>
+  <data name="S3BD7B0C830B9C17A" xml:space="preserve">
+    <value>Gagal mereset gil peti FC. Tidak ada reset yang diterapkan; periksa log dan coba lagi.</value>
+  </data>
+  <data name="S3E285014A42B0382" xml:space="preserve">
+    <value>Menampilkan misi terakhir yang disimpan untuk karakter ini.</value>
+  </data>
+  <data name="S3E54DB194EC53E8F" xml:space="preserve">
+    <value>Ekspor snapshot JSON</value>
+  </data>
+  <data name="S3F91391122918036" xml:space="preserve">
+    <value>Retainer</value>
+  </data>
+  <data name="S3FC028FFBB163293" xml:space="preserve">
+    <value>Apartemen</value>
+  </data>
+  <data name="S405A683A7FD2F2C1" xml:space="preserve">
+    <value>Retainer: {0}</value>
+  </data>
+  <data name="S40C9E59C5E152B0A" xml:space="preserve">
+    <value>Usang</value>
+  </data>
+  <data name="S40DE32B4B252D6EC" xml:space="preserve">
+    <value>Status cuplikan: {0}</value>
+  </data>
+  <data name="S4135FDA45CA8361C" xml:space="preserve">
+    <value>karakter langsung belum siap atau sedang berpindah zona</value>
+  </data>
+  <data name="S41498B44BAAD02FF" xml:space="preserve">
+    <value>Temui setiap retainer di lonceng pemanggilan untuk memindai inventarisnya.</value>
+  </data>
+  <data name="S4169F30DF13B9BC3" xml:space="preserve">
+    <value>Penyimpanan snapshot dilewati.</value>
+  </data>
+  <data name="S418A747504BD0569" xml:space="preserve">
+    <value>Klik 'impor tabel lama' untuk membangun ulang xa_characters dan menghapus struktur tabel lama, atau klik 'hapus semua tabel dan mulai baru'. Setiap tindakan harus ditekan selama 3 detik.</value>
+  </data>
+  <data name="S422D450805E4CCBB" xml:space="preserve">
+    <value>Pencocokan kunci item tepat (menerima kunci itemId:isHq dipisahkan koma/baris baru, mengembalikan baris Character@World)</value>
+  </data>
+  <data name="S434D23BB463022E3" xml:space="preserve">
+    <value>Aetheryte terbuka</value>
+  </data>
+  <data name="S435A25C28C64A044" xml:space="preserve">
+    <value>data kendaraan bengkel belum dimuat</value>
+  </data>
+  <data name="S43B7C75D56F02A88" xml:space="preserve">
+    <value>Jurnal</value>
+  </data>
+  <data name="S43E22D414D10FF31" xml:space="preserve">
+    <value>Pewaktu simpan otomatis</value>
+  </data>
+  <data name="S445D87360CB85067" xml:space="preserve">
+    <value>Segarkan + Simpan</value>
+  </data>
+  <data name="S447D874CC591CFF2" xml:space="preserve">
+    <value>Kemajuan MSQ</value>
+  </data>
+  <data name="S448BF3E5DF1F6CF5" xml:space="preserve">
+    <value>Sedang mengunjungi {0} — menampilkan data FC tersimpan dari {1}.</value>
+  </data>
+  <data name="S44BC32C787166B66" xml:space="preserve">
+    <value>Data mata uang belum dikumpulkan. Klik Segarkan.</value>
+  </data>
+  <data name="S45940AC335FC57E7" xml:space="preserve">
+    <value>Nama karakter saat ini</value>
+  </data>
+  <data name="S4664827F8E890192" xml:space="preserve">
+    <value>Kemajuan</value>
+  </data>
+  <data name="S4703FD70DFD54415" xml:space="preserve">
+    <value>ETA</value>
+  </data>
+  <data name="S47113583760F1AD1" xml:space="preserve">
+    <value>Pemantau jendela gagal mengumpulkan data pelayaran bengkel saat jendela bengkel terbuka.</value>
+  </data>
+  <data name="S47A1FF3DF354DFEC" xml:space="preserve">
+    <value>  Daftar penjualan ({0}) — Nilai total: {1:N0} gil</value>
+  </data>
+  <data name="S48562ECDA3E4EFD0" xml:space="preserve">
+    <value>Tag Free Company saat ini</value>
+  </data>
+  <data name="S4871794EF5B3AFB7" xml:space="preserve">
+    <value>Pencarian item JSON khusus karakter saat ini untuk pengguna otomatisasi</value>
+  </data>
+  <data name="S48E9FC2874B297FF" xml:space="preserve">
+    <value>Rumah pribadi</value>
+  </data>
+  <data name="S49B82D6448C20053" xml:space="preserve">
+    <value>Data Free Company tidak tersedia di tabel lama.</value>
+  </data>
+  <data name="S49C266BAAAA70981" xml:space="preserve">
+    <value>Cari</value>
+  </data>
+  <data name="S49E96D7CDF58069C" xml:space="preserve">
+    <value>Jumlah</value>
+  </data>
+  <data name="S4A00629C1DFC0C81" xml:space="preserve">
+    <value>Tidak ada data anggota FC.</value>
+  </data>
+  <data name="S4A01B8185EA4577F" xml:space="preserve">
+    <value>Jendela yang dipantau</value>
+  </data>
+  <data name="S4A165D637D80B8B6" xml:space="preserve">
+    <value>Hapus karakter saat ini</value>
+  </data>
+  <data name="S4A46E0B800579CFE" xml:space="preserve">
+    <value>Penyimpanan IPC</value>
+  </data>
+  <data name="S4A9B23D374CE9E81" xml:space="preserve">
+    <value>Plugin lain dapat memanggil kanal IPC ini untuk berinteraksi dengan XA Database.</value>
+  </data>
+  <data name="S4AF86BA8F580244E" xml:space="preserve">
+    <value>Kapal udara</value>
+  </data>
+  <data name="S4B242C61777D1764" xml:space="preserve">
+    <value>Perlengkapan - Kepala</value>
+  </data>
+  <data name="S4B68AB3847FEDA7D" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="S4B9176AD7E36C8B6" xml:space="preserve">
+    <value>pengelola misi belum siap</value>
+  </data>
+  <data name="S4BAD2B4E3A4E9DAC" xml:space="preserve">
+    <value>Kesalahan ekspor: {0}</value>
+  </data>
+  <data name="S4C8A829502398E99" xml:space="preserve">
+    <value>Segarkan data langsung ke memori (tanpa menulis basis data)</value>
+  </data>
+  <data name="S4D4BEB05CB06CB8A" xml:space="preserve">
+    <value>Retainer</value>
+  </data>
+  <data name="S4DA2492FA9719447" xml:space="preserve">
+    <value>Gil karakter saat ini</value>
+  </data>
+  <data name="S4DABE7A9FB24BE68" xml:space="preserve">
+    <value>Belum dikumpulkan</value>
+  </data>
+  <data name="S4ECF199A726B8C02" xml:space="preserve">
+    <value>{0}
+Kepemilikan kristal jiwa belum dikonfirmasi oleh rekaman inventaris lengkap. Segarkan saat masuk sebagai karakter ini.</value>
+  </data>
+  <data name="S5009238DBA6B31D6" xml:space="preserve">
+    <value>Daftar penjualan</value>
+  </data>
+  <data name="S507AB8B48C587489" xml:space="preserve">
+    <value>Kueri penyimpanan membaca isi tercatat tanpa membuka jendela atau menyimpan. Filter berdasarkan itemIds agar respons tidak besar. Setiap bagian armoire/glamourDresser memiliki flag requested dan recorded: daftar items kosong hanya membuktikan ketiadaan jika keduanya true dan success bernilai true. Rekaman sesi saat ini tersedia sebelum disimpan; karakter lain memakai isi tersimpannya.</value>
+  </data>
+  <data name="S51810D062D449400" xml:space="preserve">
+    <value>Pemeriksaan integritas basis data mengembalikan: {0}</value>
+  </data>
+  <data name="S51CC35F461DF8E5D" xml:space="preserve">
+    <value>Perajin</value>
+  </data>
+  <data name="S5238D9BD03D543E6" xml:space="preserve">
+    <value>Pasar</value>
+  </data>
+  <data name="S526E0087CC3F254D" xml:space="preserve">
+    <value>Deskripsi</value>
+  </data>
+  <data name="S530273ED78BF860C" xml:space="preserve">
+    <value>Terjemahan belum tersedia</value>
+  </data>
+  <data name="S531C7B28ABF27600" xml:space="preserve">
+    <value>Terbuka</value>
+  </data>
+  <data name="S53AADE77CD69A77B" xml:space="preserve">
+    <value>Kolom</value>
+  </data>
+  <data name="S53AD6F999B1F062F" xml:space="preserve">
+    <value>Gagal menyimpan</value>
+  </data>
+  <data name="S54E8726E32A86885" xml:space="preserve">
+    <value>{0} dihapus dan pelacakannya diblokir. Buka blokir di Pengaturan untuk melacak kembali.</value>
+  </data>
+  <data name="S5524E59B92D9ADCD" xml:space="preserve">
+    <value>Pilih bahasa XA Database. Data game dan karakter tetap menggunakan nama aslinya.</value>
+  </data>
+  <data name="S55988E28A4E8720A" xml:space="preserve">
+    <value>Ciutkan semua</value>
+  </data>
+  <data name="S5755F23F674BD5DA" xml:space="preserve">
+    <value>Pemimpin FC</value>
+  </data>
+  <data name="S5891F2684B4BF803" xml:space="preserve">
+    <value>Menambahkan tindakan XA Cari Item ke menu konteks inventaris yang didukung dan mengarahkan item yang tepat ke pencarian XA Database.</value>
+  </data>
+  <data name="S58E7D7F6E1662598" xml:space="preserve">
+    <value>Perlengkapan - Tangan kiri</value>
+  </data>
+  <data name="S58EB9032E3BB83F0" xml:space="preserve">
+    <value>Kiri</value>
+  </data>
+  <data name="S5A33F8409E586D79" xml:space="preserve">
+    <value>Simpan saat jendela yang didukung ditutup. Perubahan inventaris selalu memperbarui memori; pengaturan ini mengontrol penyimpanan ke disk saat jendela ditutup.</value>
+  </data>
+  <data name="S5B4C12FBF94BF1C1" xml:space="preserve">
+    <value>ID Free Company</value>
+  </data>
+  <data name="S5B74691D55D47B39" xml:space="preserve">
+    <value>EXP level saat ini tidak tersedia dalam snapshot ini. Segarkan dan simpan saat masuk sebagai karakter ini.</value>
+  </data>
+  <data name="S5C2018499FDF1500" xml:space="preserve">
+    <value>{0} telah dihapus dan diblokir.</value>
+  </data>
+  <data name="S5D28A90F4498A814" xml:space="preserve">
+    <value>gagal</value>
+  </data>
+  <data name="S5D8CF52C1C4EC7CA" xml:space="preserve">
+    <value>Contoh penggunaan (C#)</value>
+  </data>
+  <data name="S5DED1555FAF8F9E5" xml:space="preserve">
+    <value>quick_check tidak mengembalikan baris.</value>
+  </data>
+  <data name="S5E43BDA04CBE18C9" xml:space="preserve">
+    <value>Notifikasi Echo</value>
+  </data>
+  <data name="S5E5F27DEE7512C5E" xml:space="preserve">
+    <value>[XA.DB TASK] Jendela dibuka: {0} / {1}</value>
+  </data>
+  <data name="S5EB0FC10F3E55510" xml:space="preserve">
+    <value>Tas chocobo 1</value>
+  </data>
+  <data name="S5F4A69C07975E1AA" xml:space="preserve">
+    <value>{0:F1}%</value>
+  </data>
+  <data name="S5FDA232AA9376960" xml:space="preserve">
+    <value>Tas chocobo tambahan 1</value>
+  </data>
+  <data name="S605C668DF84BCCAE" xml:space="preserve">
+    <value>Daftar anggota FC milik Free Company lain atau yang tidak diketahui</value>
+  </data>
+  <data name="S62212484A010D609" xml:space="preserve">
+    <value>penyegaran daftar teleportasi belum siap</value>
+  </data>
+  <data name="S62DA74D0E1AC5A15" xml:space="preserve">
+    <value>Pemeriksaan gagal</value>
+  </data>
+  <data name="S63309DFF733861CB" xml:space="preserve">
+    <value>Nonaktif secara default. XA Database menyimpan 50 baris tugas terakhir di memori hanya untuk sesi plugin ini.</value>
+  </data>
+  <data name="S643B875F91589E9B" xml:space="preserve">
+    <value>Aktifkan riwayat penyimpanan untuk sesi ini</value>
+  </data>
+  <data name="S648120E50128CE4B" xml:space="preserve">
+    <value>Identitas FC tersimpan berubah atau tidak lengkap. Segarkan Dasbor dan coba lagi.</value>
+  </data>
+  <data name="S6483AFB893DF7A10" xml:space="preserve">
+    <value>Semua kanal menggunakan awalan "XA.Database.".</value>
+  </data>
+  <data name="S64DC43DBD268266C" xml:space="preserve">
+    <value>Gedung apartemen</value>
+  </data>
+  <data name="S64F9F54E398A68A7" xml:space="preserve">
+    <value>Tidak ada data koleksi. Klik Segarkan + Simpan untuk memindai.</value>
+  </data>
+  <data name="S652BCC3A47842889" xml:space="preserve">
+    <value>Item</value>
+  </data>
+  <data name="S65A44DF709DACDDA" xml:space="preserve">
+    <value>{0}  ({1}/{2} — {3:F0}%)</value>
+  </data>
+  <data name="S65FBA0E4E7988077" xml:space="preserve">
+    <value>Penyimpanan manual</value>
+  </data>
+  <data name="S66165E484B3957E6" xml:space="preserve">
+    <value>Penyimpanan otomatis aktif.</value>
+  </data>
+  <data name="S668BE2B6F9F431AC" xml:space="preserve">
+    <value>Tidak tersedia di build game/Dalamud ini - ringkasan saat diarahkan kursor di tab Pencarian tetap tersedia.</value>
+  </data>
+  <data name="S671F419BF85C14C4" xml:space="preserve">
+    <value>Kontrak IPC v{0} — payload JSON terstruktur menyertakan kolom versinya sendiri.</value>
+  </data>
+  <data name="S672772570FB3B9BD" xml:space="preserve">
+    <value>Hapus riwayat penyimpanan</value>
+  </data>
+  <data name="S67B696468610B879" xml:space="preserve">
+    <value>Dasbor</value>
+  </data>
+  <data name="S67BCB5484E24045A" xml:space="preserve">
+    <value>Bonus</value>
+  </data>
+  <data name="S682FF08C1DD91C29" xml:space="preserve">
+    <value>Tas chocobo tambahan 2</value>
+  </data>
+  <data name="S686CE436123F0622" xml:space="preserve">
+    <value>Interval {0} menit</value>
+  </data>
+  <data name="S68A4FB04C92888AA" xml:space="preserve">
+    <value>Salin riwayat penyimpanan</value>
+  </data>
+  <data name="S68B3F4BFF6DE90AE" xml:space="preserve">
+    <value>Buka folder</value>
+  </data>
+  <data name="S68FA606EF31A34A9" xml:space="preserve">
+    <value>{0}
+Kristal jiwa teramati di inventaris atau perlengkapan karakter ini.</value>
+  </data>
+  <data name="S6B632DECB6D981B6" xml:space="preserve">
+    <value>CID</value>
+  </data>
+  <data name="S6BE1E8701C26E2E1" xml:space="preserve">
+    <value>Dinonaktifkan - semua karakter XA Database terlihat.</value>
+  </data>
+  <data name="S6CAC174B20EED633" xml:space="preserve">
+    <value>Kemajuan EXP ditampilkan untuk kelas dan job yang tersedia.</value>
+  </data>
+  <data name="S6D4037A75F32C071" xml:space="preserve">
+    <value>Kueri aetheryte membaca pengamatan terakhir; tidak menyegarkan atau melakukan teleportasi. False juga berarti tidak diketahui, belum direkam, disembunyikan, atau tidak ada pemilik aktif. Periksa known/capturedUtc di JSON untuk membedakan data yang tidak tersedia dari daftar diketahui yang tidak memuat tujuan. Akses tersimpan mungkin usang; ID aetheryte rumah bersama cocok dengan tujuan mana pun yang memiliki ID tersebut.</value>
+  </data>
+  <data name="S6E0CA8814D4969C9" xml:space="preserve">
+    <value>Tidak ditemukan data Free Company untuk karakter ini.</value>
+  </data>
+  <data name="S6E2BE98D70C994BC" xml:space="preserve">
+    <value>Pasar retainer</value>
+  </data>
+  <data name="S6E7E3FC8E8CA98FE" xml:space="preserve">
+    <value>Snapshot disimpan untuk {0} @ {1}</value>
+  </data>
+  <data name="S6EDC6879BEB0F393" xml:space="preserve">
+    <value>Patuhi pengecualian AutoRetainer</value>
+  </data>
+  <data name="S6EFCB202E938457F" xml:space="preserve">
+    <value>Karakter tersimpan atau FC yang dipilih berubah. Segarkan Dasbor dan coba lagi.</value>
+  </data>
+  <data name="S6FEE88179FD7274A" xml:space="preserve">
+    <value>Penyimpanan saat keluar memakai cache terakhir karena karakter langsung sudah dikeluarkan dari memori; waktu kesegaran snapshot tidak diperbarui.</value>
+  </data>
+  <data name="S702A2F55C4A6B92A" xml:space="preserve">
+    <value>Terpakai / Total</value>
+  </data>
+  <data name="S70627669605E0A26" xml:space="preserve">
+    <value>Pencarian item</value>
+  </data>
+  <data name="S70D5B5EA9CA0A258" xml:space="preserve">
+    <value>Perolehan</value>
+  </data>
+  <data name="S712DA63171E0C9DE" xml:space="preserve">
+    <value>Buka blokir</value>
+  </data>
+  <data name="S7143F82330DF04E4" xml:space="preserve">
+    <value>Poin FC</value>
+  </data>
+  <data name="S71AE0714161A9498" xml:space="preserve">
+    <value>pengelola jendela jurnal belum siap</value>
+  </data>
+  <data name="S71B1C74C486A5DCF" xml:space="preserve">
+    <value>Tas chocobo</value>
+  </data>
+  <data name="S71EEEA390FA8E110" xml:space="preserve">
+    <value>Tas</value>
+  </data>
+  <data name="S72FA4473E6BE82AC" xml:space="preserve">
+    <value>Tas chocobo tambahan</value>
+  </data>
+  <data name="S739E9786026D87D7" xml:space="preserve">
+    <value>Daftar blokir pelacakan karakter</value>
+  </data>
+  <data name="S74A883A037BC227F" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="S74E5736F593F1F7C" xml:space="preserve">
+    <value>wadah mata uang belum dimuat</value>
+  </data>
+  <data name="S75081B593D15CF6E" xml:space="preserve">
+    <value>Dinonaktifkan</value>
+  </data>
+  <data name="S758F487FE8E9FCC5" xml:space="preserve">
+    <value>Inventaris</value>
+  </data>
+  <data name="S76757A198361CD6F" xml:space="preserve">
+    <value>Terakhir diperiksa: {0} UTC</value>
+  </data>
+  <data name="S76988DD53306012C" xml:space="preserve">
+    <value>Misi saat ini</value>
+  </data>
+  <data name="S76F5AD6722C4FC79" xml:space="preserve">
+    <value>Perumahan</value>
+  </data>
+  <data name="S77C25F89EDB3A236" xml:space="preserve">
+    <value>Pelacakan karakter ini diblokir. Hapus dari daftar blokir di Pengaturan untuk melanjutkan.</value>
+  </data>
+  <data name="S785FF7072D776EF4" xml:space="preserve">
+    <value>Tidak ada data retainer.</value>
+  </data>
+  <data name="S78AE647DC5544D22" xml:space="preserve">
+    <value>Dunia</value>
+  </data>
+  <data name="S78B72E20746EB54D" xml:space="preserve">
+    <value>Log tugas XA DB</value>
+  </data>
+  <data name="S78DFD091DE30566A" xml:space="preserve">
+    <value>Leve A</value>
+  </data>
+  <data name="S7936FC49B928F73E" xml:space="preserve">
+    <value>(Ringkasan)</value>
+  </data>
+  <data name="S7949B58313E57F0C" xml:space="preserve">
+    <value>Semua hasil yang cocok</value>
+  </data>
+  <data name="S795415C55BAF7FF2" xml:space="preserve">
+    <value>XA Database v{0} — {1} kanal IPC terdaftar</value>
+  </data>
+  <data name="S79689782061DEC13" xml:space="preserve">
+    <value>Slot</value>
+  </data>
+  <data name="S797CEA614A74E8AE" xml:space="preserve">
+    <value>x{0:N0}</value>
+  </data>
+  <data name="S7A33CB497CA4B0CD" xml:space="preserve">
+    <value>Tidak ada baris karakter lama untuk diimpor.</value>
+  </data>
+  <data name="S7A9ED8ABF1F3B65C" xml:space="preserve">
+    <value>Simpan otomatis</value>
+  </data>
+  <data name="S7AFBCC671BB57FC7" xml:space="preserve">
+    <value>Fisik {0}  Mental {1}  Taktik {2}</value>
+  </data>
+  <data name="S7C6DD5071A2AB51B" xml:space="preserve">
+    <value>DPS sihir jarak jauh</value>
+  </data>
+  <data name="S7DDB44D8A533A753" xml:space="preserve">
+    <value>baru saja</value>
+  </data>
+  <data name="S7E172801E508DA80" xml:space="preserve">
+    <value>Jalur absolut ke xa.db</value>
+  </data>
+  <data name="S7E2026FB03F67459" xml:space="preserve">
+    <value>Anda menggunakan basis data lama.</value>
+  </data>
+  <data name="S7E78D0A004E26AC9" xml:space="preserve">
+    <value>Membuka XA Database saat plugin dimuat dan saat karakter masuk.</value>
+  </data>
+  <data name="S7E7E49EADBB41ADC" xml:space="preserve">
+    <value>Hapus ({0})</value>
+  </data>
+  <data name="S7ECDBFEE6D1CE285" xml:space="preserve">
+    <value>Tidak ada hasil ditemukan.</value>
+  </data>
+  <data name="S7F149C0A3434A1BC" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S7F1E323B6272C620" xml:space="preserve">
+    <value>Sehat</value>
+  </data>
+  <data name="S7F36639E6C55C0E4" xml:space="preserve">
+    <value>{0:F0}%</value>
+  </data>
+  <data name="S803B341E8F8F1C12" xml:space="preserve">
+    <value>I:{0} O:{1} D:{2} B:{3}</value>
+  </data>
+  <data name="S80642E10D85E4D7C" xml:space="preserve">
+    <value>Nama Free Company saat ini</value>
+  </data>
+  <data name="S806A92F7904E36C4" xml:space="preserve">
+    <value>Pemeriksaan baca/tulis basis data berhasil.</value>
+  </data>
+  <data name="S80D2E18C7DA9F0BE" xml:space="preserve">
+    <value>Kueri</value>
+  </data>
+  <data name="S80E8BFB2C2E94921" xml:space="preserve">
+    <value>{0} mnt lalu</value>
+  </data>
+  <data name="S820A3236DFFB92C2" xml:space="preserve">
+    <value>Tampilkan versi di judul jendela</value>
+  </data>
+  <data name="S826EE60777A292CF" xml:space="preserve">
+    <value>XA Database v{0}</value>
+  </data>
+  <data name="S836571F23070C0C3" xml:space="preserve">
+    <value>Free Company</value>
+  </data>
+  <data name="S83663FDFBBED7D6A" xml:space="preserve">
+    <value>Data FC tersimpan memuat identitas yang bertentangan. Reset dibatalkan.</value>
+  </data>
+  <data name="S83C59C259ABE3D4D" xml:space="preserve">
+    <value>Tahan Ctrl+Shift dan klik untuk menghapus {0} @ {1} serta memblokir pelacakannya.
+CID: {2}
+Buka blokir di Pengaturan untuk melacaknya kembali.</value>
+  </data>
+  <data name="S83F0E02D70F1FEF0" xml:space="preserve">
+    <value>Buka dan tutup lonceng pemanggilan untuk memuat data retainer.</value>
+  </data>
+  <data name="S84B52E6E0DC000ED" xml:space="preserve">
+    <value>[XA.DB TASK] Mengimpor {0} karakter lama dan mempertahankan {1} snapshot yang lebih aman sebelum menghapus tabel lama.</value>
+  </data>
+  <data name="S852DB814C30CACC0" xml:space="preserve">
+    <value>{0} karakter dihapus dan pelacakannya diblokir. Buka blokir di Pengaturan untuk melacak kembali.</value>
+  </data>
+  <data name="S852ED02F998DD412" xml:space="preserve">
+    <value>Pelacakan karakter ini diblokir. Hapus dari daftar blokir di Pengaturan untuk melanjutkan.</value>
+  </data>
+  <data name="S853F339DF46F0A58" xml:space="preserve">
+    <value>Penghapusan karakter ditolak karena cadangan basis data tidak dapat dibuat.</value>
+  </data>
+  <data name="S855A3FA6112332ED" xml:space="preserve">
+    <value>Gil peti FC direset ke 0 untuk {0} karakter tersimpan. Kunjungi peti FC untuk merekamnya lagi.</value>
+  </data>
+  <data name="S85E27073CA94E136" xml:space="preserve">
+    <value>Menerima uint aetheryteId; memeriksa daftar diketahui terbaru milik pemilik langsung saat ini, terlepas dari karakter yang dipilih di antarmuka</value>
+  </data>
+  <data name="S85EC36BE2B0206C2" xml:space="preserve">
+    <value>Kemajuan MSQ ({0}/{1})</value>
+  </data>
+  <data name="S86DB9BC63F5AFA74" xml:space="preserve">
+    <value>Tidak ada data kapal udara atau kapal selam.</value>
+  </data>
+  <data name="S883361D5D682A157" xml:space="preserve">
+    <value>Kanan</value>
+  </data>
+  <data name="S88FACAB79F71E893" xml:space="preserve">
+    <value>Kapal udara / Kapal selam</value>
+  </data>
+  <data name="S8945C2A3FCA746A8" xml:space="preserve">
+    <value>Pengumpul</value>
+  </data>
+  <data name="S8A3C304DD1C2381A" xml:space="preserve">
+    <value>Karakter lain:</value>
+  </data>
+  <data name="S8AF956F9FD6030F7" xml:space="preserve">
+    <value>Pemeriksaan kesehatan basis data gagal: {0}</value>
+  </data>
+  <data name="S8B37596097474CAB" xml:space="preserve">
+    <value>Cari item di semua karakter...</value>
+  </data>
+  <data name="S8C390FC9B9A05E4D" xml:space="preserve">
+    <value>Kompi Besar</value>
+  </data>
+  <data name="S8C957B615C000EC7" xml:space="preserve">
+    <value>Terakhir diamati {0} UTC. Akses perumahan dapat berubah.</value>
+  </data>
+  <data name="S8CA602145D13993B" xml:space="preserve">
+    <value>Lokasi:</value>
+  </data>
+  <data name="S8CD8E0AEC1823106" xml:space="preserve">
+    <value>Aktifkan log tugas untuk sesi ini</value>
+  </data>
+  <data name="S8D12B702F0536B92" xml:space="preserve">
+    <value>Gagal menyimpan snapshot: {0}</value>
+  </data>
+  <data name="S8DACF2E422965C3D" xml:space="preserve">
+    <value>Sedang mengunjungi {0} (dunia asal: {1}).</value>
+  </data>
+  <data name="S8E37953D23DACA5F" xml:space="preserve">
+    <value>Nilai</value>
+  </data>
+  <data name="S8E6A6CCA7AAE1D1E" xml:space="preserve">
+    <value>Langkah</value>
+  </data>
+  <data name="S8E720885AEEB6B2D" xml:space="preserve">
+    <value>Snapshot basis data: {0}</value>
+  </data>
+  <data name="S8E80C529A5DB2577" xml:space="preserve">
+    <value>Payload kompatibilitas FC lama Name|Tag|Points|Rank</value>
+  </data>
+  <data name="S8F49852F940E97B4" xml:space="preserve">
+    <value>Mengembalikan JSON aetheryte terbaru untuk semua karakter tersimpan yang terlihat dan pemilik langsung saat ini</value>
+  </data>
+  <data name="S8F5DE833433F41F2" xml:space="preserve">
+    <value>Orchestrion</value>
+  </data>
+  <data name="S8F7B9CFDBEE1E0A3" xml:space="preserve">
+    <value>Cari item</value>
+  </data>
+  <data name="S8F8D97D96A8ED13B" xml:space="preserve">
+    <value>CSV gabungan diekspor untuk {0} karakter</value>
+  </data>
+  <data name="S9118F978E38C3A8A" xml:space="preserve">
+    <value>DPS sihir jarak jauh</value>
+  </data>
+  <data name="S916D58222506FD4C" xml:space="preserve">
+    <value>Lemari glamour</value>
+  </data>
+  <data name="S91DA9626894C82DD" xml:space="preserve">
+    <value>Tersimpan</value>
+  </data>
+  <data name="S920E413C7D411B61" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="S92340695899BD2D8" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="S93601368FCC03824" xml:space="preserve">
+    <value>Penyimpanan snapshot dilewati karena tampilan karakter tersimpan sedang aktif.</value>
+  </data>
+  <data name="S9364D6EDC9C8CDB1" xml:space="preserve">
+    <value>Tidak ada karakter yang diblokir.</value>
+  </data>
+  <data name="S9450D833FA7707C7" xml:space="preserve">
+    <value>Utilitas</value>
+  </data>
+  <data name="S9489390AF58BFDD4" xml:space="preserve">
+    <value>Keberuntungan</value>
+  </data>
+  <data name="S9498B8226C134D15" xml:space="preserve">
+    <value>Daftar anggota FC belum dimuat</value>
+  </data>
+  <data name="S9509D8DE0EED2389" xml:space="preserve">
+    <value>pengelola retainer belum siap</value>
+  </data>
+  <data name="S955BF878F88C8B2F" xml:space="preserve">
+    <value>Penyegaran manual</value>
+  </data>
+  <data name="S96276AF7B2E4B197" xml:space="preserve">
+    <value>Tidak tersedia - menampilkan semua karakter hingga IPC AutoRetainer siap.</value>
+  </data>
+  <data name="S96C413A437B0EF16" xml:space="preserve">
+    <value>Dasbor lintas karakter</value>
+  </data>
+  <data name="S96E38E17EB18192D" xml:space="preserve">
+    <value>Ketik minimal 2 karakter untuk mencari.</value>
+  </data>
+  <data name="S9713A19874F0AEDA" xml:space="preserve">
+    <value>Tag Free Company</value>
+  </data>
+  <data name="S971BC2700A186A8C" xml:space="preserve">
+    <value>Peringatan: {0}</value>
+  </data>
+  <data name="S97217056314E4E3D" xml:space="preserve">
+    <value>Total gil semua retainer</value>
+  </data>
+  <data name="S97948DFAFA91968A" xml:space="preserve">
+    <value>Minion</value>
+  </data>
+  <data name="S97E55078F6B87EFC" xml:space="preserve">
+    <value>Inventaris 4</value>
+  </data>
+  <data name="S97F1848D17CB68CE" xml:space="preserve">
+    <value>CSV diekspor untuk {0}</value>
+  </data>
+  <data name="S9834A14AB9BCAA0F" xml:space="preserve">
+    <value>sebagian</value>
+  </data>
+  <data name="S987A1C5A0E17C80D" xml:space="preserve">
+    <value>konteks pemain untuk daftar teleportasi belum siap</value>
+  </data>
+  <data name="S98F7D5C0A10E1ED4" xml:space="preserve">
+    <value>Hapus pencarian tepat</value>
+  </data>
+  <data name="S997922DD3C5AA112" xml:space="preserve">
+    <value>Penyimpanan cuplikan dilewati karena pelacakan karakter diblokir.</value>
+  </data>
+  <data name="S99AF6606FF9D6CD5" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="S99C577EE1073B92F" xml:space="preserve">
+    <value>Buka jendela XA Database (alias)</value>
+  </data>
+  <data name="S9A1392EA28AA061D" xml:space="preserve">
+    <value>Tas chocobo 2</value>
+  </data>
+  <data name="S9A1AE78E1DAE970C" xml:space="preserve">
+    <value>data profesi pemain belum dimuat</value>
+  </data>
+  <data name="S9A6E12C4DEC2A93D" xml:space="preserve">
+    <value>Pengumpul</value>
+  </data>
+  <data name="S9BB0DFCBD9579255" xml:space="preserve">
+    <value>Membuka {0}</value>
+  </data>
+  <data name="S9D58D099BBDD310C" xml:space="preserve">
+    <value>x{0}</value>
+  </data>
+  <data name="S9D6322C1F4D9D3F3" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="S9D76144A3E2642B6" xml:space="preserve">
+    <value>(daring / total)</value>
+  </data>
+  <data name="S9E6B716D97B704E2" xml:space="preserve">
+    <value>Menyembunyikan karakter yang tidak ada atau dikecualikan di AutoRetainer dari tampilan lintas karakter, total, pencarian, IPC, dan ekspor semua karakter. Data XA tersimpan tidak dihapus.</value>
+  </data>
+  <data name="S9E86248CF2351E38" xml:space="preserve">
+    <value>Tonggak</value>
+  </data>
+  <data name="S9EC602358BBD02A3" xml:space="preserve">
+    <value>Belum ada pemeriksaan kesehatan basis data yang tercatat.</value>
+  </data>
+  <data name="S9F51D4A665936F28" xml:space="preserve">
+    <value>Perlengkapan - Kalung</value>
+  </data>
+  <data name="S9F5B023A413A7D07" xml:space="preserve">
+    <value>Perluas semua</value>
+  </data>
+  <data name="S9F9FEADE761D22F3" xml:space="preserve">
+    <value>Koleksi</value>
+  </data>
+  <data name="SA0F7892F5D452CA2" xml:space="preserve">
+    <value>Terakhir terlihat</value>
+  </data>
+  <data name="SA1794783AAB72D20" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="SA1868771C2BB703D" xml:space="preserve">
+    <value>[XA.DB TASK] Impor data lama gagal: {0}</value>
+  </data>
+  <data name="SA2121F16853860BC" xml:space="preserve">
+    <value>Penyimpanan snapshot tidak diantrekan karena tidak ada karakter yang sedang masuk sebagai pemilik permintaan.</value>
+  </data>
+  <data name="SA28C0B434AC17106" xml:space="preserve">
+    <value>Pilih {0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SA2BB34780AF80CF9" xml:space="preserve">
+    <value>Pemimpin</value>
+  </data>
+  <data name="SA2F0DB545036B94D" xml:space="preserve">
+    <value>XASlave</value>
+  </data>
+  <data name="SA3E5F172F82C2317" xml:space="preserve">
+    <value>Mengatur jumlah karakter dalam ringkasan tooltip. Snapshot `xa.db` terbaru ditampilkan terlebih dahulu.</value>
+  </data>
+  <data name="SA3F34A20146A0680" xml:space="preserve">
+    <value>Penggunaan inventaris</value>
+  </data>
+  <data name="SA4130D7D2C3A137F" xml:space="preserve">
+    <value>Peringkat</value>
+  </data>
+  <data name="SA424E33D90931D1E" xml:space="preserve">
+    <value>Terkunci</value>
+  </data>
+  <data name="SA491A33C72CD4D18" xml:space="preserve">
+    <value>Penyembuh</value>
+  </data>
+  <data name="SA4D50FB854036548" xml:space="preserve">
+    <value>Sebagian</value>
+  </data>
+  <data name="SA4FE65264EF7DBB3" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="SA574AACE826263DE" xml:space="preserve">
+    <value>Tonggak MSQ</value>
+  </data>
+  <data name="SA5B0296939B206E1" xml:space="preserve">
+    <value>Menampilkan total item milik karakter yang dicatat XA dan lokasi karakter terbaru di tooltip item langsung, serta memakai ringkasan yang sama saat diarahkan kursor pada tab Pencarian.</value>
+  </data>
+  <data name="SA5F35A892DF946EC" xml:space="preserve">
+    <value>pengelola koleksi pemain belum siap</value>
+  </data>
+  <data name="SA61A3CABF1C81876" xml:space="preserve">
+    <value>Perlengkapan - Telapak kaki</value>
+  </data>
+  <data name="SA6694466BC38DF28" xml:space="preserve">
+    <value>Tidak ada identitas FC tersimpan.</value>
+  </data>
+  <data name="SA688D83AE8586526" xml:space="preserve">
+    <value>HQ</value>
+  </data>
+  <data name="SA8494C12F2243903" xml:space="preserve">
+    <value>Menurun</value>
+  </data>
+  <data name="SA862C65B8647E545" xml:space="preserve">
+    <value>Penyimpanan snapshot dilewati karena data keluar dalam cache tidak memiliki waktu penyegaran langsung yang tepercaya.</value>
+  </data>
+  <data name="SA8A06E4A5695553C" xml:space="preserve">
+    <value>Zona</value>
+  </data>
+  <data name="SA8AAFEAEFEBEBFEB" xml:space="preserve">
+    <value>Pelacakan karakter diblokir. Hapus karakter dari daftar blokir pelacakan agar dapat disimpan lagi.</value>
+  </data>
+  <data name="SA8E05CD7F798AF14" xml:space="preserve">
+    <value>Masuk ke bengkel FC dalam game, lalu klik Segarkan + Simpan.</value>
+  </data>
+  <data name="SA959E6F6ECA81D04" xml:space="preserve">
+    <value>Perlengkapan - Tangan</value>
+  </data>
+  <data name="SA988B37F49A349A0" xml:space="preserve">
+    <value>Perlengkapan - Cincin</value>
+  </data>
+  <data name="SA9BE9C3E9AB66E18" xml:space="preserve">
+    <value>Jml.</value>
+  </data>
+  <data name="SA9D5371006FE45F8" xml:space="preserve">
+    <value>Belum ada entri riwayat penyimpanan.</value>
+  </data>
+  <data name="SA9F1E35C9FE5517A" xml:space="preserve">
+    <value>Tambahkan opsi pencarian item ke menu klik kanan inventaris</value>
+  </data>
+  <data name="SAA3F5DEBF5EB6E68" xml:space="preserve">
+    <value>Lihat karakter:</value>
+  </data>
+  <data name="SAB0171CA0494D441" xml:space="preserve">
+    <value>Siaga</value>
+  </data>
+  <data name="SAB2882C86465B1DA" xml:space="preserve">
+    <value>JUMLAH</value>
+  </data>
+  <data name="SAB3AF211E9EEBBEC" xml:space="preserve">
+    <value>Anggota FC</value>
+  </data>
+  <data name="SAB6378F0885BFB60" xml:space="preserve">
+    <value>Lv</value>
+  </data>
+  <data name="SABB200F25D1FB014" xml:space="preserve">
+    <value>Ringkasan inventaris</value>
+  </data>
+  <data name="SABB2E54884775F3C" xml:space="preserve">
+    <value>Rincian: {0}</value>
+  </data>
+  <data name="SAC7A6A60D24F99F6" xml:space="preserve">
+    <value>  Tidak ada daftar penjualan.</value>
+  </data>
+  <data name="SACA1325D67104EA6" xml:space="preserve">
+    <value>Aktifkan tooltip lokasi item</value>
+  </data>
+  <data name="SAD617A0FDD57E3F4" xml:space="preserve">
+    <value>Profesi</value>
+  </data>
+  <data name="SAD8B5B29358AFA5A" xml:space="preserve">
+    <value>Tugas retainer</value>
+  </data>
+  <data name="SADDD098B139F1CFF" xml:space="preserve">
+    <value>Pemuatan awal</value>
+  </data>
+  <data name="SADEDC646019442F1" xml:space="preserve">
+    <value>Perajin</value>
+  </data>
+  <data name="SAE5F833FA701EC8D" xml:space="preserve">
+    <value>[XA.DB TASK] Gagal mengosongkan semua: {0}</value>
+  </data>
+  <data name="SAEB5A6A9785A3CC1" xml:space="preserve">
+    <value>{0} dikumpulkan dengan peringatan: {1}.</value>
+  </data>
+  <data name="SAEF7DE28D52977F1" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="SAF888094231C6561" xml:space="preserve">
+    <value>Tahan Ctrl+Shift untuk mengaktifkan penghapusan {0}.</value>
+  </data>
+  <data name="SB0B9FE24FFA96291" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="SB0F730C3E78A1EB2" xml:space="preserve">
+    <value>Daftar aetheryte</value>
+  </data>
+  <data name="SB12E2712E9E99A3B" xml:space="preserve">
+    <value>Lokasi rumah FC</value>
+  </data>
+  <data name="SB1F76909EFB5D36B" xml:space="preserve">
+    <value>Tidak ada jendela yang dipantau sedang terbuka.</value>
+  </data>
+  <data name="SB2800D263D727654" xml:space="preserve">
+    <value>  Penggunaan menghitung slot fisik; bagian busana tersimpan ditampilkan sebagai item terpisah.</value>
+  </data>
+  <data name="SB2BFEB1B9ADA2E3D" xml:space="preserve">
+    <value>Gagal menghapus: {0}</value>
+  </data>
+  <data name="SB318E37E09357EB7" xml:space="preserve">
+    <value>Misi aktif</value>
+  </data>
+  <data name="SB34D7B18C0DBEE86" xml:space="preserve">
+    <value>Batalkan penghapusan beberapa</value>
+  </data>
+  <data name="SB39E4A4790298D90" xml:space="preserve">
+    <value>[XA.DB TASK] Pemicu penutupan antarmuka: {0} / {1}</value>
+  </data>
+  <data name="SB3C01D8CCBED5270" xml:space="preserve">
+    <value>tidak ada wadah inventaris konsisten yang dapat dibaca</value>
+  </data>
+  <data name="SB3F76A175A725BD3" xml:space="preserve">
+    <value>{0} aetheryte dalam katalog; status koleksi tidak diketahui.</value>
+  </data>
+  <data name="SB4777CCC172FB07E" xml:space="preserve">
+    <value>FC</value>
+  </data>
+  <data name="SB502B407719D0563" xml:space="preserve">
+    <value>Kristal</value>
+  </data>
+  <data name="SB552B02D742811C9" xml:space="preserve">
+    <value>Kosongkan semua tabel dan mulai ulang</value>
+  </data>
+  <data name="SB59019D8F40E7908" xml:space="preserve">
+    <value>DPS fisik jarak jauh</value>
+  </data>
+  <data name="SB613C01692CF23F5" xml:space="preserve">
+    <value>Masyarakat</value>
+  </data>
+  <data name="SB764CDC0EAB71374" xml:space="preserve">
+    <value>Tidak diketahui</value>
+  </data>
+  <data name="SB78B07226640BD2E" xml:space="preserve">
+    <value>Kunjungi daftar penjualan retainer untuk memindai penawaran pasar.</value>
+  </data>
+  <data name="SB80380DD3DDB3EC1" xml:space="preserve">
+    <value>Gagal mengosongkan semua: {0}</value>
+  </data>
+  <data name="SB867DAB544C4E5F7" xml:space="preserve">
+    <value>  Tercatat kosong.</value>
+  </data>
+  <data name="SB8DE8E60AD9E726A" xml:space="preserve">
+    <value>Interval (menit)</value>
+  </data>
+  <data name="SB9D80D581212AD1A" xml:space="preserve">
+    <value>Buka jendela XA Database</value>
+  </data>
+  <data name="SBA45470FE0E22ABC" xml:space="preserve">
+    <value>Pemantau jendela gagal mengumpulkan data saat menutup {0}.</value>
+  </data>
+  <data name="SBA691BA042BCEDD9" xml:space="preserve">
+    <value>tidak tersedia</value>
+  </data>
+  <data name="SBAADDF70FB5D432B" xml:space="preserve">
+    <value>Jenis</value>
+  </data>
+  <data name="SBAE22B4F08D82B59" xml:space="preserve">
+    <value>Pencarian item tepat: {0}</value>
+  </data>
+  <data name="SBB18B95A3B1F6A33" xml:space="preserve">
+    <value>Cari di inventaris, retainer, tas pelana, lemari, dan lemari glamour untuk semua karakter tersimpan.</value>
+  </data>
+  <data name="SBB5153D6568D6F9E" xml:space="preserve">
+    <value>Tidak ada data MSQ. Klik Segarkan + Simpan untuk memindai.</value>
+  </data>
+  <data name="SBBE5A18AE4D74103" xml:space="preserve">
+    <value>Mengimpor {0} karakter lama, mempertahankan {1} snapshot yang lebih aman, dan menghapus tabel lama.</value>
+  </data>
+  <data name="SBC8C83215FD632BB" xml:space="preserve">
+    <value>DPS fisik jarak jauh</value>
+  </data>
+  <data name="SBD07E6A93FEEC1A8" xml:space="preserve">
+    <value>Kediaman</value>
+  </data>
+  <data name="SBDD254B65BAAC169" xml:space="preserve">
+    <value>Konfigurasi</value>
+  </data>
+  <data name="SBE302FBE8D2665C1" xml:space="preserve">
+    <value>{0} @ {1}
+CID: {2}</value>
+  </data>
+  <data name="SBEE96D7D9CC73E10" xml:space="preserve">
+    <value>Anggota FC</value>
+  </data>
+  <data name="SC0086F23DCDDCDDA" xml:space="preserve">
+    <value>Bengkel</value>
+  </data>
+  <data name="SC00A0EC37FE95916" xml:space="preserve">
+    <value>Peti perlengkapan</value>
+  </data>
+  <data name="SC03A80AD728B58F9" xml:space="preserve">
+    <value>Item retainer ({0} jenis, total {1})</value>
+  </data>
+  <data name="SC0B21FB164DEEFC9" xml:space="preserve">
+    <value>Tank</value>
+  </data>
+  <data name="SC107EB2D7191EEAC" xml:space="preserve">
+    <value>pengelola teleportasi belum siap</value>
+  </data>
+  <data name="SC208ED8EADE47B2E" xml:space="preserve">
+    <value>{0}
+Kelas belum terbuka.</value>
+  </data>
+  <data name="SC25F85967D4C3D73" xml:space="preserve">
+    <value>{0} j {1} m lalu</value>
+  </data>
+  <data name="SC2E11723919F5E0E" xml:space="preserve">
+    <value>Level {0}: {1:N0} / {2:N0} EXP
+Direkam: {3}</value>
+  </data>
+  <data name="SC4DC8A3877A429EB" xml:space="preserve">
+    <value>Terpasang</value>
+  </data>
+  <data name="SC52FF5EA803D5775" xml:space="preserve">
+    <value>Batalkan pilihan</value>
+  </data>
+  <data name="SC65D265A9C88ECAC" xml:space="preserve">
+    <value>Periksa kondisi basis data</value>
+  </data>
+  <data name="SC6E26D849FA4605D" xml:space="preserve">
+    <value>{0}
+Kristal jiwa tidak ditemukan. Profesi belum terbuka.</value>
+  </data>
+  <data name="SC73044BDFF3114B3" xml:space="preserve">
+    <value>Belum ada entri log tugas.</value>
+  </data>
+  <data name="SC73223506E8427EB" xml:space="preserve">
+    <value>  Tidak ada data inventaris — temui retainer ini di lonceng pemanggilan.</value>
+  </data>
+  <data name="SC7B8066B8698C156" xml:space="preserve">
+    <value>Impor data lama gagal: {0}</value>
+  </data>
+  <data name="SC7D6D84ECF8CAA8E" xml:space="preserve">
+    <value>Pilih setidaknya satu karakter valid untuk dihapus.</value>
+  </data>
+  <data name="SC86898B4947C86AC" xml:space="preserve">
+    <value>Blokir karakter dibuka. Login kembali atau gunakan Segarkan + Simpan untuk melanjutkan pelacakan.</value>
+  </data>
+  <data name="SC89A0B1587027C5F" xml:space="preserve">
+    <value>Survei</value>
+  </data>
+  <data name="SC8E0A64665C94C76" xml:space="preserve">
+    <value>Rumah bersama - Distrik {0}, Kavling {1}</value>
+  </data>
+  <data name="SC9B3C38247F744E1" xml:space="preserve">
+    <value>Jumlah</value>
+  </data>
+  <data name="SCA24FB4A2E279918" xml:space="preserve">
+    <value>{0}: x{1:N0}</value>
+  </data>
+  <data name="SCB1AB2421A96749A" xml:space="preserve">
+    <value>Saat ini tidak ada karakter yang dapat dihapus.</value>
+  </data>
+  <data name="SCC905D20E65F493B" xml:space="preserve">
+    <value>Tersimpan permanen</value>
+  </data>
+  <data name="SCE415759F2178383" xml:space="preserve">
+    <value>Kartu Triple Triad</value>
+  </data>
+  <data name="SCE4683E7013A18CD" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="SCEA4D2E010B8FD52" xml:space="preserve">
+    <value>Batalkan pilihan</value>
+  </data>
+  <data name="SCEE6B4FDFF8FDABD" xml:space="preserve">
+    <value>Keluar dari klien</value>
+  </data>
+  <data name="SCEFAADD2A645EFF3" xml:space="preserve">
+    <value>Rumah FC</value>
+  </data>
+  <data name="SCF16C931E55C065E" xml:space="preserve">
+    <value>Ekspor CSV saat ini</value>
+  </data>
+  <data name="SCF831580BA2855D7" xml:space="preserve">
+    <value>Penyimpanan snapshot diantrekan: {0}</value>
+  </data>
+  <data name="SCFCF56BCF7B01E33" xml:space="preserve">
+    <value>{0} karakter lain.</value>
+  </data>
+  <data name="SD011043D0E341B67" xml:space="preserve">
+    <value>Wilayah / Server / Dunia</value>
+  </data>
+  <data name="SD0527E4B3D658351" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+  <data name="SD079EE92C1CB3559" xml:space="preserve">
+    <value>Mata uang</value>
+  </data>
+  <data name="SD12264858FCA986B" xml:space="preserve">
+    <value>{0} Level {1}</value>
+  </data>
+  <data name="SD1EC69E64B9609D0" xml:space="preserve">
+    <value>Pilih semua</value>
+  </data>
+  <data name="SD2F0D818AF8ED861" xml:space="preserve">
+    <value>Buka daftar anggota FC dalam game, lalu klik Segarkan + Simpan.</value>
+  </data>
+  <data name="SD307EB2C321B2036" xml:space="preserve">
+    <value>Diaktifkan - menu konteks inventaris dapat mengarahkan item yang tepat ke pencarian XA Database.</value>
+  </data>
+  <data name="SD320934FCE8B9E7E" xml:space="preserve">
+    <value>Kredit / poin Free Company saat ini</value>
+  </data>
+  <data name="SD330614BD85EA7A2" xml:space="preserve">
+    <value>[XA.DB TASK] Snapshot disimpan untuk {0} @ {1} melalui {2} ({3}).</value>
+  </data>
+  <data name="SD3A008EF1335692D" xml:space="preserve">
+    <value>Wilayah</value>
+  </data>
+  <data name="SD426CE3B64412927" xml:space="preserve">
+    <value>{0}h {1}m</value>
+  </data>
+  <data name="SD4B1EA5708DD5329" xml:space="preserve">
+    <value>Ringkasan</value>
+  </data>
+  <data name="SD55645A6E1EA8A64" xml:space="preserve">
+    <value>[XA.DB TASK] Gagal menyimpan: {0}</value>
+  </data>
+  <data name="SD8D42034D6422720" xml:space="preserve">
+    <value>JSON diekspor untuk {0}</value>
+  </data>
+  <data name="SD9D4CE98764A7DBA" xml:space="preserve">
+    <value>Tidak ada misi aktif terdeteksi. Klik Segarkan + Simpan untuk memindai.</value>
+  </data>
+  <data name="SDAA770F1592059A7" xml:space="preserve">
+    <value>Tidak tersedia - hook tooltip item belum ditemukan.</value>
+  </data>
+  <data name="SDB3532CBED9597AF" xml:space="preserve">
+    <value>Simpan otomatis</value>
+  </data>
+  <data name="SDB3BB14865C18617" xml:space="preserve">
+    <value>{0:N0}</value>
+  </data>
+  <data name="SDB9FBD6554DCB8D4" xml:space="preserve">
+    <value>Peti FC</value>
+  </data>
+  <data name="SDBA11490683A59BB" xml:space="preserve">
+    <value>Tahan Ctrl dan klik untuk menghapus karakter terpilih yang terlihat serta memblokir pelacakannya. Buka blokir di Pengaturan.</value>
+  </data>
+  <data name="SDC524BD73DB451F0" xml:space="preserve">
+    <value>Penyimpanan snapshot dilewati karena data karakter langsung atau dalam cache belum siap.</value>
+  </data>
+  <data name="SDC547787116B1A2A" xml:space="preserve">
+    <value>Tampilkan hanya hasil</value>
+  </data>
+  <data name="SDC937B59892604F5" xml:space="preserve">
+    <value>Tidak ada</value>
+  </data>
+  <data name="SDCD1D5223F73B3A9" xml:space="preserve">
+    <value>Nama</value>
+  </data>
+  <data name="SDCD82030EF28EC51" xml:space="preserve">
+    <value>Pilih karakter...</value>
+  </data>
+  <data name="SDD2CCFB954BF5236" xml:space="preserve">
+    <value>Tampilkan semua retainer (Inventaris + Pasar)</value>
+  </data>
+  <data name="SDD658E234182F543" xml:space="preserve">
+    <value>Rumah bersama</value>
+  </data>
+  <data name="SDDD1F007BB41D9A7" xml:space="preserve">
+    <value>Karakter yang dipilih sudah tidak ada. Segarkan daftar karakter sebelum menghapus.</value>
+  </data>
+  <data name="SDDD9818ABACFDE7A" xml:space="preserve">
+    <value>tersedia</value>
+  </data>
+  <data name="SDDF63F9862028E8F" xml:space="preserve">
+    <value>identitas rumah tidak dapat dijadikan acuan dalam konteks karakter saat ini</value>
+  </data>
+  <data name="SDE303D9350FD81D1" xml:space="preserve">
+    <value>[XA] Basis data telah disimpan.</value>
+  </data>
+  <data name="SDEA3CB92C7E4A0C5" xml:space="preserve">
+    <value>Perlengkapan - Tangan utama</value>
+  </data>
+  <data name="SDEB3B90A8780B039" xml:space="preserve">
+    <value>{0} berstatus {1}; nilai sebelumnya dipertahankan{2}.</value>
+  </data>
+  <data name="SDF27398427D31589" xml:space="preserve">
+    <value>Inventaris 1</value>
+  </data>
+  <data name="SDF6D1C33CD03C59D" xml:space="preserve">
+    <value>Impor tabel lama</value>
+  </data>
+  <data name="SE04C2DDD2A5361F4" xml:space="preserve">
+    <value>Pencarian item lintas karakter (menerima teks kueri, mengembalikan hasil dipisahkan garis vertikal)</value>
+  </data>
+  <data name="SE2002A0014557FF5" xml:space="preserve">
+    <value>Atur ke 0 untuk menonaktifkan. Data selalu disimpan saat masuk, keluar, dan Segarkan + Simpan manual.</value>
+  </data>
+  <data name="SE35DC648BBCD2B96" xml:space="preserve">
+    <value>EXP belum tercatat</value>
+  </data>
+  <data name="SE42E8D06685543A4" xml:space="preserve">
+    <value>Personal Estate|Apartment (dipisahkan garis vertikal)</value>
+  </data>
+  <data name="SE437ADAA5C9E502E" xml:space="preserve">
+    <value>True saat pemain dimuat</value>
+  </data>
+  <data name="SE4418F9CA9F6B472" xml:space="preserve">
+    <value>Impor data lama</value>
+  </data>
+  <data name="SE45EED6A3DFD03A0" xml:space="preserve">
+    <value>Penghapusan karakter memerlukan transaksi tersendiri.</value>
+  </data>
+  <data name="SE5B321D75386340D" xml:space="preserve">
+    <value>DPS jarak dekat</value>
+  </data>
+  <data name="SE61D3A1625505269" xml:space="preserve">
+    <value>Karakter yang dihapus tetap diblokir setelah mulai ulang dan login. Buka blokir untuk melanjutkan pelacakan saat login berikutnya atau dengan Segarkan + Simpan; data yang dihapus tidak dipulihkan.</value>
+  </data>
+  <data name="SE685A07AD757F3C4" xml:space="preserve">
+    <value>Data karakter telah dikosongkan. Blokir pelacakan tetap disimpan. Gunakan Segarkan + Simpan untuk mulai lagi.</value>
+  </data>
+  <data name="SE6AB252C08D28979" xml:space="preserve">
+    <value>pemilik atau kesiapan daftar teleportasi berubah</value>
+  </data>
+  <data name="SE6CC224ED3E58C4F" xml:space="preserve">
+    <value>Tidak ada data rumah pribadi. Klik Segarkan + Simpan untuk memindai.</value>
+  </data>
+  <data name="SE6E7D5ED3AAA1051" xml:space="preserve">
+    <value>{0} (HQ)</value>
+  </data>
+  <data name="SE7E0204D2A5B7E0F" xml:space="preserve">
+    <value>Dimiliki: {0:N0}</value>
+  </data>
+  <data name="SE80688389CF0B99B" xml:space="preserve">
+    <value>Karakter ini mungkin tidak tergabung dalam Free Company.</value>
+  </data>
+  <data name="SE82F4ACA307BB935" xml:space="preserve">
+    <value>Karakter saat ini</value>
+  </data>
+  <data name="SE8B89A4B72C1832E" xml:space="preserve">
+    <value>Persentase selesai</value>
+  </data>
+  <data name="SE938945C6BB292AC" xml:space="preserve">
+    <value>Total gil retainer:</value>
+  </data>
+  <data name="SE93901090AB95988" xml:space="preserve">
+    <value>Perbandingan koleksi</value>
+  </data>
+  <data name="SEA7289B581086653" xml:space="preserve">
+    <value>{0:P0}</value>
+  </data>
+  <data name="SEA8B9668F931444F" xml:space="preserve">
+    <value>pemilik jurnal belum dimuat</value>
+  </data>
+  <data name="SEC46D9C8A33336BE" xml:space="preserve">
+    <value>Menerima ulong contentId (0 = karakter langsung saat ini); mengembalikan JSON aetheryte terbaru dengan known/capturedUtc</value>
+  </data>
+  <data name="SED6CFB97F27724B6" xml:space="preserve">
+    <value>Tampilkan pesan Echo saat menyimpan</value>
+  </data>
+  <data name="SEE55294545B15231" xml:space="preserve">
+    <value>Rincian: {0}</value>
+  </data>
+  <data name="SEF1E91348DADBE69" xml:space="preserve">
+    <value>Perbandingan kemajuan MSQ</value>
+  </data>
+  <data name="SEFA8C4D583534C3D" xml:space="preserve">
+    <value>{0} karakter yang dipilih sedang disembunyikan dan tidak akan dihapus.</value>
+  </data>
+  <data name="SF09E3D9BA4EFD3E8" xml:space="preserve">
+    <value>Kembali ke dunia asal dan klik Segarkan + Simpan untuk mengumpulkan info FC.</value>
+  </data>
+  <data name="SF0A2142C1820F81D" xml:space="preserve">
+    <value>Pelacakan karakter diblokir sebelum snapshot dapat disimpan.</value>
+  </data>
+  <data name="SF0C2BAF16F0410E5" xml:space="preserve">
+    <value>Pemantau jendela (simpan saat ditutup)</value>
+  </data>
+  <data name="SF0D747B84631FC18" xml:space="preserve">
+    <value>Skema v{0} | Snapshot v{1}</value>
+  </data>
+  <data name="SF0F47832EB42A20B" xml:space="preserve">
+    <value>  Tidak ada item.</value>
+  </data>
+  <data name="SF1878A5BD2C9D20B" xml:space="preserve">
+    <value>Rumah privat</value>
+  </data>
+  <data name="SF24884EE8565D312" xml:space="preserve">
+    <value>/xadb untuk membuka/menutup</value>
+  </data>
+  <data name="SF2D1DAB083102E34" xml:space="preserve">
+    <value>NPC</value>
+  </data>
+  <data name="SF2E8E71245A07260" xml:space="preserve">
+    <value>Kunjungi barak Kompi Besar dalam game, lalu klik Segarkan + Simpan.</value>
+  </data>
+  <data name="SF34A19D89FD8CB67" xml:space="preserve">
+    <value>[{0}] {1} • {2} • {3}</value>
+  </data>
+  <data name="SF4501F9C69B92A4C" xml:space="preserve">
+    <value>Cari item berdasarkan nama (2+ karakter)...</value>
+  </data>
+  <data name="SF516BD9A92A2DE05" xml:space="preserve">
+    <value>Tidak ada karakter tersimpan untuk dibandingkan. Segarkan karakter yang tidak diblokir atau buka blokir di Pengaturan.</value>
+  </data>
+  <data name="SF5617F8C9B05F622" xml:space="preserve">
+    <value>{0}  (Lv{1} — {2:N0} gil — {3} item — {4} penawaran){5}</value>
+  </data>
+  <data name="SF5B7D7E61AF50E53" xml:space="preserve">
+    <value>{0:P1}</value>
+  </data>
+  <data name="SF5C315AC19B52DE9" xml:space="preserve">
+    <value>Perlengkapan - Kristal jiwa</value>
+  </data>
+  <data name="SF61D94609DC79860" xml:space="preserve">
+    <value>Aktif - {0} terlihat, {1} dikecualikan oleh AutoRetainer.</value>
+  </data>
+  <data name="SF62AB4CE4380C1B9" xml:space="preserve">
+    <value>Cari nama atau dunia...</value>
+  </data>
+  <data name="SF6D138F3CF697C27" xml:space="preserve">
+    <value>Batas level tercapai ({0}).</value>
+  </data>
+  <data name="SF6D971AC4FC827FF" xml:space="preserve">
+    <value>Dimiliki: {0}</value>
+  </data>
+  <data name="SF70265942B7EE22A" xml:space="preserve">
+    <value>Reset gil peti tersimpan ke 0 untuk karakter FC ini. Kunjungi peti FC untuk merekamnya lagi.</value>
+  </data>
+  <data name="SF810B66877419CE9" xml:space="preserve">
+    <value>Terbaru</value>
+  </data>
+  <data name="SF9130E467E662842" xml:space="preserve">
+    <value>Nama FC</value>
+  </data>
+  <data name="SF965BCF31BC65565" xml:space="preserve">
+    <value>Daftar penjualan ({0})</value>
+  </data>
+  <data name="SF97E9DA0E3B879F0" xml:space="preserve">
+    <value>Lainnya</value>
+  </data>
+  <data name="SFA7FE67124E94375" xml:space="preserve">
+    <value>Basis data</value>
+  </data>
+  <data name="SFAA84857F907DE9E" xml:space="preserve">
+    <value>Penghapusan semua data ditolak karena cadangan basis data tidak dapat dibuat.</value>
+  </data>
+  <data name="SFACEC2FA18C36E6B" xml:space="preserve">
+    <value>Pemuatan awal</value>
+  </data>
+  <data name="SFB320BF05EEC7E4E" xml:space="preserve">
+    <value>NPC#{0}</value>
+  </data>
+  <data name="SFB688F3BD39F2E80" xml:space="preserve">
+    <value>    {0} (terbuka)</value>
+  </data>
+  <data name="SFB8E7A1A3CB7B25D" xml:space="preserve">
+    <value>Daftar item</value>
+  </data>
+  <data name="SFBB2A6DF2066E08D" xml:space="preserve">
+    <value>Migrasi skema ditolak karena cadangan basis data tidak dapat dibuat.</value>
+  </data>
+  <data name="SFC35544112753F37" xml:space="preserve">
+    <value>Aktifkan pemantau jendela</value>
+  </data>
+  <data name="SFC601080C7F26A25" xml:space="preserve">
+    <value>Tampilkan semua kolom</value>
+  </data>
+  <data name="SFC7DF7A9A99E7B6D" xml:space="preserve">
+    <value>Kamar pribadi</value>
+  </data>
+  <data name="SFD6A7F1D82E0E1E6" xml:space="preserve">
+    <value>Jurnal berstatus {0}; nilai sebelumnya dipertahankan ({1}).</value>
+  </data>
+  <data name="SFE73C632DA735661" xml:space="preserve">
+    <value>Koin tugas:</value>
+  </data>
+  <data name="SFEDEB3DD3D6CBEC3" xml:space="preserve">
+    <value>(Perubahan inventaris memperbarui memori; penutupan jendela dapat memicu penyimpanan jika diaktifkan.)</value>
+  </data>
+  <data name="SFF8059DC6752AFDD" xml:space="preserve">
+    <value>Tindakan</value>
+  </data>
+</root>
