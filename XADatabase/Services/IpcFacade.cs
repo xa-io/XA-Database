@@ -27,6 +27,7 @@ public sealed class IpcFacade
     public string GetDbPath() => database.GetDbPath();
     public string GetCharacterName() => mainWindow.GetCharacterName();
     public int GetGil() => mainWindow.GetGil();
+    public string GetTradeInventorySnapshotJson(ulong contentId) => mainWindow.GetTradeInventorySnapshotJson(contentId);
     public long GetRetainerGil() => mainWindow.GetRetainerGil();
     public string GetFcInfo() => mainWindow.GetFcInfo();
     public string GetFcName() => mainWindow.GetFcName();

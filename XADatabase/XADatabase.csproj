@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
   <PropertyGroup>
-    <Version>0.0.0.50</Version>
+    <Version>0.0.0.51</Version>
     <PackageProjectUrl>https://github.com/xa-io</PackageProjectUrl>
     <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
     <IsPackable>false</IsPackable>
@@ -32,6 +32,7 @@
   <ItemGroup>
     <EmbeddedResource Remove="**\backups\**" />
     <EmbeddedResource Include="..\THIRD-PARTY-NOTICES.txt" LogicalName="XADatabase.ThirdPartyNotices" />
+    <EmbeddedResource Include="Fonts\*.ttf;Fonts\*-LICENSE.txt" LogicalName="XADatabase.Fonts.%(Filename)%(Extension)" />
     <EmbeddedResource Update="Lang\**\Strings.resx">
       <WithCulture>false</WithCulture>
       <LogicalName>XADatabase.$([System.String]::Copy('%(Identity)').Replace('\', '.').Replace('/', '.').Replace('.resx', '.resources'))</LogicalName>

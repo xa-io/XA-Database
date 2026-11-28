@@ -4,15 +4,16 @@ namespace XADatabase.Services;
 
 internal static class IpcContractInfo
 {
-    public const int CurrentVersion = 8;
+    public const int CurrentVersion = 9;
     public const int CharacterSummaryJsonVersion = 2;
     public const int AccountCharacterListJsonVersion = 1;
     public const int LastSnapshotResultJsonVersion = 4;
     public const int CurrentCharacterItemsJsonVersion = 1;
     public const int AetheryteListJsonVersion = 1;
     public const int StorageItemsJsonVersion = 1;
-    public const int ChannelCount = 26;
+    public const int ChannelCount = 27;
 
+    public const string GetTradeInventorySnapshotJson = "XA.Database.GetTradeInventorySnapshotJson";
     public const string Save = "XA.Database.Save";
     public const string Refresh = "XA.Database.Refresh";
     public const string IsReady = "XA.Database.IsReady";
@@ -42,7 +43,7 @@ internal static class IpcContractInfo
 
     public static IReadOnlyList<string> ChannelNames { get; } = new[]
     {
-        Save, Refresh, IsReady, GetDbPath, GetVersion, GetCharacterName, GetGil,
+        GetTradeInventorySnapshotJson, Save, Refresh, IsReady, GetDbPath, GetVersion, GetCharacterName, GetGil,
         GetRetainerGil, GetFcInfo, GetFcName, GetFcTag, GetFcPoints, GetPlotInfo,
         GetPersonalPlotInfo, GetApartment, GetCharacterSummaryJson,
         GetAccountCharacterListJson, GetLastSnapshotResultJson, SearchItems,

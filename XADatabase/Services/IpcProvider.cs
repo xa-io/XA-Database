@@ -23,6 +23,7 @@ public sealed class IpcProvider : IDisposable
     private readonly ICallGateProvider<string> getVersionProvider;
     private readonly ICallGateProvider<string> getCharacterNameProvider;
     private readonly ICallGateProvider<int> getGilProvider;
+    private readonly ICallGateProvider<ulong, string> getTradeInventorySnapshotJsonProvider;
     private readonly ICallGateProvider<long> getRetainerGilProvider;
     private readonly ICallGateProvider<string> getFcInfoProvider;
     private readonly ICallGateProvider<string> getFcNameProvider;
@@ -54,6 +55,7 @@ public sealed class IpcProvider : IDisposable
         getVersionProvider = pluginInterface.GetIpcProvider<string>(IpcContractInfo.GetVersion);
         getCharacterNameProvider = pluginInterface.GetIpcProvider<string>(IpcContractInfo.GetCharacterName);
         getGilProvider = pluginInterface.GetIpcProvider<int>(IpcContractInfo.GetGil);
+        getTradeInventorySnapshotJsonProvider = pluginInterface.GetIpcProvider<ulong, string>(IpcContractInfo.GetTradeInventorySnapshotJson);
         getRetainerGilProvider = pluginInterface.GetIpcProvider<long>(IpcContractInfo.GetRetainerGil);
         getFcInfoProvider = pluginInterface.GetIpcProvider<string>(IpcContractInfo.GetFcInfo);
         getFcNameProvider = pluginInterface.GetIpcProvider<string>(IpcContractInfo.GetFcName);
@@ -102,6 +104,7 @@ public sealed class IpcProvider : IDisposable
                 Register(getVersionProvider, IpcContractInfo.GetVersion, () => facade.Version, string.Empty);
                 Register(getCharacterNameProvider, IpcContractInfo.GetCharacterName, facade.GetCharacterName, string.Empty);
                 Register(getGilProvider, IpcContractInfo.GetGil, facade.GetGil, 0);
+                Register(getTradeInventorySnapshotJsonProvider, IpcContractInfo.GetTradeInventorySnapshotJson, facade.GetTradeInventorySnapshotJson, string.Empty);
                 Register(getRetainerGilProvider, IpcContractInfo.GetRetainerGil, facade.GetRetainerGil, 0L);
                 Register(getFcInfoProvider, IpcContractInfo.GetFcInfo, facade.GetFcInfo, string.Empty);
                 Register(getFcNameProvider, IpcContractInfo.GetFcName, facade.GetFcName, string.Empty);

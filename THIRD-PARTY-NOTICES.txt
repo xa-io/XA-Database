@@ -1,3 +1,7 @@
+Embedded UI fonts
+
+Selawik Regular, Copyright 2015 Microsoft Corporation, is distributed under the SIL Open Font License 1.1. DejaVu Sans is distributed under the DejaVu/Bitstream Vera license. The unmodified fonts and their original license texts are in XADatabase/Fonts and embedded in XADatabase.dll.
+
 Localized native-control adaptations:
 
 XADatabase/Localization/UiNative.Scopes.cs adapts the Dear ImGui 1.88 table-header helper and authored-choice combo flow to preserve existing native identities while displaying translated captions. The native host library is supplied by Dalamud and is not bundled here.

@@ -48,6 +48,24 @@ public static class ItemCollector
     };
 
     public static unsafe ItemCollectionResult Collect(IDataManager dataManager, ulong contentId = 0, bool saddlebagVisible = false)
+        => CollectCore(dataManager, contentId, saddlebagVisible, false);
+
+    public static ItemCollectionResult CollectTradeInventory(IDataManager dataManager, ulong contentId)
+        => CollectCore(dataManager, contentId, false, true);
+
+    public static bool IsTradeInventoryComplete(ItemCollectionResult result)
+        => result.ManagerReady && System.Linq.Enumerable.All(TrackedContainers,
+            entry => !IsTradeContainer(entry.Type) || result.LoadedContainers.Contains(entry.Name));
+
+    private static bool IsTradeContainer(InventoryType type)
+        => type is InventoryType.Inventory1 or InventoryType.Inventory2 or InventoryType.Inventory3 or InventoryType.Inventory4
+            or InventoryType.Crystals or InventoryType.ArmoryMainHand or InventoryType.ArmoryOffHand
+            or InventoryType.ArmoryHead or InventoryType.ArmoryBody or InventoryType.ArmoryHands
+            or InventoryType.ArmoryLegs or InventoryType.ArmoryFeets or InventoryType.ArmoryEar
+            or InventoryType.ArmoryNeck or InventoryType.ArmoryWrist or InventoryType.ArmoryRings
+            or InventoryType.ArmorySoulCrystal;
+
+    private static unsafe ItemCollectionResult CollectCore(IDataManager dataManager, ulong contentId, bool saddlebagVisible, bool tradeOnly)
     {
         var results = new ItemCollectionResult();
         var itemSheet = dataManager.GetExcelSheet<Item>();
@@ -60,6 +78,8 @@ public static class ItemCollector
 
         foreach (var (containerName, invType) in TrackedContainers)
         {
+            if (tradeOnly && !IsTradeContainer(invType))
+                continue;
             var container = inventoryManager->GetInventoryContainer(invType);
             if (!InventoryReadiness.IsReadable(inventoryManager, invType, contentId, saddlebagVisible))
                 continue;
